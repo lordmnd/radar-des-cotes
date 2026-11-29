@@ -1,9 +1,9 @@
 {
   "2026-11-29": {
     "date": "2026-11-29",
-    "updatedAt": "2026-11-29T11:02:57Z",
-    "eventsScanned": 37,
-    "valueBets": 9,
+    "updatedAt": "2026-11-29T19:19:31Z",
+    "eventsScanned": 9,
+    "valueBets": 5,
     "top": [
       {
         "eventId": "3876ad367184af2f8fc04a544fc894aa",
@@ -23,98 +23,95 @@
           "Match nul",
           "Victoire Juventus"
         ],
-        "odd": 3.9,
-        "p": 0.2742,
-        "fairOdd": 3.647,
-        "ev": 0.0694,
-        "quality": 0.0399,
-        "kelly": 0.0239,
+        "odd": 3.8,
+        "p": 0.2844,
+        "fairOdd": 3.516,
+        "ev": 0.0808,
+        "quality": 0.0472,
+        "kelly": 0.0289,
         "refSource": "Pinnacle",
         "odds1x": [
-          1.94,
-          3.9,
-          4.11
+          1.92,
+          3.8,
+          4.32
+        ],
+        "refOdds": [
+          1.99,
+          3.42,
+          4.35
+        ],
+        "margin1x": 0.0155
+      },
+      {
+        "eventId": "3d57da6bdb20b65145bc2479ee5f2ae7",
+        "sportKey": "soccer_italy_serie_a",
+        "league": "Serie A",
+        "home": "Cagliari",
+        "away": "AC Milan",
+        "kickoff": "2026-11-30T19:45:00Z",
+        "market": "Buts",
+        "marketKey": "totals",
+        "line": "2.5",
+        "idx": 1,
+        "pick": "-2,5",
+        "pickName": "Moins de 2,5 buts",
+        "names": [
+          "Plus de 2,5 buts",
+          "Moins de 2,5 buts"
+        ],
+        "odd": 2.03,
+        "p": 0.5066,
+        "fairOdd": 1.974,
+        "ev": 0.0284,
+        "quality": 0.028,
+        "kelly": 0.0276,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.91,
+          2.03
         ],
         "refOdds": [
           1.97,
-          3.54,
-          4.24
+          1.92
         ],
-        "margin1x": 0.0152
+        "margin1x": 0.0162
       },
       {
-        "eventId": "f45e9062c2f755b977c98d496c22697b",
-        "sportKey": "soccer_epl",
-        "league": "Premier League",
-        "home": "Everton",
-        "away": "Liverpool",
-        "kickoff": "2026-11-29T12:00:00Z",
+        "eventId": "b648a7246af1d3a839b0fcd212849a7c",
+        "sportKey": "soccer_spain_la_liga",
+        "league": "La Liga",
+        "home": "Espanyol",
+        "away": "Getafe",
+        "kickoff": "2026-11-30T20:00:00Z",
         "market": "1N2",
         "marketKey": "h2h",
         "line": "",
-        "idx": 1,
-        "pick": "N",
-        "pickName": "Match nul",
+        "idx": 0,
+        "pick": "1",
+        "pickName": "Victoire Espanyol",
         "names": [
-          "Victoire Everton",
+          "Victoire Espanyol",
           "Match nul",
-          "Victoire Liverpool"
+          "Victoire Getafe"
         ],
-        "odd": 4.4,
-        "p": 0.2418,
-        "fairOdd": 4.135,
-        "ev": 0.0641,
-        "quality": 0.034,
-        "kelly": 0.0189,
+        "odd": 2.1,
+        "p": 0.4878,
+        "fairOdd": 2.05,
+        "ev": 0.0244,
+        "quality": 0.0233,
+        "kelly": 0.0222,
         "refSource": "Pinnacle",
         "odds1x": [
-          4.78,
-          4.4,
-          1.73
+          2.1,
+          3.37,
+          4.11
         ],
         "refOdds": [
-          4.85,
-          3.99,
-          1.75
+          2.0,
+          3.2,
+          4.54
         ],
-        "margin1x": 0.0145
-      },
-      {
-        "eventId": "a370db12aaff183a94f8e9a6acb6d4c9",
-        "sportKey": "soccer_france_ligue_one",
-        "league": "Ligue 1",
-        "home": "Auxerre",
-        "away": "Marseille",
-        "kickoff": "2026-11-29T14:00:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 2,
-        "pick": "2",
-        "pickName": "Victoire Marseille",
-        "names": [
-          "Victoire Auxerre",
-          "Match nul",
-          "Victoire Marseille"
-        ],
-        "odd": 2.0,
-        "p": 0.514,
-        "fairOdd": 1.945,
-        "ev": 0.0281,
-        "quality": 0.0281,
-        "kelly": 0.0281,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          3.8,
-          3.94,
-          2.0
-        ],
-        "refOdds": [
-          4.1,
-          3.88,
-          1.91
-        ],
-        "margin1x": 0.017
+        "margin1x": 0.0162
       }
     ],
     "combo": null
