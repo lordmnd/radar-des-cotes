@@ -1,11 +1,14 @@
 {
-  "usedToday": 29,
+  "nextBet": 2,
+  "day": "2026-11-29",
   "tg": {
     "offset": 177479724,
     "chatId": 6371892388,
     "botUsername": "MyownfuturBot"
   },
-  "lastAnalysis": "2026-11-28T21:24:32Z",
+  "rejected": [],
+  "remaining": 163,
+  "usedToday": 0,
   "events": {
     "e9dde1a356f9972fdba7493f024c1416": {
       "eventId": "e9dde1a356f9972fdba7493f024c1416",
@@ -2564,68 +2567,6 @@
       ]
     }
   },
-  "bets": [
-    {
-      "n": 1,
-      "createdAt": "2026-10-10T08:50:00Z",
-      "stake": 20,
-      "totalOdds": 1.97,
-      "legs": [
-        {
-          "eventId": "f03c08c0ae5fd66c2d2df2053115bb94",
-          "sportKey": "soccer_germany_bundesliga",
-          "league": "Bundesliga",
-          "home": "TSG Hoffenheim",
-          "away": "Hamburger SV",
-          "kickoff": "2026-10-10T13:30:00Z",
-          "marketKey": "h2h",
-          "market": "1N2",
-          "line": "",
-          "idx": 0,
-          "pickName": "Victoire TSG Hoffenheim",
-          "odd": 1.49,
-          "p": 0.692,
-          "result": "perdu",
-          "score": "2-3"
-        },
-        {
-          "eventId": "3aa72885e0aa107c62843749f7930a9a",
-          "sportKey": "soccer_france_ligue_one",
-          "league": "Ligue 1",
-          "home": "Lorient",
-          "away": "Paris FC",
-          "kickoff": "2026-10-10T18:45:00Z",
-          "marketKey": "dc",
-          "market": "Double chance",
-          "line": "",
-          "idx": 2,
-          "pickName": "X2 : nul ou Paris FC",
-          "odd": 1.322,
-          "p": 0.7482,
-          "result": "perdu",
-          "score": "1-0"
-        }
-      ],
-      "manualStatus": null,
-      "status": "perdu"
-    }
-  ],
-  "fetched": {
-    "soccer_france_ligue_one": "2026-11-28T21:24:32.9240672Z",
-    "soccer_france_ligue_two": "2026-11-23T10:35:21.1268530Z",
-    "soccer_epl": "2026-11-28T13:40:31.2187977Z",
-    "soccer_efl_champ": "2026-11-28T13:40:31.2187977Z",
-    "soccer_spain_la_liga": "2026-11-28T13:40:31.2187977Z",
-    "soccer_spain_segunda_division": "2026-11-28T21:24:32.9240672Z",
-    "soccer_italy_serie_a": "2026-11-28T21:24:32.9240672Z",
-    "soccer_italy_serie_b": "2026-11-28T21:24:32.9240672Z",
-    "soccer_germany_bundesliga": "2026-11-28T13:40:31.2187977Z",
-    "soccer_germany_bundesliga2": "2026-11-28T21:24:32.9240672Z"
-  },
-  "day": "2026-11-28",
-  "rejected": [],
-  "nextBet": 2,
-  "bankroll0": 80,
   "log": [
     {
       "at": "2026-10-31T07:48:43Z",
@@ -2842,5 +2783,64 @@
       ]
     }
   ],
-  "remaining": 163
+  "lastAnalysis": "2026-11-28T21:24:32Z",
+  "fetched": {
+    "soccer_france_ligue_one": "2026-11-28T21:24:32.9240672Z",
+    "soccer_france_ligue_two": "2026-11-23T10:35:21.1268530Z",
+    "soccer_epl": "2026-11-28T13:40:31.2187977Z",
+    "soccer_efl_champ": "2026-11-28T13:40:31.2187977Z",
+    "soccer_spain_la_liga": "2026-11-28T13:40:31.2187977Z",
+    "soccer_spain_segunda_division": "2026-11-28T21:24:32.9240672Z",
+    "soccer_italy_serie_a": "2026-11-28T21:24:32.9240672Z",
+    "soccer_italy_serie_b": "2026-11-28T21:24:32.9240672Z",
+    "soccer_germany_bundesliga": "2026-11-28T13:40:31.2187977Z",
+    "soccer_germany_bundesliga2": "2026-11-28T21:24:32.9240672Z"
+  },
+  "bets": [
+    {
+      "n": 1,
+      "createdAt": "2026-10-10T08:50:00Z",
+      "stake": 20,
+      "totalOdds": 1.97,
+      "legs": [
+        {
+          "eventId": "f03c08c0ae5fd66c2d2df2053115bb94",
+          "sportKey": "soccer_germany_bundesliga",
+          "league": "Bundesliga",
+          "home": "TSG Hoffenheim",
+          "away": "Hamburger SV",
+          "kickoff": "2026-10-10T13:30:00Z",
+          "marketKey": "h2h",
+          "market": "1N2",
+          "line": "",
+          "idx": 0,
+          "pickName": "Victoire TSG Hoffenheim",
+          "odd": 1.49,
+          "p": 0.692,
+          "result": "perdu",
+          "score": "2-3"
+        },
+        {
+          "eventId": "3aa72885e0aa107c62843749f7930a9a",
+          "sportKey": "soccer_france_ligue_one",
+          "league": "Ligue 1",
+          "home": "Lorient",
+          "away": "Paris FC",
+          "kickoff": "2026-10-10T18:45:00Z",
+          "marketKey": "dc",
+          "market": "Double chance",
+          "line": "",
+          "idx": 2,
+          "pickName": "X2 : nul ou Paris FC",
+          "odd": 1.322,
+          "p": 0.7482,
+          "result": "perdu",
+          "score": "1-0"
+        }
+      ],
+      "manualStatus": null,
+      "status": "perdu"
+    }
+  ],
+  "bankroll0": 80
 }
