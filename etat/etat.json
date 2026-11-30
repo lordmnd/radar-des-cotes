@@ -1,14 +1,5 @@
 {
-  "bankroll0": 80,
-  "nextBet": 2,
-  "day": "2026-11-29",
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
-  "rejected": [],
-  "usedToday": 37,
+  "remaining": 126,
   "bets": [
     {
       "n": 1,
@@ -55,6 +46,9 @@
       "status": "perdu"
     }
   ],
+  "usedToday": 0,
+  "day": "2026-11-30",
+  "lastAnalysis": "2026-11-29T19:19:31Z",
   "fetched": {
     "soccer_france_ligue_one": "2026-11-29T19:19:31.2305885Z",
     "soccer_france_ligue_two": "2026-11-23T10:35:21.1268530Z",
@@ -67,117 +61,9 @@
     "soccer_germany_bundesliga": "2026-11-29T11:02:57.4776131Z",
     "soccer_germany_bundesliga2": "2026-11-29T11:02:57.4776131Z"
   },
-  "lastAnalysis": "2026-11-29T19:19:31Z",
-  "remaining": 126,
+  "rejected": [],
+  "bankroll0": 80,
   "events": {
-    "61d1126751ba67227ac2819624e98342": {
-      "eventId": "61d1126751ba67227ac2819624e98342",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Burnley",
-      "away": "Birmingham City",
-      "kickoff": "2026-11-25T19:45:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.76,
-            3.5,
-            2.37
-          ],
-          "p": [
-            0.3267,
-            0.269,
-            0.4043
-          ]
-        }
-      ]
-    },
-    "0eb7f35d744c1cebeb53be32f50e1e2d": {
-      "eventId": "0eb7f35d744c1cebeb53be32f50e1e2d",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Watford",
-      "away": "Blackburn Rovers",
-      "kickoff": "2026-11-25T19:45:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.47,
-            3.35,
-            2.69
-          ],
-          "p": [
-            0.3744,
-            0.2846,
-            0.3409
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.93,
-            1.81
-          ],
-          "p": [
-            0.4828,
-            0.5172
-          ]
-        }
-      ]
-    },
-    "9dfe9df3ad88c453e3572872bf500488": {
-      "eventId": "9dfe9df3ad88c453e3572872bf500488",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Bolton Wanderers",
-      "away": "West Bromwich Albion",
-      "kickoff": "2026-11-25T19:45:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.44,
-            3.62,
-            1.99
-          ],
-          "p": [
-            0.2542,
-            0.2598,
-            0.486
-          ]
-        }
-      ]
-    },
-    "77dfddf6dea97d5ecb5e2463b29fe67e": {
-      "eventId": "77dfddf6dea97d5ecb5e2463b29fe67e",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Stoke City",
-      "away": "Millwall",
-      "kickoff": "2026-11-25T20:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.13,
-            3.35,
-            3.31
-          ],
-          "p": [
-            0.4493,
-            0.2839,
-            0.2669
-          ]
-        }
-      ]
-    },
     "5fe10ce7b664c9c5fc68912989745d8d": {
       "eventId": "5fe10ce7b664c9c5fc68912989745d8d",
       "sportKey": "soccer_germany_bundesliga2",
@@ -2651,6 +2537,7 @@
       ]
     }
   },
+  "nextBet": 2,
   "log": [
     {
       "at": "2026-10-31T07:48:43Z",
@@ -2876,5 +2763,10 @@
         }
       ]
     }
-  ]
+  ],
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
+  }
 }
