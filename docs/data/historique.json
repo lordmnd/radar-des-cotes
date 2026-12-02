@@ -1,4 +1,12 @@
 {
+  "2026-12-02": {
+    "date": "2026-12-02",
+    "updatedAt": "2026-12-02T11:12:55Z",
+    "eventsScanned": 11,
+    "valueBets": 0,
+    "top": [],
+    "combo": null
+  },
   "2026-12-01": {
     "date": "2026-12-01",
     "updatedAt": "2026-12-01T12:21:51Z",
@@ -1328,14 +1336,6 @@
     "date": "2026-11-03",
     "updatedAt": "2026-11-03T20:23:23Z",
     "eventsScanned": 3,
-    "valueBets": 0,
-    "top": [],
-    "combo": null
-  },
-  "2026-11-02": {
-    "date": "2026-11-02",
-    "updatedAt": "2026-11-02T19:49:37Z",
-    "eventsScanned": 0,
     "valueBets": 0,
     "top": [],
     "combo": null
