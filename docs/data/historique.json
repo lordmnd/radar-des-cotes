@@ -1,9 +1,9 @@
 {
   "2026-12-05": {
     "date": "2026-12-05",
-    "updatedAt": "2026-12-05T07:54:51Z",
-    "eventsScanned": 35,
-    "valueBets": 3,
+    "updatedAt": "2026-12-05T16:59:27Z",
+    "eventsScanned": 12,
+    "valueBets": 2,
     "top": [
       {
         "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
@@ -72,43 +72,6 @@
           1.92
         ],
         "margin1x": 0.0159
-      },
-      {
-        "eventId": "79bd0d859c55622d70299089ee2d8d78",
-        "sportKey": "soccer_efl_champ",
-        "league": "Championship",
-        "home": "Stoke City",
-        "away": "Queens Park Rangers",
-        "kickoff": "2026-12-05T15:00:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 1,
-        "pick": "N",
-        "pickName": "Match nul",
-        "names": [
-          "Victoire Stoke City",
-          "Match nul",
-          "Victoire Queens Park Rangers"
-        ],
-        "odd": 3.24,
-        "p": 0.3181,
-        "fairOdd": 3.144,
-        "ev": 0.0305,
-        "quality": 0.0202,
-        "kelly": 0.0136,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.58,
-          3.24,
-          2.64
-        ],
-        "refOdds": [
-          2.81,
-          3.05,
-          2.89
-        ],
-        "margin1x": 0.075
       }
     ],
     "combo": {
