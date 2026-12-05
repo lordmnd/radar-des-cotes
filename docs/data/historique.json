@@ -1,4 +1,198 @@
 {
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "updatedAt": "2026-12-05T07:54:51Z",
+    "eventsScanned": 35,
+    "valueBets": 3,
+    "top": [
+      {
+        "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+        "sportKey": "soccer_epl",
+        "league": "Premier League",
+        "home": "Newcastle United",
+        "away": "Sunderland",
+        "kickoff": "2026-12-06T14:00:00Z",
+        "market": "Buts",
+        "marketKey": "totals",
+        "line": "2.5",
+        "idx": 1,
+        "pick": "-2,5",
+        "pickName": "Moins de 2,5 buts",
+        "names": [
+          "Plus de 2,5 buts",
+          "Moins de 2,5 buts"
+        ],
+        "odd": 2.05,
+        "p": 0.5027,
+        "fairOdd": 1.989,
+        "ev": 0.0304,
+        "quality": 0.0297,
+        "kelly": 0.029,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.9,
+          2.05
+        ],
+        "refOdds": [
+          1.95,
+          1.93
+        ],
+        "margin1x": 0.0141
+      },
+      {
+        "eventId": "cd691e8b28d5b604d02299341205b52c",
+        "sportKey": "soccer_epl",
+        "league": "Premier League",
+        "home": "Tottenham Hotspur",
+        "away": "Arsenal",
+        "kickoff": "2026-12-06T16:30:00Z",
+        "market": "Buts",
+        "marketKey": "totals",
+        "line": "2.5",
+        "idx": 1,
+        "pick": "-2,5",
+        "pickName": "Moins de 2,5 buts",
+        "names": [
+          "Plus de 2,5 buts",
+          "Moins de 2,5 buts"
+        ],
+        "odd": 2.02,
+        "p": 0.5066,
+        "fairOdd": 1.974,
+        "ev": 0.0234,
+        "quality": 0.0231,
+        "kelly": 0.0229,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.92,
+          2.02
+        ],
+        "refOdds": [
+          1.97,
+          1.92
+        ],
+        "margin1x": 0.0159
+      },
+      {
+        "eventId": "79bd0d859c55622d70299089ee2d8d78",
+        "sportKey": "soccer_efl_champ",
+        "league": "Championship",
+        "home": "Stoke City",
+        "away": "Queens Park Rangers",
+        "kickoff": "2026-12-05T15:00:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 1,
+        "pick": "N",
+        "pickName": "Match nul",
+        "names": [
+          "Victoire Stoke City",
+          "Match nul",
+          "Victoire Queens Park Rangers"
+        ],
+        "odd": 3.24,
+        "p": 0.3181,
+        "fairOdd": 3.144,
+        "ev": 0.0305,
+        "quality": 0.0202,
+        "kelly": 0.0136,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.58,
+          3.24,
+          2.64
+        ],
+        "refOdds": [
+          2.81,
+          3.05,
+          2.89
+        ],
+        "margin1x": 0.075
+      }
+    ],
+    "combo": {
+      "legs": [
+        {
+          "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Newcastle United",
+          "away": "Sunderland",
+          "kickoff": "2026-12-06T14:00:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "names": [
+            "Plus de 2,5 buts",
+            "Moins de 2,5 buts"
+          ],
+          "odd": 2.05,
+          "p": 0.5027,
+          "fairOdd": 1.989,
+          "ev": 0.0304,
+          "quality": 0.0297,
+          "kelly": 0.029,
+          "refSource": "Pinnacle",
+          "odds1x": [
+            1.9,
+            2.05
+          ],
+          "refOdds": [
+            1.95,
+            1.93
+          ],
+          "margin1x": 0.0141
+        },
+        {
+          "eventId": "cd691e8b28d5b604d02299341205b52c",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Tottenham Hotspur",
+          "away": "Arsenal",
+          "kickoff": "2026-12-06T16:30:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "names": [
+            "Plus de 2,5 buts",
+            "Moins de 2,5 buts"
+          ],
+          "odd": 2.02,
+          "p": 0.5066,
+          "fairOdd": 1.974,
+          "ev": 0.0234,
+          "quality": 0.0231,
+          "kelly": 0.0229,
+          "refSource": "Pinnacle",
+          "odds1x": [
+            1.92,
+            2.02
+          ],
+          "refOdds": [
+            1.97,
+            1.92
+          ],
+          "margin1x": 0.0159
+        }
+      ],
+      "totalOdds": 4.141,
+      "prob": 0.2547,
+      "ev": 0.0546,
+      "stakePct": 0.0043,
+      "signature": "cd691e8b28d5b604d02299341205b52c|totals|2.5|1~e6ead961d2200d2a81bb31c2e3e4b09b|totals|2.5|1",
+      "firstKickoff": "2026-12-06T14:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-05T07:54:51Z",
+      "notifiedAt": "2026-12-05T07:54:51Z"
+    }
+  },
   "2026-12-04": {
     "date": "2026-12-04",
     "updatedAt": "2026-12-04T17:20:50Z",
@@ -1328,14 +1522,6 @@
     "date": "2026-11-06",
     "updatedAt": "2026-11-06T20:43:19Z",
     "eventsScanned": 18,
-    "valueBets": 0,
-    "top": [],
-    "combo": null
-  },
-  "2026-11-05": {
-    "date": "2026-11-05",
-    "updatedAt": "2026-11-05T19:29:17Z",
-    "eventsScanned": 10,
     "valueBets": 0,
     "top": [],
     "combo": null
