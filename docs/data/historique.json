@@ -1,4 +1,84 @@
 {
+  "2026-12-06": {
+    "date": "2026-12-06",
+    "updatedAt": "2026-12-06T13:16:38Z",
+    "eventsScanned": 11,
+    "valueBets": 2,
+    "top": [
+      {
+        "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+        "sportKey": "soccer_epl",
+        "league": "Premier League",
+        "home": "Newcastle United",
+        "away": "Sunderland",
+        "kickoff": "2026-12-06T14:00:00Z",
+        "market": "Buts",
+        "marketKey": "totals",
+        "line": "2.5",
+        "idx": 1,
+        "pick": "-2,5",
+        "pickName": "Moins de 2,5 buts",
+        "names": [
+          "Plus de 2,5 buts",
+          "Moins de 2,5 buts"
+        ],
+        "odd": 1.9,
+        "p": 0.5404,
+        "fairOdd": 1.851,
+        "ev": 0.0267,
+        "quality": 0.0282,
+        "kelly": 0.0297,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.05,
+          1.9
+        ],
+        "refOdds": [
+          2.12,
+          1.81
+        ],
+        "margin1x": 0.0141
+      },
+      {
+        "eventId": "7b643abf36a551631acaae1f1a8e01f6",
+        "sportKey": "soccer_italy_serie_a",
+        "league": "Serie A",
+        "home": "Lazio",
+        "away": "Atalanta BC",
+        "kickoff": "2026-12-06T14:00:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 1,
+        "pick": "N",
+        "pickName": "Match nul",
+        "names": [
+          "Victoire Lazio",
+          "Match nul",
+          "Victoire Atalanta BC"
+        ],
+        "odd": 4.11,
+        "p": 0.2496,
+        "fairOdd": 4.007,
+        "ev": 0.0258,
+        "quality": 0.0145,
+        "kelly": 0.0083,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.94,
+          4.11,
+          3.9
+        ],
+        "refOdds": [
+          1.93,
+          3.89,
+          4.02
+        ],
+        "margin1x": 0.0152
+      }
+    ],
+    "combo": null
+  },
   "2026-12-05": {
     "date": "2026-12-05",
     "updatedAt": "2026-12-05T16:59:27Z",
@@ -1479,14 +1559,6 @@
         "margin1x": 0.0165
       }
     ],
-    "combo": null
-  },
-  "2026-11-06": {
-    "date": "2026-11-06",
-    "updatedAt": "2026-11-06T20:43:19Z",
-    "eventsScanned": 18,
-    "valueBets": 0,
-    "top": [],
     "combo": null
   }
 }
