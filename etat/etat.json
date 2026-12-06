@@ -1,5 +1,4 @@
 {
-  "nextBet": 2,
   "events": {
     "836ad618789e171f7357649ce8e62b49": {
       "eventId": "836ad618789e171f7357649ce8e62b49",
@@ -1538,7 +1537,7 @@
       ]
     }
   },
-  "rejected": [],
+  "nextBet": 2,
   "log": [
     {
       "at": "2026-11-20T08:22:05Z",
@@ -1761,7 +1760,29 @@
       ]
     }
   ],
+  "lastAnalysis": "2026-12-05T16:59:27Z",
+  "bankroll0": 80,
+  "fetched": {
+    "soccer_france_ligue_one": "2026-11-29T19:19:31.2305885Z",
+    "soccer_france_ligue_two": "2026-12-04T08:25:17.7500026Z",
+    "soccer_epl": "2026-12-05T07:54:51.7030561Z",
+    "soccer_efl_champ": "2026-12-05T07:54:51.7030561Z",
+    "soccer_spain_la_liga": "2026-12-02T11:12:55.1094447Z",
+    "soccer_spain_segunda_division": "2026-11-30T10:39:30.7588467Z",
+    "soccer_italy_serie_a": "2026-11-30T10:39:30.7588467Z",
+    "soccer_italy_serie_b": "2026-12-04T08:25:17.7500026Z",
+    "soccer_germany_bundesliga": "2026-11-29T11:02:57.4776131Z",
+    "soccer_germany_bundesliga2": "2026-12-05T07:54:51.7030561Z"
+  },
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
+  },
   "usedToday": 0,
+  "rejected": [],
+  "remaining": 459,
+  "day": "2026-12-06",
   "bets": [
     {
       "n": 1,
@@ -1807,26 +1828,5 @@
       "manualStatus": null,
       "status": "perdu"
     }
-  ],
-  "remaining": 459,
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
-  "day": "2026-12-06",
-  "bankroll0": 80,
-  "fetched": {
-    "soccer_france_ligue_one": "2026-11-29T19:19:31.2305885Z",
-    "soccer_france_ligue_two": "2026-12-04T08:25:17.7500026Z",
-    "soccer_epl": "2026-12-05T07:54:51.7030561Z",
-    "soccer_efl_champ": "2026-12-05T07:54:51.7030561Z",
-    "soccer_spain_la_liga": "2026-12-02T11:12:55.1094447Z",
-    "soccer_spain_segunda_division": "2026-11-30T10:39:30.7588467Z",
-    "soccer_italy_serie_a": "2026-11-30T10:39:30.7588467Z",
-    "soccer_italy_serie_b": "2026-12-04T08:25:17.7500026Z",
-    "soccer_germany_bundesliga": "2026-11-29T11:02:57.4776131Z",
-    "soccer_germany_bundesliga2": "2026-12-05T07:54:51.7030561Z"
-  },
-  "lastAnalysis": "2026-12-05T16:59:27Z"
+  ]
 }
