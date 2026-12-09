@@ -1,221 +1,8 @@
 {
+  "remaining": 430,
+  "nextBet": 2,
+  "usedToday": 0,
   "events": {
-    "3bb44353fee93ad5c62d53ca33f2967d": {
-      "eventId": "3bb44353fee93ad5c62d53ca33f2967d",
-      "sportKey": "soccer_germany_bundesliga2",
-      "league": "2. Bundesliga",
-      "home": "Arminia Bielefeld",
-      "away": "Dynamo Dresden",
-      "kickoff": "2026-12-04T17:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.83,
-            3.78,
-            3.87
-          ],
-          "p": [
-            0.5283,
-            0.24,
-            0.2317
-          ]
-        }
-      ]
-    },
-    "786d9976fcd7fbf2b68f66b4e252766d": {
-      "eventId": "786d9976fcd7fbf2b68f66b4e252766d",
-      "sportKey": "soccer_germany_bundesliga2",
-      "league": "2. Bundesliga",
-      "home": "FC Energie Cottbus",
-      "away": "VfL Osnabrück",
-      "kickoff": "2026-12-04T17:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.54,
-            3.44,
-            2.56
-          ],
-          "p": [
-            0.3612,
-            0.2664,
-            0.3725
-          ]
-        }
-      ]
-    },
-    "950dd1c38709b8c75bc4071a376daf2e": {
-      "eventId": "950dd1c38709b8c75bc4071a376daf2e",
-      "sportKey": "soccer_france_ligue_two",
-      "league": "Ligue 2",
-      "home": "Annecy FC",
-      "away": "Stade Lavallois",
-      "kickoff": "2026-12-04T19:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.19,
-            3.45,
-            3.09
-          ],
-          "p": [
-            0.4256,
-            0.2757,
-            0.2987
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.74,
-            2.02
-          ],
-          "p": [
-            0.5186,
-            0.4814
-          ]
-        }
-      ]
-    },
-    "97ee81eed3e7940af47b6c7947eeb7fd": {
-      "eventId": "97ee81eed3e7940af47b6c7947eeb7fd",
-      "sportKey": "soccer_france_ligue_two",
-      "league": "Ligue 2",
-      "home": "Boulogne",
-      "away": "Pau FC",
-      "kickoff": "2026-12-04T19:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.28,
-            3.16,
-            3.17
-          ],
-          "p": [
-            0.4077,
-            0.2971,
-            0.2952
-          ]
-        }
-      ]
-    },
-    "38ba3afe4c16b86b34fa75c30e9702df": {
-      "eventId": "38ba3afe4c16b86b34fa75c30e9702df",
-      "sportKey": "soccer_france_ligue_two",
-      "league": "Ligue 2",
-      "home": "Clermont",
-      "away": "Metz",
-      "kickoff": "2026-12-04T19:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.13,
-            3.4,
-            2.19
-          ],
-          "p": [
-            0.3042,
-            0.2762,
-            0.4196
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.74,
-            2.02
-          ],
-          "p": [
-            0.516,
-            0.484
-          ]
-        }
-      ]
-    },
-    "902e266fedcd47fb454a15f1250d99d8": {
-      "eventId": "902e266fedcd47fb454a15f1250d99d8",
-      "sportKey": "soccer_france_ligue_two",
-      "league": "Ligue 2",
-      "home": "Dijon",
-      "away": "Sochaux",
-      "kickoff": "2026-12-04T19:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.84,
-            3.62,
-            3.99
-          ],
-          "p": [
-            0.5166,
-            0.2369,
-            0.2465
-          ]
-        }
-      ]
-    },
-    "02614cd8dbd1e71c5f039b94114b6c94": {
-      "eventId": "02614cd8dbd1e71c5f039b94114b6c94",
-      "sportKey": "soccer_france_ligue_two",
-      "league": "Ligue 2",
-      "home": "Grenoble",
-      "away": "Guingamp",
-      "kickoff": "2026-12-04T19:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.44,
-            3.34,
-            2.08
-          ],
-          "p": [
-            0.2642,
-            0.2836,
-            0.4522
-          ]
-        }
-      ]
-    },
-    "e8477741c8df69e929f02cb30543ef51": {
-      "eventId": "e8477741c8df69e929f02cb30543ef51",
-      "sportKey": "soccer_france_ligue_two",
-      "league": "Ligue 2",
-      "home": "Montpellier",
-      "away": "Nantes",
-      "kickoff": "2026-12-04T19:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.57,
-            3.24,
-            2.65
-          ],
-          "p": [
-            0.3635,
-            0.2877,
-            0.3488
-          ]
-        }
-      ]
-    },
     "65a6a118f06bf7d5b5a8d3e15d2033b8": {
       "eventId": "65a6a118f06bf7d5b5a8d3e15d2033b8",
       "sportKey": "soccer_germany_bundesliga2",
@@ -368,42 +155,6 @@
           "p": [
             0.481,
             0.519
-          ]
-        }
-      ]
-    },
-    "1723ebe2bc6540360b5e349227f3cfd1": {
-      "eventId": "1723ebe2bc6540360b5e349227f3cfd1",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Pisa",
-      "away": "Sampdoria",
-      "kickoff": "2026-12-04T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.79,
-            3.58,
-            4.31
-          ],
-          "p": [
-            0.534,
-            0.2593,
-            0.2067
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.83,
-            1.91
-          ],
-          "p": [
-            0.4881,
-            0.5119
           ]
         }
       ]
@@ -2137,76 +1888,12 @@
       ]
     }
   },
-  "usedToday": 9,
-  "rejected": [],
-  "bets": [
-    {
-      "n": 1,
-      "createdAt": "2026-10-10T08:50:00Z",
-      "stake": 20,
-      "totalOdds": 1.97,
-      "legs": [
-        {
-          "eventId": "f03c08c0ae5fd66c2d2df2053115bb94",
-          "sportKey": "soccer_germany_bundesliga",
-          "league": "Bundesliga",
-          "home": "TSG Hoffenheim",
-          "away": "Hamburger SV",
-          "kickoff": "2026-10-10T13:30:00Z",
-          "marketKey": "h2h",
-          "market": "1N2",
-          "line": "",
-          "idx": 0,
-          "pickName": "Victoire TSG Hoffenheim",
-          "odd": 1.49,
-          "p": 0.692,
-          "result": "perdu",
-          "score": "2-3"
-        },
-        {
-          "eventId": "3aa72885e0aa107c62843749f7930a9a",
-          "sportKey": "soccer_france_ligue_one",
-          "league": "Ligue 1",
-          "home": "Lorient",
-          "away": "Paris FC",
-          "kickoff": "2026-10-10T18:45:00Z",
-          "marketKey": "dc",
-          "market": "Double chance",
-          "line": "",
-          "idx": 2,
-          "pickName": "X2 : nul ou Paris FC",
-          "odd": 1.322,
-          "p": 0.7482,
-          "result": "perdu",
-          "score": "1-0"
-        }
-      ],
-      "manualStatus": null,
-      "status": "perdu"
-    }
-  ],
-  "bankroll0": 80,
-  "nextBet": 2,
+  "day": "2026-12-09",
   "tg": {
     "offset": 177479724,
     "chatId": 6371892388,
     "botUsername": "MyownfuturBot"
   },
-  "day": "2026-12-08",
-  "fetched": {
-    "soccer_france_ligue_one": "2026-12-06T13:16:38.7045079Z",
-    "soccer_france_ligue_two": "2026-12-07T13:00:23.3377720Z",
-    "soccer_epl": "2026-12-06T13:16:38.7045079Z",
-    "soccer_efl_champ": "2026-12-08T14:13:08.4076307Z",
-    "soccer_spain_la_liga": "2026-12-02T11:12:55.1094447Z",
-    "soccer_spain_segunda_division": "2026-12-08T14:13:08.4076307Z",
-    "soccer_italy_serie_a": "2026-12-07T13:00:23.3377720Z",
-    "soccer_italy_serie_b": "2026-12-08T14:13:08.4076307Z",
-    "soccer_germany_bundesliga": "2026-11-29T11:02:57.4776131Z",
-    "soccer_germany_bundesliga2": "2026-12-05T07:54:51.7030561Z"
-  },
-  "lastAnalysis": "2026-12-08T14:13:08Z",
-  "remaining": 430,
   "log": [
     {
       "at": "2026-11-20T08:22:05Z",
@@ -2432,5 +2119,66 @@
         }
       ]
     }
-  ]
+  ],
+  "rejected": [],
+  "bankroll0": 80,
+  "bets": [
+    {
+      "n": 1,
+      "createdAt": "2026-10-10T08:50:00Z",
+      "stake": 20,
+      "totalOdds": 1.97,
+      "legs": [
+        {
+          "eventId": "f03c08c0ae5fd66c2d2df2053115bb94",
+          "sportKey": "soccer_germany_bundesliga",
+          "league": "Bundesliga",
+          "home": "TSG Hoffenheim",
+          "away": "Hamburger SV",
+          "kickoff": "2026-10-10T13:30:00Z",
+          "marketKey": "h2h",
+          "market": "1N2",
+          "line": "",
+          "idx": 0,
+          "pickName": "Victoire TSG Hoffenheim",
+          "odd": 1.49,
+          "p": 0.692,
+          "result": "perdu",
+          "score": "2-3"
+        },
+        {
+          "eventId": "3aa72885e0aa107c62843749f7930a9a",
+          "sportKey": "soccer_france_ligue_one",
+          "league": "Ligue 1",
+          "home": "Lorient",
+          "away": "Paris FC",
+          "kickoff": "2026-10-10T18:45:00Z",
+          "marketKey": "dc",
+          "market": "Double chance",
+          "line": "",
+          "idx": 2,
+          "pickName": "X2 : nul ou Paris FC",
+          "odd": 1.322,
+          "p": 0.7482,
+          "result": "perdu",
+          "score": "1-0"
+        }
+      ],
+      "manualStatus": null,
+      "status": "perdu"
+    }
+  ],
+  "fetched": {
+    "soccer_france_ligue_one": "2026-12-06T13:16:38.7045079Z",
+    "soccer_france_ligue_two": "2026-12-07T13:00:23.3377720Z",
+    "soccer_epl": "2026-12-06T13:16:38.7045079Z",
+    "soccer_efl_champ": "2026-12-08T14:13:08.4076307Z",
+    "soccer_spain_la_liga": "2026-12-02T11:12:55.1094447Z",
+    "soccer_spain_segunda_division": "2026-12-08T14:13:08.4076307Z",
+    "soccer_italy_serie_a": "2026-12-07T13:00:23.3377720Z",
+    "soccer_italy_serie_b": "2026-12-08T14:13:08.4076307Z",
+    "soccer_germany_bundesliga": "2026-11-29T11:02:57.4776131Z",
+    "soccer_germany_bundesliga2": "2026-12-05T07:54:51.7030561Z"
+  },
+  "lastAnalysis": "2026-12-08T14:13:08Z"
 }
