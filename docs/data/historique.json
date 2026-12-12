@@ -1,4 +1,50 @@
 {
+  "2026-12-12": {
+    "date": "2026-12-12",
+    "updatedAt": "2026-12-12T17:56:39Z",
+    "eventsScanned": 19,
+    "valueBets": 1,
+    "top": [
+      {
+        "eventId": "db66ca98c55cc867b1bec7b9522dd070",
+        "sportKey": "soccer_france_ligue_one",
+        "league": "Ligue 1",
+        "home": "Lyon",
+        "away": "Marseille",
+        "kickoff": "2026-12-13T19:45:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 1,
+        "pick": "N",
+        "pickName": "Match nul",
+        "names": [
+          "Victoire Lyon",
+          "Match nul",
+          "Victoire Marseille"
+        ],
+        "odd": 3.74,
+        "p": 0.2742,
+        "fairOdd": 3.647,
+        "ev": 0.0255,
+        "quality": 0.0153,
+        "kelly": 0.0093,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.25,
+          3.74,
+          3.3
+        ],
+        "refOdds": [
+          2.2,
+          3.52,
+          3.42
+        ],
+        "margin1x": 0.0149
+      }
+    ],
+    "combo": null
+  },
   "2026-12-11": {
     "date": "2026-12-11",
     "updatedAt": "2026-12-11T09:40:33Z",
@@ -1479,14 +1525,6 @@
         "margin1x": 0.0407
       }
     ],
-    "combo": null
-  },
-  "2026-11-12": {
-    "date": "2026-11-12",
-    "updatedAt": "2026-11-12T16:50:55Z",
-    "eventsScanned": 1,
-    "valueBets": 0,
-    "top": [],
     "combo": null
   }
 }
