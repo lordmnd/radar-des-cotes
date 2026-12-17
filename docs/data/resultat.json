@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-16T15:14:56Z",
-  "creditsRemaining": 361,
-  "creditsUsedToday": 0,
-  "dailyBudget": 22,
+  "generatedAt": "2026-12-17T09:32:41Z",
+  "creditsRemaining": 346,
+  "creditsUsedToday": 15,
+  "dailyBudget": 24,
   "minEv": 0.02,
   "comboTarget": 2.5,
   "legMinProb": 0.5,
@@ -34,12 +34,6 @@
       "status": "pas de match"
     },
     {
-      "key": "soccer_efl_champ",
-      "name": "Championship",
-      "events": 0,
-      "status": "pas de match"
-    },
-    {
       "key": "soccer_spain_la_liga",
       "name": "La Liga",
       "events": 0,
@@ -54,32 +48,78 @@
     {
       "key": "soccer_italy_serie_a",
       "name": "Serie A",
-      "events": 0,
-      "status": "pas de match"
-    },
-    {
-      "key": "soccer_italy_serie_b",
-      "name": "Serie B",
-      "events": 0,
-      "status": "pas de match"
-    },
-    {
-      "key": "soccer_germany_bundesliga",
-      "name": "Bundesliga",
-      "events": 0,
-      "status": "pas de match"
+      "events": 2,
+      "status": "à jour",
+      "ageHours": 0.0
     },
     {
       "key": "soccer_germany_bundesliga2",
       "name": "2. Bundesliga",
-      "events": 0,
-      "status": "pas de match"
+      "events": 2,
+      "status": "à jour",
+      "ageHours": 0.0
+    },
+    {
+      "key": "soccer_italy_serie_b",
+      "name": "Serie B",
+      "events": 1,
+      "status": "à jour",
+      "ageHours": 0.0
+    },
+    {
+      "key": "soccer_germany_bundesliga",
+      "name": "Bundesliga",
+      "events": 1,
+      "status": "à jour",
+      "ageHours": 0.0
+    },
+    {
+      "key": "soccer_efl_champ",
+      "name": "Championship",
+      "events": 1,
+      "status": "à jour",
+      "ageHours": 0.0
     }
   ],
-  "eventsScanned": 0,
-  "eventsWith1xbet": 0,
-  "valueBets": 0,
-  "top": [],
+  "eventsScanned": 7,
+  "eventsWith1xbet": 7,
+  "valueBets": 2,
+  "top": [
+    {
+      "eventId": "a59c135ff20f24b122d68dc19653f8b5",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "kickoff": "2026-12-18T17:30:00Z",
+      "market": "Buts",
+      "marketKey": "totals",
+      "line": "3.5",
+      "idx": 0,
+      "pick": "+3,5",
+      "pickName": "Plus de 3,5 buts",
+      "names": [
+        "Plus de 3,5 buts",
+        "Moins de 3,5 buts"
+      ],
+      "odd": 1.97,
+      "p": 0.5199,
+      "fairOdd": 1.924,
+      "ev": 0.0241,
+      "quality": 0.0245,
+      "kelly": 0.0249,
+      "refSource": "Pinnacle",
+      "odds1x": [
+        1.97,
+        1.97
+      ],
+      "refOdds": [
+        1.87,
+        2.02
+      ],
+      "margin1x": 0.0152
+    }
+  ],
   "combo": null,
   "comboNote": "",
   "notify": false,
@@ -319,6 +359,223 @@
     "avgClv": 0.041,
     "clvLegs": 8
   },
-  "matches": [],
+  "matches": [
+    {
+      "eventId": "a59c135ff20f24b122d68dc19653f8b5",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "kickoff": "2026-12-18T17:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            3.04,
+            3.92,
+            2.32
+          ],
+          "p": [
+            0.3206,
+            0.2383,
+            0.4411
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "3.5",
+          "odds1x": [
+            1.97,
+            1.97
+          ],
+          "p": [
+            0.5199,
+            0.4801
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "dabea24cefadb8aaa223153c97fa0eb7",
+      "sportKey": "soccer_germany_bundesliga2",
+      "league": "2. Bundesliga",
+      "home": "1. FC Nürnberg",
+      "away": "VfL Osnabrück",
+      "kickoff": "2026-12-18T17:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.78,
+            3.92,
+            3.94
+          ],
+          "p": [
+            0.5197,
+            0.2392,
+            0.2411
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "55a14bce29704111c3648050324caa1f",
+      "sportKey": "soccer_germany_bundesliga2",
+      "league": "2. Bundesliga",
+      "home": "FC Energie Cottbus",
+      "away": "Holstein Kiel",
+      "kickoff": "2026-12-18T17:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            3.5,
+            3.8,
+            1.92
+          ],
+          "p": [
+            0.262,
+            0.2367,
+            0.5013
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "47207b74621d2e64ed17987fcaf67b01",
+      "sportKey": "soccer_italy_serie_b",
+      "league": "Serie B",
+      "home": "Hellas Verona",
+      "away": "Cremonese",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.89,
+            3.48,
+            3.94
+          ],
+          "p": [
+            0.5052,
+            0.2727,
+            0.2221
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "2.5",
+          "odds1x": [
+            1.78,
+            1.97
+          ],
+          "p": [
+            0.5122,
+            0.4878
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "026080c40e97796947786400a5843ec9",
+      "sportKey": "soccer_germany_bundesliga",
+      "league": "Bundesliga",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.36,
+            6.2,
+            8.3
+          ],
+          "p": [
+            0.731,
+            0.1518,
+            0.1172
+          ]
+        },
+        {
+          "marketKey": "spreads",
+          "line": "-1.5",
+          "odds1x": [
+            1.88,
+            2.08
+          ],
+          "p": [
+            0.5223,
+            0.4777
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "2d1953b6e59e78fc4fa48b33501f0ed4",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-18T19:45:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            10.4,
+            6.5,
+            1.31
+          ],
+          "p": [
+            0.0959,
+            0.1451,
+            0.759
+          ]
+        },
+        {
+          "marketKey": "spreads",
+          "line": "1.5",
+          "odds1x": [
+            2.14,
+            1.82
+          ],
+          "p": [
+            0.4596,
+            0.5404
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "96cbc54c1ea6c6e96fbd93cfab86b736",
+      "sportKey": "soccer_efl_champ",
+      "league": "Championship",
+      "home": "West Bromwich Albion",
+      "away": "Sheffield United",
+      "kickoff": "2026-12-18T20:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.89,
+            3.44,
+            3.99
+          ],
+          "p": [
+            0.505,
+            0.2708,
+            0.2241
+          ]
+        }
+      ]
+    }
+  ],
   "botUsername": "MyownfuturBot"
 }

@@ -1,4 +1,47 @@
 {
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T09:32:41Z",
+    "eventsScanned": 7,
+    "valueBets": 2,
+    "top": [
+      {
+        "eventId": "a59c135ff20f24b122d68dc19653f8b5",
+        "sportKey": "soccer_italy_serie_a",
+        "league": "Serie A",
+        "home": "Frosinone",
+        "away": "Lazio",
+        "kickoff": "2026-12-18T17:30:00Z",
+        "market": "Buts",
+        "marketKey": "totals",
+        "line": "3.5",
+        "idx": 0,
+        "pick": "+3,5",
+        "pickName": "Plus de 3,5 buts",
+        "names": [
+          "Plus de 3,5 buts",
+          "Moins de 3,5 buts"
+        ],
+        "odd": 1.97,
+        "p": 0.5199,
+        "fairOdd": 1.924,
+        "ev": 0.0241,
+        "quality": 0.0245,
+        "kelly": 0.0249,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.97,
+          1.97
+        ],
+        "refOdds": [
+          1.87,
+          2.02
+        ],
+        "margin1x": 0.0152
+      }
+    ],
+    "combo": null
+  },
   "2026-12-16": {
     "date": "2026-12-16",
     "updatedAt": "2026-12-16T15:14:56Z",
@@ -1585,14 +1628,6 @@
   "2026-11-18": {
     "date": "2026-11-18",
     "updatedAt": "2026-11-18T19:07:13Z",
-    "eventsScanned": 0,
-    "valueBets": 0,
-    "top": [],
-    "combo": null
-  },
-  "2026-11-17": {
-    "date": "2026-11-17",
-    "updatedAt": "2026-11-17T19:53:33Z",
     "eventsScanned": 0,
     "valueBets": 0,
     "top": [],
