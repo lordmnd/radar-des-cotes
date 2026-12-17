@@ -1,91 +1,292 @@
 {
-  "nextBet": 2,
-  "remaining": 346,
-  "events": {
-    "ee045a900218b74f470152d48bc78122": {
-      "eventId": "ee045a900218b74f470152d48bc78122",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Virtus Entella",
-      "away": "Arezzo",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "markets": [
+  "log": [
+    {
+      "at": "2026-11-20T08:22:05Z",
+      "signature": "6ef39b0fd8839f6e93a3de32523e9807|h2h||0~d0128b7d64e40ca3f1ae1b288b47117a|totals|3.5|0",
+      "totalOdds": 2.871,
+      "prob": 0.3646,
+      "ev": 0.0468,
+      "stakePct": 0.0063,
+      "target": 2.5,
+      "status": "perdu",
+      "legs": [
         {
+          "eventId": "6ef39b0fd8839f6e93a3de32523e9807",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Manchester City",
+          "away": "Fulham",
+          "kickoff": "2026-11-21T12:30:00Z",
+          "market": "1N2",
           "marketKey": "h2h",
           "line": "",
-          "odds1x": [
-            1.94,
-            3.24,
-            4.09
-          ],
-          "p": [
-            0.4832,
-            0.2961,
-            0.2207
-          ]
-        }
-      ]
-    },
-    "03808e0888a186aa4ca65f7b4e05192c": {
-      "eventId": "03808e0888a186aa4ca65f7b4e05192c",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Cremonese",
-      "away": "Carrarese",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.14,
-            3.14,
-            3.52
-          ],
-          "p": [
-            0.4319,
-            0.3132,
-            0.255
-          ]
-        }
-      ]
-    },
-    "2a492671a3f8cf5b03f1d34eab388e40": {
-      "eventId": "2a492671a3f8cf5b03f1d34eab388e40",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Südtirol",
-      "away": "Hellas Verona",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.75,
-            3.44,
-            1.95
-          ],
-          "p": [
-            0.2311,
-            0.2854,
-            0.4835
-          ]
+          "idx": 0,
+          "pick": "1",
+          "pickName": "Victoire Manchester City",
+          "odd": 1.45,
+          "p": 0.705,
+          "fairOdd": 1.418,
+          "closeFairOdd": 1.418,
+          "closeOdd1x": 1.45,
+          "closeSeenAt": "2026-11-20T17:10:14Z",
+          "score": "1-1",
+          "result": "perdu"
         },
         {
+          "eventId": "d0128b7d64e40ca3f1ae1b288b47117a",
+          "sportKey": "soccer_germany_bundesliga",
+          "league": "Bundesliga",
+          "home": "Eintracht Frankfurt",
+          "away": "TSG Hoffenheim",
+          "kickoff": "2026-11-21T14:30:00Z",
+          "market": "Buts",
           "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.87,
-            1.87
-          ],
-          "p": [
-            0.476,
-            0.524
-          ]
+          "line": "3.5",
+          "idx": 0,
+          "pick": "+3,5",
+          "pickName": "Plus de 3,5 buts",
+          "odd": 1.98,
+          "p": 0.5172,
+          "fairOdd": 1.933,
+          "closeFairOdd": 1.838,
+          "closeOdd1x": 1.84,
+          "closeSeenAt": "2026-11-21T12:31:31Z",
+          "score": "1-0",
+          "result": "perdu"
         }
       ]
     },
+    {
+      "at": "2026-11-21T12:31:31Z",
+      "signature": "7a62fe738bd20cfff6027c52fec05d51|h2h||2~e22f82b10fe71d230248b88fef87e58f|h2h||2",
+      "totalOdds": 2.722,
+      "prob": 0.3902,
+      "ev": 0.0622,
+      "stakePct": 0.009,
+      "target": 2.5,
+      "status": "perdu",
+      "legs": [
+        {
+          "eventId": "e22f82b10fe71d230248b88fef87e58f",
+          "sportKey": "soccer_italy_serie_a",
+          "league": "Serie A",
+          "home": "Atalanta BC",
+          "away": "Inter Milan",
+          "kickoff": "2026-11-22T19:45:00Z",
+          "market": "1N2",
+          "marketKey": "h2h",
+          "line": "",
+          "idx": 2,
+          "pick": "2",
+          "pickName": "Victoire Inter Milan",
+          "odd": 1.64,
+          "p": 0.6227,
+          "fairOdd": 1.606,
+          "closeFairOdd": 1.586,
+          "closeOdd1x": 1.6,
+          "closeSeenAt": "2026-11-22T15:23:27Z",
+          "score": "4-4",
+          "result": "perdu"
+        },
+        {
+          "eventId": "7a62fe738bd20cfff6027c52fec05d51",
+          "sportKey": "soccer_spain_la_liga",
+          "league": "La Liga",
+          "home": "Getafe",
+          "away": "Atlético Madrid",
+          "kickoff": "2026-11-22T20:00:00Z",
+          "market": "1N2",
+          "marketKey": "h2h",
+          "line": "",
+          "idx": 2,
+          "pick": "2",
+          "pickName": "Victoire Atlético Madrid",
+          "odd": 1.66,
+          "p": 0.6266,
+          "fairOdd": 1.596,
+          "closeFairOdd": 1.566,
+          "closeOdd1x": 1.57,
+          "closeSeenAt": "2026-11-22T15:23:27Z",
+          "score": "0-3",
+          "result": "gagné"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-28T21:24:32Z",
+      "signature": "69fc06d019491be2aa1bf69b8f8041e3|h2h||2~c979bd4559d2d81a8e2fe8f2d4aec376|totals|3.5|0",
+      "totalOdds": 2.522,
+      "prob": 0.4219,
+      "ev": 0.0639,
+      "stakePct": 0.0105,
+      "target": 2.5,
+      "status": "gagné",
+      "legs": [
+        {
+          "eventId": "69fc06d019491be2aa1bf69b8f8041e3",
+          "sportKey": "soccer_spain_la_liga",
+          "league": "La Liga",
+          "home": "Deportivo La Coruña",
+          "away": "Barcelona",
+          "kickoff": "2026-11-29T15:15:00Z",
+          "market": "1N2",
+          "marketKey": "h2h",
+          "line": "",
+          "idx": 2,
+          "pick": "2",
+          "pickName": "Victoire Barcelona",
+          "odd": 1.28,
+          "p": 0.8072,
+          "fairOdd": 1.239,
+          "closeFairOdd": 1.273,
+          "closeOdd1x": 1.27,
+          "closeSeenAt": "2026-11-29T11:02:57Z",
+          "score": "1-5",
+          "result": "gagné"
+        },
+        {
+          "eventId": "c979bd4559d2d81a8e2fe8f2d4aec376",
+          "sportKey": "soccer_italy_serie_a",
+          "league": "Serie A",
+          "home": "AS Roma",
+          "away": "Monza",
+          "kickoff": "2026-11-29T17:00:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "3.5",
+          "idx": 0,
+          "pick": "+3,5",
+          "pickName": "Plus de 3,5 buts",
+          "odd": 1.97,
+          "p": 0.5227,
+          "fairOdd": 1.913,
+          "closeFairOdd": 1.904,
+          "closeOdd1x": 1.89,
+          "closeSeenAt": "2026-11-29T11:02:57Z",
+          "score": "4-0",
+          "result": "gagné"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-05T07:54:51Z",
+      "signature": "cd691e8b28d5b604d02299341205b52c|totals|2.5|1~e6ead961d2200d2a81bb31c2e3e4b09b|totals|2.5|1",
+      "totalOdds": 4.141,
+      "prob": 0.2547,
+      "ev": 0.0546,
+      "stakePct": 0.0043,
+      "target": 2.5,
+      "status": "gagné",
+      "legs": [
+        {
+          "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Newcastle United",
+          "away": "Sunderland",
+          "kickoff": "2026-12-06T14:00:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "odd": 2.05,
+          "p": 0.5027,
+          "fairOdd": 1.989,
+          "closeFairOdd": 1.851,
+          "closeOdd1x": 1.9,
+          "closeSeenAt": "2026-12-06T13:16:38Z",
+          "score": "0-1",
+          "result": "gagné"
+        },
+        {
+          "eventId": "cd691e8b28d5b604d02299341205b52c",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Tottenham Hotspur",
+          "away": "Arsenal",
+          "kickoff": "2026-12-06T16:30:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "odd": 2.02,
+          "p": 0.5066,
+          "fairOdd": 1.974,
+          "closeFairOdd": 2.048,
+          "closeOdd1x": 1.97,
+          "closeSeenAt": "2026-12-06T13:16:38Z",
+          "score": "1-1",
+          "result": "gagné"
+        }
+      ]
+    }
+  ],
+  "bets": [
+    {
+      "n": 1,
+      "createdAt": "2026-10-10T08:50:00Z",
+      "stake": 20,
+      "totalOdds": 1.97,
+      "legs": [
+        {
+          "eventId": "f03c08c0ae5fd66c2d2df2053115bb94",
+          "sportKey": "soccer_germany_bundesliga",
+          "league": "Bundesliga",
+          "home": "TSG Hoffenheim",
+          "away": "Hamburger SV",
+          "kickoff": "2026-10-10T13:30:00Z",
+          "marketKey": "h2h",
+          "market": "1N2",
+          "line": "",
+          "idx": 0,
+          "pickName": "Victoire TSG Hoffenheim",
+          "odd": 1.49,
+          "p": 0.692,
+          "result": "perdu",
+          "score": "2-3"
+        },
+        {
+          "eventId": "3aa72885e0aa107c62843749f7930a9a",
+          "sportKey": "soccer_france_ligue_one",
+          "league": "Ligue 1",
+          "home": "Lorient",
+          "away": "Paris FC",
+          "kickoff": "2026-10-10T18:45:00Z",
+          "marketKey": "dc",
+          "market": "Double chance",
+          "line": "",
+          "idx": 2,
+          "pickName": "X2 : nul ou Paris FC",
+          "odd": 1.322,
+          "p": 0.7482,
+          "result": "perdu",
+          "score": "1-0"
+        }
+      ],
+      "manualStatus": null,
+      "status": "perdu"
+    }
+  ],
+  "remaining": 346,
+  "fetched": {
+    "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
+    "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
+    "soccer_epl": "2026-12-14T10:48:30.3578157Z",
+    "soccer_efl_champ": "2026-12-17T09:32:41.1701241Z",
+    "soccer_spain_la_liga": "2026-12-13T07:28:43.2775957Z",
+    "soccer_spain_segunda_division": "2026-12-14T10:48:30.3578157Z",
+    "soccer_italy_serie_a": "2026-12-17T09:32:41.1701241Z",
+    "soccer_italy_serie_b": "2026-12-17T09:32:41.1701241Z",
+    "soccer_germany_bundesliga": "2026-12-17T09:32:41.1701241Z",
+    "soccer_germany_bundesliga2": "2026-12-17T09:32:41.1701241Z"
+  },
+  "day": "2026-12-17",
+  "nextBet": 2,
+  "events": {
     "2707e4c2aeae03f21338f0f190024f0f": {
       "eventId": "2707e4c2aeae03f21338f0f190024f0f",
       "sportKey": "soccer_italy_serie_b",
@@ -146,114 +347,6 @@
         }
       ]
     },
-    "2b94f19e44408b4d119ebfc3e7311542": {
-      "eventId": "2b94f19e44408b4d119ebfc3e7311542",
-      "sportKey": "soccer_germany_bundesliga2",
-      "league": "2. Bundesliga",
-      "home": "VfL Bochum",
-      "away": "1. FC Heidenheim",
-      "kickoff": "2026-12-13T12:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.11,
-            3.68,
-            3.08
-          ],
-          "p": [
-            0.4562,
-            0.2489,
-            0.295
-          ]
-        }
-      ]
-    },
-    "1c18b31410e660cad245994eaed34463": {
-      "eventId": "1c18b31410e660cad245994eaed34463",
-      "sportKey": "soccer_germany_bundesliga2",
-      "league": "2. Bundesliga",
-      "home": "VfL Osnabrück",
-      "away": "FC St. Pauli",
-      "kickoff": "2026-12-13T12:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.5,
-            3.45,
-            2.02
-          ],
-          "p": [
-            0.2573,
-            0.2706,
-            0.4721
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.83,
-            1.91
-          ],
-          "p": [
-            0.5066,
-            0.4934
-          ]
-        }
-      ]
-    },
-    "8905149fcbbe7b0fe6a708ea21e34f91": {
-      "eventId": "8905149fcbbe7b0fe6a708ea21e34f91",
-      "sportKey": "soccer_germany_bundesliga2",
-      "league": "2. Bundesliga",
-      "home": "Greuther Fürth",
-      "away": "VfL Wolfsburg",
-      "kickoff": "2026-12-13T12:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.44,
-            3.88,
-            1.92
-          ],
-          "p": [
-            0.2747,
-            0.2346,
-            0.4906
-          ]
-        }
-      ]
-    },
-    "3403ebd7d24ba00a0205b0cca08611cf": {
-      "eventId": "3403ebd7d24ba00a0205b0cca08611cf",
-      "sportKey": "soccer_france_ligue_one",
-      "league": "Ligue 1",
-      "home": "Lorient",
-      "away": "Lille",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.12,
-            3.27,
-            2.57
-          ],
-          "p": [
-            0.3157,
-            0.3026,
-            0.3817
-          ]
-        }
-      ]
-    },
     "1500f530acbfb0418a5b192d23c0fb31": {
       "eventId": "1500f530acbfb0418a5b192d23c0fb31",
       "sportKey": "soccer_france_ligue_one",
@@ -298,54 +391,6 @@
             0.4434,
             0.2742,
             0.2824
-          ]
-        }
-      ]
-    },
-    "e13b3fcbc90c658c72551d15ac24dbff": {
-      "eventId": "e13b3fcbc90c658c72551d15ac24dbff",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Lazio",
-      "away": "AS Roma",
-      "kickoff": "2026-12-13T11:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.67,
-            3.69,
-            2.11
-          ],
-          "p": [
-            0.2799,
-            0.2641,
-            0.456
-          ]
-        }
-      ]
-    },
-    "a58eaac8980a07528ed33f8cca1c581b": {
-      "eventId": "a58eaac8980a07528ed33f8cca1c581b",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Inter Milan",
-      "away": "Torino",
-      "kickoff": "2026-12-13T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.29,
-            6.75,
-            11.1
-          ],
-          "p": [
-            0.7633,
-            0.1477,
-            0.089
           ]
         }
       ]
@@ -434,66 +479,6 @@
         }
       ]
     },
-    "6bcb14fbbc5d27f1c5554eacb02fb46e": {
-      "eventId": "6bcb14fbbc5d27f1c5554eacb02fb46e",
-      "sportKey": "soccer_spain_la_liga",
-      "league": "La Liga",
-      "home": "Atlético Madrid",
-      "away": "Valencia",
-      "kickoff": "2026-12-13T13:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.45,
-            4.92,
-            8.2
-          ],
-          "p": [
-            0.6996,
-            0.1881,
-            0.1123
-          ]
-        }
-      ]
-    },
-    "fa2083aa036ed501e5e8290041f38046": {
-      "eventId": "fa2083aa036ed501e5e8290041f38046",
-      "sportKey": "soccer_spain_la_liga",
-      "league": "La Liga",
-      "home": "Deportivo La Coruña",
-      "away": "Athletic Bilbao",
-      "kickoff": "2026-12-13T15:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.38,
-            3.53,
-            2.29
-          ],
-          "p": [
-            0.2832,
-            0.2757,
-            0.4412
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            2.0,
-            1.94
-          ],
-          "p": [
-            0.5,
-            0.5
-          ]
-        }
-      ]
-    },
     "b3903b03cf419718be3c7cdb35cc803d": {
       "eventId": "b3903b03cf419718be3c7cdb35cc803d",
       "sportKey": "soccer_spain_la_liga",
@@ -562,66 +547,6 @@
           "p": [
             0.5027,
             0.4973
-          ]
-        }
-      ]
-    },
-    "0b4ddf306f33fb8a847d427dd07b68f0": {
-      "eventId": "0b4ddf306f33fb8a847d427dd07b68f0",
-      "sportKey": "soccer_spain_segunda_division",
-      "league": "La Liga 2",
-      "home": "SD Eibar",
-      "away": "Sporting Gijón",
-      "kickoff": "2026-12-13T13:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.99,
-            3.61,
-            3.8
-          ],
-          "p": [
-            0.4762,
-            0.2725,
-            0.2513
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            2.02,
-            1.83
-          ],
-          "p": [
-            0.4736,
-            0.5264
-          ]
-        }
-      ]
-    },
-    "06ba876dba057ab1ae3570bc565b9306": {
-      "eventId": "06ba876dba057ab1ae3570bc565b9306",
-      "sportKey": "soccer_spain_segunda_division",
-      "league": "La Liga 2",
-      "home": "Granada CF",
-      "away": "Girona FC",
-      "kickoff": "2026-12-13T15:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.98,
-            3.38,
-            2.44
-          ],
-          "p": [
-            0.3032,
-            0.3013,
-            0.3955
           ]
         }
       ]
@@ -1035,298 +960,13 @@
       ]
     }
   },
-  "log": [
-    {
-      "at": "2026-11-20T08:22:05Z",
-      "signature": "6ef39b0fd8839f6e93a3de32523e9807|h2h||0~d0128b7d64e40ca3f1ae1b288b47117a|totals|3.5|0",
-      "totalOdds": 2.871,
-      "prob": 0.3646,
-      "ev": 0.0468,
-      "stakePct": 0.0063,
-      "target": 2.5,
-      "status": "perdu",
-      "legs": [
-        {
-          "eventId": "6ef39b0fd8839f6e93a3de32523e9807",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Manchester City",
-          "away": "Fulham",
-          "kickoff": "2026-11-21T12:30:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 0,
-          "pick": "1",
-          "pickName": "Victoire Manchester City",
-          "odd": 1.45,
-          "p": 0.705,
-          "fairOdd": 1.418,
-          "closeFairOdd": 1.418,
-          "closeOdd1x": 1.45,
-          "closeSeenAt": "2026-11-20T17:10:14Z",
-          "score": "1-1",
-          "result": "perdu"
-        },
-        {
-          "eventId": "d0128b7d64e40ca3f1ae1b288b47117a",
-          "sportKey": "soccer_germany_bundesliga",
-          "league": "Bundesliga",
-          "home": "Eintracht Frankfurt",
-          "away": "TSG Hoffenheim",
-          "kickoff": "2026-11-21T14:30:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "3.5",
-          "idx": 0,
-          "pick": "+3,5",
-          "pickName": "Plus de 3,5 buts",
-          "odd": 1.98,
-          "p": 0.5172,
-          "fairOdd": 1.933,
-          "closeFairOdd": 1.838,
-          "closeOdd1x": 1.84,
-          "closeSeenAt": "2026-11-21T12:31:31Z",
-          "score": "1-0",
-          "result": "perdu"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-21T12:31:31Z",
-      "signature": "7a62fe738bd20cfff6027c52fec05d51|h2h||2~e22f82b10fe71d230248b88fef87e58f|h2h||2",
-      "totalOdds": 2.722,
-      "prob": 0.3902,
-      "ev": 0.0622,
-      "stakePct": 0.009,
-      "target": 2.5,
-      "status": "perdu",
-      "legs": [
-        {
-          "eventId": "e22f82b10fe71d230248b88fef87e58f",
-          "sportKey": "soccer_italy_serie_a",
-          "league": "Serie A",
-          "home": "Atalanta BC",
-          "away": "Inter Milan",
-          "kickoff": "2026-11-22T19:45:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 2,
-          "pick": "2",
-          "pickName": "Victoire Inter Milan",
-          "odd": 1.64,
-          "p": 0.6227,
-          "fairOdd": 1.606,
-          "closeFairOdd": 1.586,
-          "closeOdd1x": 1.6,
-          "closeSeenAt": "2026-11-22T15:23:27Z",
-          "score": "4-4",
-          "result": "perdu"
-        },
-        {
-          "eventId": "7a62fe738bd20cfff6027c52fec05d51",
-          "sportKey": "soccer_spain_la_liga",
-          "league": "La Liga",
-          "home": "Getafe",
-          "away": "Atlético Madrid",
-          "kickoff": "2026-11-22T20:00:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 2,
-          "pick": "2",
-          "pickName": "Victoire Atlético Madrid",
-          "odd": 1.66,
-          "p": 0.6266,
-          "fairOdd": 1.596,
-          "closeFairOdd": 1.566,
-          "closeOdd1x": 1.57,
-          "closeSeenAt": "2026-11-22T15:23:27Z",
-          "score": "0-3",
-          "result": "gagné"
-        }
-      ]
-    },
-    {
-      "at": "2026-11-28T21:24:32Z",
-      "signature": "69fc06d019491be2aa1bf69b8f8041e3|h2h||2~c979bd4559d2d81a8e2fe8f2d4aec376|totals|3.5|0",
-      "totalOdds": 2.522,
-      "prob": 0.4219,
-      "ev": 0.0639,
-      "stakePct": 0.0105,
-      "target": 2.5,
-      "status": "gagné",
-      "legs": [
-        {
-          "eventId": "69fc06d019491be2aa1bf69b8f8041e3",
-          "sportKey": "soccer_spain_la_liga",
-          "league": "La Liga",
-          "home": "Deportivo La Coruña",
-          "away": "Barcelona",
-          "kickoff": "2026-11-29T15:15:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 2,
-          "pick": "2",
-          "pickName": "Victoire Barcelona",
-          "odd": 1.28,
-          "p": 0.8072,
-          "fairOdd": 1.239,
-          "closeFairOdd": 1.273,
-          "closeOdd1x": 1.27,
-          "closeSeenAt": "2026-11-29T11:02:57Z",
-          "score": "1-5",
-          "result": "gagné"
-        },
-        {
-          "eventId": "c979bd4559d2d81a8e2fe8f2d4aec376",
-          "sportKey": "soccer_italy_serie_a",
-          "league": "Serie A",
-          "home": "AS Roma",
-          "away": "Monza",
-          "kickoff": "2026-11-29T17:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "3.5",
-          "idx": 0,
-          "pick": "+3,5",
-          "pickName": "Plus de 3,5 buts",
-          "odd": 1.97,
-          "p": 0.5227,
-          "fairOdd": 1.913,
-          "closeFairOdd": 1.904,
-          "closeOdd1x": 1.89,
-          "closeSeenAt": "2026-11-29T11:02:57Z",
-          "score": "4-0",
-          "result": "gagné"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-05T07:54:51Z",
-      "signature": "cd691e8b28d5b604d02299341205b52c|totals|2.5|1~e6ead961d2200d2a81bb31c2e3e4b09b|totals|2.5|1",
-      "totalOdds": 4.141,
-      "prob": 0.2547,
-      "ev": 0.0546,
-      "stakePct": 0.0043,
-      "target": 2.5,
-      "status": "gagné",
-      "legs": [
-        {
-          "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Newcastle United",
-          "away": "Sunderland",
-          "kickoff": "2026-12-06T14:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "odd": 2.05,
-          "p": 0.5027,
-          "fairOdd": 1.989,
-          "closeFairOdd": 1.851,
-          "closeOdd1x": 1.9,
-          "closeSeenAt": "2026-12-06T13:16:38Z",
-          "score": "0-1",
-          "result": "gagné"
-        },
-        {
-          "eventId": "cd691e8b28d5b604d02299341205b52c",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Tottenham Hotspur",
-          "away": "Arsenal",
-          "kickoff": "2026-12-06T16:30:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "odd": 2.02,
-          "p": 0.5066,
-          "fairOdd": 1.974,
-          "closeFairOdd": 2.048,
-          "closeOdd1x": 1.97,
-          "closeSeenAt": "2026-12-06T13:16:38Z",
-          "score": "1-1",
-          "result": "gagné"
-        }
-      ]
-    }
-  ],
+  "usedToday": 15,
   "bankroll0": 80,
-  "fetched": {
-    "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
-    "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
-    "soccer_epl": "2026-12-14T10:48:30.3578157Z",
-    "soccer_efl_champ": "2026-12-17T09:32:41.1701241Z",
-    "soccer_spain_la_liga": "2026-12-13T07:28:43.2775957Z",
-    "soccer_spain_segunda_division": "2026-12-14T10:48:30.3578157Z",
-    "soccer_italy_serie_a": "2026-12-17T09:32:41.1701241Z",
-    "soccer_italy_serie_b": "2026-12-17T09:32:41.1701241Z",
-    "soccer_germany_bundesliga": "2026-12-17T09:32:41.1701241Z",
-    "soccer_germany_bundesliga2": "2026-12-17T09:32:41.1701241Z"
-  },
-  "bets": [
-    {
-      "n": 1,
-      "createdAt": "2026-10-10T08:50:00Z",
-      "stake": 20,
-      "totalOdds": 1.97,
-      "legs": [
-        {
-          "eventId": "f03c08c0ae5fd66c2d2df2053115bb94",
-          "sportKey": "soccer_germany_bundesliga",
-          "league": "Bundesliga",
-          "home": "TSG Hoffenheim",
-          "away": "Hamburger SV",
-          "kickoff": "2026-10-10T13:30:00Z",
-          "marketKey": "h2h",
-          "market": "1N2",
-          "line": "",
-          "idx": 0,
-          "pickName": "Victoire TSG Hoffenheim",
-          "odd": 1.49,
-          "p": 0.692,
-          "result": "perdu",
-          "score": "2-3"
-        },
-        {
-          "eventId": "3aa72885e0aa107c62843749f7930a9a",
-          "sportKey": "soccer_france_ligue_one",
-          "league": "Ligue 1",
-          "home": "Lorient",
-          "away": "Paris FC",
-          "kickoff": "2026-10-10T18:45:00Z",
-          "marketKey": "dc",
-          "market": "Double chance",
-          "line": "",
-          "idx": 2,
-          "pickName": "X2 : nul ou Paris FC",
-          "odd": 1.322,
-          "p": 0.7482,
-          "result": "perdu",
-          "score": "1-0"
-        }
-      ],
-      "manualStatus": null,
-      "status": "perdu"
-    }
-  ],
-  "day": "2026-12-17",
-  "lastAnalysis": "2026-12-17T09:32:41Z",
   "rejected": [],
   "tg": {
     "offset": 177479724,
     "chatId": 6371892388,
     "botUsername": "MyownfuturBot"
   },
-  "usedToday": 15
+  "lastAnalysis": "2026-12-17T16:05:49Z"
 }
