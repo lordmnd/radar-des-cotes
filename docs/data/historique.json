@@ -1,4 +1,121 @@
 {
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T11:10:56Z",
+    "eventsScanned": 42,
+    "valueBets": 3,
+    "top": [
+      {
+        "eventId": "071f9e0e91b0a046d4ea64ceb0634310",
+        "sportKey": "soccer_epl",
+        "league": "Premier League",
+        "home": "Manchester City",
+        "away": "Hull City",
+        "kickoff": "2026-12-19T15:00:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 2,
+        "pick": "2",
+        "pickName": "Victoire Hull City",
+        "names": [
+          "Victoire Manchester City",
+          "Match nul",
+          "Victoire Hull City"
+        ],
+        "odd": 12.4,
+        "p": 0.0878,
+        "fairOdd": 11.389,
+        "ev": 0.0888,
+        "quality": 0.0253,
+        "kelly": 0.0078,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.26,
+          7.1,
+          12.4
+        ],
+        "refOdds": [
+          1.25,
+          7.17,
+          10.21
+        ],
+        "margin1x": 0.0151
+      },
+      {
+        "eventId": "2d1953b6e59e78fc4fa48b33501f0ed4",
+        "sportKey": "soccer_italy_serie_a",
+        "league": "Serie A",
+        "home": "Lecce",
+        "away": "Inter Milan",
+        "kickoff": "2026-12-18T19:45:00Z",
+        "market": "Handicap asiatique",
+        "marketKey": "spreads",
+        "line": "1.5",
+        "idx": 1,
+        "pick": "H2 -1,5",
+        "pickName": "Inter Milan -1,5",
+        "names": [
+          "Lecce +1,5",
+          "Inter Milan -1,5"
+        ],
+        "odd": 1.88,
+        "p": 0.5426,
+        "fairOdd": 1.843,
+        "ev": 0.0201,
+        "quality": 0.0214,
+        "kelly": 0.0228,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.07,
+          1.88
+        ],
+        "refOdds": [
+          2.14,
+          1.81
+        ],
+        "margin1x": 0.015
+      },
+      {
+        "eventId": "97932228df42d4a81f22f3863058756c",
+        "sportKey": "soccer_germany_bundesliga",
+        "league": "Bundesliga",
+        "home": "RB Leipzig",
+        "away": "Borussia Dortmund",
+        "kickoff": "2026-12-19T17:30:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 2,
+        "pick": "2",
+        "pickName": "Victoire Borussia Dortmund",
+        "names": [
+          "Victoire RB Leipzig",
+          "Match nul",
+          "Victoire Borussia Dortmund"
+        ],
+        "odd": 3.43,
+        "p": 0.3011,
+        "fairOdd": 3.322,
+        "ev": 0.0326,
+        "quality": 0.0208,
+        "kelly": 0.0134,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.03,
+          4.32,
+          3.43
+        ],
+        "refOdds": [
+          2.04,
+          4.34,
+          3.21
+        ],
+        "margin1x": 0.0156
+      }
+    ],
+    "combo": null
+  },
   "2026-12-17": {
     "date": "2026-12-17",
     "updatedAt": "2026-12-17T20:35:57Z",
@@ -1623,14 +1740,6 @@
         "margin1x": 0.0158
       }
     ],
-    "combo": null
-  },
-  "2026-11-18": {
-    "date": "2026-11-18",
-    "updatedAt": "2026-11-18T19:07:13Z",
-    "eventsScanned": 0,
-    "valueBets": 0,
-    "top": [],
     "combo": null
   }
 }
