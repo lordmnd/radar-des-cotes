@@ -1,13 +1,4 @@
 {
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
-  "day": "2026-12-18",
-  "rejected": [],
-  "bankroll0": 80,
-  "lastAnalysis": "2026-12-18T11:10:56Z",
   "log": [
     {
       "at": "2026-11-20T08:22:05Z",
@@ -246,6 +237,9 @@
     "soccer_germany_bundesliga": "2026-12-18T11:10:56.9775653Z",
     "soccer_germany_bundesliga2": "2026-12-18T11:10:56.9775653Z"
   },
+  "remaining": 328,
+  "nextBet": 2,
+  "bankroll0": 80,
   "bets": [
     {
       "n": 1,
@@ -292,8 +286,15 @@
       "status": "perdu"
     }
   ],
-  "remaining": 328,
+  "day": "2026-12-18",
+  "rejected": [],
   "usedToday": 18,
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
+  },
+  "lastAnalysis": "2026-12-18T16:48:37Z",
   "events": {
     "782e788027c3b83404872cc28710d661": {
       "eventId": "782e788027c3b83404872cc28710d661",
@@ -1603,6 +1604,5 @@
         }
       ]
     }
-  },
-  "nextBet": 2
+  }
 }
