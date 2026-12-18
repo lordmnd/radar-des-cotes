@@ -1,9 +1,9 @@
 {
   "2026-12-18": {
     "date": "2026-12-18",
-    "updatedAt": "2026-12-18T16:48:37Z",
-    "eventsScanned": 42,
-    "valueBets": 3,
+    "updatedAt": "2026-12-18T21:01:32Z",
+    "eventsScanned": 35,
+    "valueBets": 2,
     "top": [
       {
         "eventId": "071f9e0e91b0a046d4ea64ceb0634310",
@@ -41,40 +41,6 @@
           10.21
         ],
         "margin1x": 0.0151
-      },
-      {
-        "eventId": "2d1953b6e59e78fc4fa48b33501f0ed4",
-        "sportKey": "soccer_italy_serie_a",
-        "league": "Serie A",
-        "home": "Lecce",
-        "away": "Inter Milan",
-        "kickoff": "2026-12-18T19:45:00Z",
-        "market": "Handicap asiatique",
-        "marketKey": "spreads",
-        "line": "1.5",
-        "idx": 1,
-        "pick": "H2 -1,5",
-        "pickName": "Inter Milan -1,5",
-        "names": [
-          "Lecce +1,5",
-          "Inter Milan -1,5"
-        ],
-        "odd": 1.88,
-        "p": 0.5426,
-        "fairOdd": 1.843,
-        "ev": 0.0201,
-        "quality": 0.0214,
-        "kelly": 0.0228,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.07,
-          1.88
-        ],
-        "refOdds": [
-          2.14,
-          1.81
-        ],
-        "margin1x": 0.015
       },
       {
         "eventId": "97932228df42d4a81f22f3863058756c",
