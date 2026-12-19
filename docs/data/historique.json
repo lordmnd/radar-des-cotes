@@ -1,4 +1,124 @@
 {
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-19T11:47:57Z",
+    "eventsScanned": 62,
+    "valueBets": 9,
+    "top": [
+      {
+        "eventId": "e37452b3e3fadd50727efd890672c99b",
+        "sportKey": "soccer_spain_la_liga",
+        "league": "La Liga",
+        "home": "Getafe",
+        "away": "Levante",
+        "kickoff": "2026-12-20T17:30:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 1,
+        "pick": "N",
+        "pickName": "Match nul",
+        "names": [
+          "Victoire Getafe",
+          "Match nul",
+          "Victoire Levante"
+        ],
+        "odd": 3.38,
+        "p": 0.3131,
+        "fairOdd": 3.194,
+        "ev": 0.0581,
+        "quality": 0.0371,
+        "kelly": 0.0244,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.44,
+          3.38,
+          3.23
+        ],
+        "refOdds": [
+          2.52,
+          3.1,
+          3.23
+        ],
+        "margin1x": 0.0153
+      },
+      {
+        "eventId": "2876473402d898662157c4c2fbf7a033",
+        "sportKey": "soccer_italy_serie_a",
+        "league": "Serie A",
+        "home": "Genoa",
+        "away": "Udinese",
+        "kickoff": "2026-12-20T17:00:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 1,
+        "pick": "N",
+        "pickName": "Match nul",
+        "names": [
+          "Victoire Genoa",
+          "Match nul",
+          "Victoire Udinese"
+        ],
+        "odd": 3.31,
+        "p": 0.3161,
+        "fairOdd": 3.164,
+        "ev": 0.0462,
+        "quality": 0.03,
+        "kelly": 0.02,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.32,
+          3.31,
+          3.54
+        ],
+        "refOdds": [
+          2.34,
+          3.07,
+          3.62
+        ],
+        "margin1x": 0.0156
+      },
+      {
+        "eventId": "14c4687a6704cdfd2e1fbec6e1830d9d",
+        "sportKey": "soccer_italy_serie_a",
+        "league": "Serie A",
+        "home": "Fiorentina",
+        "away": "Bologna",
+        "kickoff": "2026-12-20T11:30:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 0,
+        "pick": "1",
+        "pickName": "Victoire Fiorentina",
+        "names": [
+          "Victoire Fiorentina",
+          "Match nul",
+          "Victoire Bologna"
+        ],
+        "odd": 2.32,
+        "p": 0.4452,
+        "fairOdd": 2.246,
+        "ev": 0.033,
+        "quality": 0.0286,
+        "kelly": 0.025,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.32,
+          3.44,
+          3.42
+        ],
+        "refOdds": [
+          2.19,
+          3.42,
+          3.54
+        ],
+        "margin1x": 0.0141
+      }
+    ],
+    "combo": null
+  },
   "2026-12-18": {
     "date": "2026-12-18",
     "updatedAt": "2026-12-18T21:01:32Z",
@@ -1627,85 +1747,5 @@
       "verifiedAt": "2026-11-20T08:22:05Z",
       "notifiedAt": "2026-11-20T08:22:05Z"
     }
-  },
-  "2026-11-19": {
-    "date": "2026-11-19",
-    "updatedAt": "2026-11-19T18:34:36Z",
-    "eventsScanned": 12,
-    "valueBets": 2,
-    "top": [
-      {
-        "eventId": "dcee36f9b8a9989972b6d4ddde76c4c7",
-        "sportKey": "soccer_spain_la_liga",
-        "league": "La Liga",
-        "home": "Athletic Bilbao",
-        "away": "Espanyol",
-        "kickoff": "2026-11-20T20:00:00Z",
-        "market": "Buts",
-        "marketKey": "totals",
-        "line": "2.5",
-        "idx": 0,
-        "pick": "+2,5",
-        "pickName": "Plus de 2,5 buts",
-        "names": [
-          "Plus de 2,5 buts",
-          "Moins de 2,5 buts"
-        ],
-        "odd": 1.92,
-        "p": 0.5328,
-        "fairOdd": 1.877,
-        "ev": 0.0231,
-        "quality": 0.0241,
-        "kelly": 0.0251,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          1.92,
-          2.02
-        ],
-        "refOdds": [
-          1.83,
-          2.08
-        ],
-        "margin1x": 0.0159
-      },
-      {
-        "eventId": "5dcc9d2b0da87770a4f49e924275be39",
-        "sportKey": "soccer_france_ligue_one",
-        "league": "Ligue 1",
-        "home": "Troyes",
-        "away": "Le Havre",
-        "kickoff": "2026-11-20T19:45:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 1,
-        "pick": "N",
-        "pickName": "Match nul",
-        "names": [
-          "Victoire Troyes",
-          "Match nul",
-          "Victoire Le Havre"
-        ],
-        "odd": 3.69,
-        "p": 0.2801,
-        "fairOdd": 3.57,
-        "ev": 0.0337,
-        "quality": 0.0203,
-        "kelly": 0.0125,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.19,
-          3.69,
-          3.47
-        ],
-        "refOdds": [
-          2.24,
-          3.45,
-          3.4
-        ],
-        "margin1x": 0.0158
-      }
-    ],
-    "combo": null
   }
 }
