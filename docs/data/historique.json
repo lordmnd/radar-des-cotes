@@ -1,78 +1,10 @@
 {
   "2026-12-20": {
     "date": "2026-12-20",
-    "updatedAt": "2026-12-20T07:54:56Z",
-    "eventsScanned": 25,
-    "valueBets": 4,
+    "updatedAt": "2026-12-20T14:17:09Z",
+    "eventsScanned": 13,
+    "valueBets": 1,
     "top": [
-      {
-        "eventId": "e659a79df5633ddadf312a6330fbc67b",
-        "sportKey": "soccer_epl",
-        "league": "Premier League",
-        "home": "Brighton and Hove Albion",
-        "away": "Ipswich Town",
-        "kickoff": "2026-12-20T14:00:00Z",
-        "market": "Handicap asiatique",
-        "marketKey": "spreads",
-        "line": "-1.5",
-        "idx": 0,
-        "pick": "H1 -1,5",
-        "pickName": "Brighton and Hove Albion -1,5",
-        "names": [
-          "Brighton and Hove Albion -1,5",
-          "Ipswich Town +1,5"
-        ],
-        "odd": 1.96,
-        "p": 0.5221,
-        "fairOdd": 1.916,
-        "ev": 0.0232,
-        "quality": 0.0237,
-        "kelly": 0.0242,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          1.96,
-          1.98
-        ],
-        "refOdds": [
-          1.88,
-          2.05
-        ],
-        "margin1x": 0.0153
-      },
-      {
-        "eventId": "d77966ec6ba0c8de6c15541c939b1485",
-        "sportKey": "soccer_epl",
-        "league": "Premier League",
-        "home": "Sunderland",
-        "away": "Crystal Palace",
-        "kickoff": "2026-12-20T14:00:00Z",
-        "market": "Buts",
-        "marketKey": "totals",
-        "line": "2.5",
-        "idx": 1,
-        "pick": "-2,5",
-        "pickName": "Moins de 2,5 buts",
-        "names": [
-          "Plus de 2,5 buts",
-          "Moins de 2,5 buts"
-        ],
-        "odd": 1.88,
-        "p": 0.543,
-        "fairOdd": 1.841,
-        "ev": 0.0209,
-        "quality": 0.0223,
-        "kelly": 0.0238,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.07,
-          1.88
-        ],
-        "refOdds": [
-          2.13,
-          1.8
-        ],
-        "margin1x": 0.015
-      },
       {
         "eventId": "b6df888a4e89e3e431437e7d5bc8c56b",
         "sportKey": "soccer_spain_la_liga",
@@ -111,87 +43,7 @@
         "margin1x": 0.0156
       }
     ],
-    "combo": {
-      "legs": [
-        {
-          "eventId": "d77966ec6ba0c8de6c15541c939b1485",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Sunderland",
-          "away": "Crystal Palace",
-          "kickoff": "2026-12-20T14:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "names": [
-            "Plus de 2,5 buts",
-            "Moins de 2,5 buts"
-          ],
-          "odd": 1.88,
-          "p": 0.543,
-          "fairOdd": 1.841,
-          "ev": 0.0209,
-          "quality": 0.0223,
-          "kelly": 0.0238,
-          "refSource": "Pinnacle",
-          "odds1x": [
-            2.07,
-            1.88
-          ],
-          "refOdds": [
-            2.13,
-            1.8
-          ],
-          "margin1x": 0.015
-        },
-        {
-          "eventId": "e659a79df5633ddadf312a6330fbc67b",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Brighton and Hove Albion",
-          "away": "Ipswich Town",
-          "kickoff": "2026-12-20T14:00:00Z",
-          "market": "Handicap asiatique",
-          "marketKey": "spreads",
-          "line": "-1.5",
-          "idx": 0,
-          "pick": "H1 -1,5",
-          "pickName": "Brighton and Hove Albion -1,5",
-          "names": [
-            "Brighton and Hove Albion -1,5",
-            "Ipswich Town +1,5"
-          ],
-          "odd": 1.96,
-          "p": 0.5221,
-          "fairOdd": 1.916,
-          "ev": 0.0232,
-          "quality": 0.0237,
-          "kelly": 0.0242,
-          "refSource": "Pinnacle",
-          "odds1x": [
-            1.96,
-            1.98
-          ],
-          "refOdds": [
-            1.88,
-            2.05
-          ],
-          "margin1x": 0.0153
-        }
-      ],
-      "totalOdds": 3.685,
-      "prob": 0.2835,
-      "ev": 0.0446,
-      "stakePct": 0.0042,
-      "signature": "d77966ec6ba0c8de6c15541c939b1485|totals|2.5|1~e659a79df5633ddadf312a6330fbc67b|spreads|-1.5|0",
-      "firstKickoff": "2026-12-20T14:00:00Z",
-      "verified": true,
-      "verifiedAt": "2026-12-20T07:54:56Z",
-      "notifiedAt": "2026-12-20T07:54:56Z"
-    }
+    "combo": null
   },
   "2026-12-19": {
     "date": "2026-12-19",
