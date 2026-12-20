@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-20T18:44:38Z",
+  "generatedAt": "2026-12-20T21:58:09Z",
   "creditsRemaining": 288,
   "creditsUsedToday": 22,
   "dailyBudget": 24,
@@ -34,6 +34,12 @@
       "status": "pas de match"
     },
     {
+      "key": "soccer_italy_serie_a",
+      "name": "Serie A",
+      "events": 0,
+      "status": "pas de match"
+    },
+    {
       "key": "soccer_italy_serie_b",
       "name": "Serie B",
       "events": 0,
@@ -52,36 +58,29 @@
       "status": "hors saison"
     },
     {
-      "key": "soccer_italy_serie_a",
-      "name": "Serie A",
+      "key": "soccer_spain_segunda_division",
+      "name": "La Liga 2",
       "events": 1,
       "status": "cache",
-      "ageHours": 10.8
+      "ageHours": 14.1
     },
     {
       "key": "soccer_spain_la_liga",
       "name": "La Liga",
-      "events": 2,
+      "events": 1,
       "status": "cache",
-      "ageHours": 10.8
-    },
-    {
-      "key": "soccer_spain_segunda_division",
-      "name": "La Liga 2",
-      "events": 2,
-      "status": "cache",
-      "ageHours": 10.8
+      "ageHours": 14.1
     },
     {
       "key": "soccer_epl",
       "name": "Premier League",
       "events": 1,
       "status": "cache",
-      "ageHours": 10.8
+      "ageHours": 14.1
     }
   ],
-  "eventsScanned": 4,
-  "eventsWith1xbet": 4,
+  "eventsScanned": 1,
+  "eventsWith1xbet": 1,
   "valueBets": 0,
   "top": [],
   "combo": null,
@@ -318,90 +317,6 @@
     "clvLegs": 6
   },
   "matches": [
-    {
-      "eventId": "552b63b2a82982737926242c050629ef",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Atalanta BC",
-      "away": "Napoli",
-      "kickoff": "2026-12-20T19:45:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.53,
-            3.98,
-            2.71
-          ],
-          "p": [
-            0.3978,
-            0.2459,
-            0.3563
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "f39ad3b2d7ee539f8c661ce41b931a29",
-      "sportKey": "soccer_spain_la_liga",
-      "league": "La Liga",
-      "home": "Deportivo La Coruña",
-      "away": "Real Madrid",
-      "kickoff": "2026-12-20T20:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            13.4,
-            7.42,
-            1.24
-          ],
-          "p": [
-            0.0651,
-            0.1184,
-            0.8165
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "3.5",
-          "odds1x": [
-            1.94,
-            2.0
-          ],
-          "p": [
-            0.5186,
-            0.4814
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "4ecd47d7e9602493f6177baab8226f98",
-      "sportKey": "soccer_spain_segunda_division",
-      "league": "La Liga 2",
-      "home": "CD Castellón",
-      "away": "Granada CF",
-      "kickoff": "2026-12-20T20:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.41,
-            4.92,
-            7.65
-          ],
-          "p": [
-            0.6825,
-            0.1972,
-            0.1203
-          ]
-        }
-      ]
-    },
     {
       "eventId": "725bda00c218e33bda085f87ce847b52",
       "sportKey": "soccer_spain_segunda_division",
