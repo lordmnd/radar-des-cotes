@@ -1,4 +1,14 @@
 {
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
+  },
+  "lastAnalysis": "2026-12-20T18:44:38Z",
+  "nextBet": 2,
+  "remaining": 288,
+  "bankroll0": 80,
+  "day": "2026-12-20",
   "events": {
     "a59c135ff20f24b122d68dc19653f8b5": {
       "eventId": "a59c135ff20f24b122d68dc19653f8b5",
@@ -2125,15 +2135,6 @@
       ]
     }
   },
-  "day": "2026-12-20",
-  "bankroll0": 80,
-  "usedToday": 20,
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
-  "nextBet": 2,
   "log": [
     {
       "at": "2026-11-21T12:31:31Z",
@@ -2311,7 +2312,7 @@
       "ev": 0.0446,
       "stakePct": 0.0042,
       "target": 2.5,
-      "status": "en attente",
+      "status": "perdu",
       "legs": [
         {
           "eventId": "d77966ec6ba0c8de6c15541c939b1485",
@@ -2328,7 +2329,9 @@
           "pickName": "Moins de 2,5 buts",
           "odd": 1.88,
           "p": 0.543,
-          "fairOdd": 1.841
+          "fairOdd": 1.841,
+          "score": "2-2",
+          "result": "perdu"
         },
         {
           "eventId": "e659a79df5633ddadf312a6330fbc67b",
@@ -2345,7 +2348,9 @@
           "pickName": "Brighton and Hove Albion -1,5",
           "odd": 1.96,
           "p": 0.5221,
-          "fairOdd": 1.916
+          "fairOdd": 1.916,
+          "score": "4-0",
+          "result": "gagné"
         }
       ]
     }
@@ -2396,7 +2401,6 @@
       "status": "perdu"
     }
   ],
-  "lastAnalysis": "2026-12-20T14:17:09Z",
   "fetched": {
     "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
     "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
@@ -2409,6 +2413,6 @@
     "soccer_germany_bundesliga": "2026-12-18T11:10:56.9775653Z",
     "soccer_germany_bundesliga2": "2026-12-20T07:54:56.9368002Z"
   },
-  "remaining": 290,
-  "rejected": []
+  "rejected": [],
+  "usedToday": 22
 }
