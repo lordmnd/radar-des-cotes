@@ -1,4 +1,198 @@
 {
+  "2026-12-20": {
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T07:54:56Z",
+    "eventsScanned": 25,
+    "valueBets": 4,
+    "top": [
+      {
+        "eventId": "e659a79df5633ddadf312a6330fbc67b",
+        "sportKey": "soccer_epl",
+        "league": "Premier League",
+        "home": "Brighton and Hove Albion",
+        "away": "Ipswich Town",
+        "kickoff": "2026-12-20T14:00:00Z",
+        "market": "Handicap asiatique",
+        "marketKey": "spreads",
+        "line": "-1.5",
+        "idx": 0,
+        "pick": "H1 -1,5",
+        "pickName": "Brighton and Hove Albion -1,5",
+        "names": [
+          "Brighton and Hove Albion -1,5",
+          "Ipswich Town +1,5"
+        ],
+        "odd": 1.96,
+        "p": 0.5221,
+        "fairOdd": 1.916,
+        "ev": 0.0232,
+        "quality": 0.0237,
+        "kelly": 0.0242,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.96,
+          1.98
+        ],
+        "refOdds": [
+          1.88,
+          2.05
+        ],
+        "margin1x": 0.0153
+      },
+      {
+        "eventId": "d77966ec6ba0c8de6c15541c939b1485",
+        "sportKey": "soccer_epl",
+        "league": "Premier League",
+        "home": "Sunderland",
+        "away": "Crystal Palace",
+        "kickoff": "2026-12-20T14:00:00Z",
+        "market": "Buts",
+        "marketKey": "totals",
+        "line": "2.5",
+        "idx": 1,
+        "pick": "-2,5",
+        "pickName": "Moins de 2,5 buts",
+        "names": [
+          "Plus de 2,5 buts",
+          "Moins de 2,5 buts"
+        ],
+        "odd": 1.88,
+        "p": 0.543,
+        "fairOdd": 1.841,
+        "ev": 0.0209,
+        "quality": 0.0223,
+        "kelly": 0.0238,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.07,
+          1.88
+        ],
+        "refOdds": [
+          2.13,
+          1.8
+        ],
+        "margin1x": 0.015
+      },
+      {
+        "eventId": "b6df888a4e89e3e431437e7d5bc8c56b",
+        "sportKey": "soccer_spain_la_liga",
+        "league": "La Liga",
+        "home": "Alavés",
+        "away": "Elche CF",
+        "kickoff": "2026-12-20T17:30:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 1,
+        "pick": "N",
+        "pickName": "Match nul",
+        "names": [
+          "Victoire Alavés",
+          "Match nul",
+          "Victoire Elche CF"
+        ],
+        "odd": 3.94,
+        "p": 0.2619,
+        "fairOdd": 3.818,
+        "ev": 0.0319,
+        "quality": 0.0184,
+        "kelly": 0.0108,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.84,
+          3.94,
+          4.58
+        ],
+        "refOdds": [
+          1.83,
+          3.67,
+          4.66
+        ],
+        "margin1x": 0.0156
+      }
+    ],
+    "combo": {
+      "legs": [
+        {
+          "eventId": "d77966ec6ba0c8de6c15541c939b1485",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "kickoff": "2026-12-20T14:00:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "names": [
+            "Plus de 2,5 buts",
+            "Moins de 2,5 buts"
+          ],
+          "odd": 1.88,
+          "p": 0.543,
+          "fairOdd": 1.841,
+          "ev": 0.0209,
+          "quality": 0.0223,
+          "kelly": 0.0238,
+          "refSource": "Pinnacle",
+          "odds1x": [
+            2.07,
+            1.88
+          ],
+          "refOdds": [
+            2.13,
+            1.8
+          ],
+          "margin1x": 0.015
+        },
+        {
+          "eventId": "e659a79df5633ddadf312a6330fbc67b",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Brighton and Hove Albion",
+          "away": "Ipswich Town",
+          "kickoff": "2026-12-20T14:00:00Z",
+          "market": "Handicap asiatique",
+          "marketKey": "spreads",
+          "line": "-1.5",
+          "idx": 0,
+          "pick": "H1 -1,5",
+          "pickName": "Brighton and Hove Albion -1,5",
+          "names": [
+            "Brighton and Hove Albion -1,5",
+            "Ipswich Town +1,5"
+          ],
+          "odd": 1.96,
+          "p": 0.5221,
+          "fairOdd": 1.916,
+          "ev": 0.0232,
+          "quality": 0.0237,
+          "kelly": 0.0242,
+          "refSource": "Pinnacle",
+          "odds1x": [
+            1.96,
+            1.98
+          ],
+          "refOdds": [
+            1.88,
+            2.05
+          ],
+          "margin1x": 0.0153
+        }
+      ],
+      "totalOdds": 3.685,
+      "prob": 0.2835,
+      "ev": 0.0446,
+      "stakePct": 0.0042,
+      "signature": "d77966ec6ba0c8de6c15541c939b1485|totals|2.5|1~e659a79df5633ddadf312a6330fbc67b|spreads|-1.5|0",
+      "firstKickoff": "2026-12-20T14:00:00Z",
+      "verified": true,
+      "verifiedAt": "2026-12-20T07:54:56Z",
+      "notifiedAt": "2026-12-20T07:54:56Z"
+    }
+  },
   "2026-12-19": {
     "date": "2026-12-19",
     "updatedAt": "2026-12-19T20:10:02Z",
@@ -1546,206 +1740,6 @@
       "verified": true,
       "verifiedAt": "2026-11-21T12:31:31Z",
       "notifiedAt": "2026-11-21T12:31:31Z"
-    }
-  },
-  "2026-11-20": {
-    "date": "2026-11-20",
-    "updatedAt": "2026-11-20T17:10:14Z",
-    "eventsScanned": 60,
-    "valueBets": 7,
-    "top": [
-      {
-        "eventId": "6ef39b0fd8839f6e93a3de32523e9807",
-        "sportKey": "soccer_epl",
-        "league": "Premier League",
-        "home": "Manchester City",
-        "away": "Fulham",
-        "kickoff": "2026-11-21T12:30:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 0,
-        "pick": "1",
-        "pickName": "Victoire Manchester City",
-        "names": [
-          "Victoire Manchester City",
-          "Match nul",
-          "Victoire Fulham"
-        ],
-        "odd": 1.45,
-        "p": 0.705,
-        "fairOdd": 1.418,
-        "ev": 0.0222,
-        "quality": 0.0336,
-        "kelly": 0.0494,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          1.45,
-          5.28,
-          7.22
-        ],
-        "refOdds": [
-          1.39,
-          5.53,
-          7.48
-        ],
-        "margin1x": 0.0176
-      },
-      {
-        "eventId": "d2113ca19873218496f8b2fe6c7e7c41",
-        "sportKey": "soccer_france_ligue_one",
-        "league": "Ligue 1",
-        "home": "Lille",
-        "away": "Lyon",
-        "kickoff": "2026-11-21T19:45:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 1,
-        "pick": "N",
-        "pickName": "Match nul",
-        "names": [
-          "Victoire Lille",
-          "Match nul",
-          "Victoire Lyon"
-        ],
-        "odd": 3.57,
-        "p": 0.2916,
-        "fairOdd": 3.43,
-        "ev": 0.0409,
-        "quality": 0.0252,
-        "kelly": 0.0159,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.32,
-          3.57,
-          3.29
-        ],
-        "refOdds": [
-          2.32,
-          3.32,
-          3.36
-        ],
-        "margin1x": 0.0151
-      },
-      {
-        "eventId": "d0128b7d64e40ca3f1ae1b288b47117a",
-        "sportKey": "soccer_germany_bundesliga",
-        "league": "Bundesliga",
-        "home": "Eintracht Frankfurt",
-        "away": "TSG Hoffenheim",
-        "kickoff": "2026-11-21T14:30:00Z",
-        "market": "Buts",
-        "marketKey": "totals",
-        "line": "3.5",
-        "idx": 0,
-        "pick": "+3,5",
-        "pickName": "Plus de 3,5 buts",
-        "names": [
-          "Plus de 3,5 buts",
-          "Moins de 3,5 buts"
-        ],
-        "odd": 1.98,
-        "p": 0.5172,
-        "fairOdd": 1.933,
-        "ev": 0.0241,
-        "quality": 0.0243,
-        "kelly": 0.0245,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          1.98,
-          1.96
-        ],
-        "refOdds": [
-          1.88,
-          2.01
-        ],
-        "margin1x": 0.0153
-      }
-    ],
-    "combo": {
-      "legs": [
-        {
-          "eventId": "6ef39b0fd8839f6e93a3de32523e9807",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Manchester City",
-          "away": "Fulham",
-          "kickoff": "2026-11-21T12:30:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 0,
-          "pick": "1",
-          "pickName": "Victoire Manchester City",
-          "names": [
-            "Victoire Manchester City",
-            "Match nul",
-            "Victoire Fulham"
-          ],
-          "odd": 1.45,
-          "p": 0.705,
-          "fairOdd": 1.418,
-          "ev": 0.0222,
-          "quality": 0.0336,
-          "kelly": 0.0494,
-          "refSource": "Pinnacle",
-          "odds1x": [
-            1.45,
-            5.28,
-            7.22
-          ],
-          "refOdds": [
-            1.39,
-            5.53,
-            7.48
-          ],
-          "margin1x": 0.0176
-        },
-        {
-          "eventId": "d0128b7d64e40ca3f1ae1b288b47117a",
-          "sportKey": "soccer_germany_bundesliga",
-          "league": "Bundesliga",
-          "home": "Eintracht Frankfurt",
-          "away": "TSG Hoffenheim",
-          "kickoff": "2026-11-21T14:30:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "3.5",
-          "idx": 0,
-          "pick": "+3,5",
-          "pickName": "Plus de 3,5 buts",
-          "names": [
-            "Plus de 3,5 buts",
-            "Moins de 3,5 buts"
-          ],
-          "odd": 1.98,
-          "p": 0.5172,
-          "fairOdd": 1.933,
-          "ev": 0.0241,
-          "quality": 0.0243,
-          "kelly": 0.0245,
-          "refSource": "Pinnacle",
-          "odds1x": [
-            1.98,
-            1.96
-          ],
-          "refOdds": [
-            1.88,
-            2.01
-          ],
-          "margin1x": 0.0153
-        }
-      ],
-      "totalOdds": 2.871,
-      "prob": 0.3646,
-      "ev": 0.0468,
-      "stakePct": 0.0063,
-      "signature": "6ef39b0fd8839f6e93a3de32523e9807|h2h||0~d0128b7d64e40ca3f1ae1b288b47117a|totals|3.5|0",
-      "firstKickoff": "2026-11-21T12:30:00Z",
-      "verified": true,
-      "verifiedAt": "2026-11-20T08:22:05Z",
-      "notifiedAt": "2026-11-20T08:22:05Z"
     }
   }
 }
