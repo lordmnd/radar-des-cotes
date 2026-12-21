@@ -1,48 +1,10 @@
 {
   "2026-12-21": {
     "date": "2026-12-21",
-    "updatedAt": "2026-12-21T07:19:26Z",
+    "updatedAt": "2026-12-21T17:06:50Z",
     "eventsScanned": 3,
-    "valueBets": 1,
-    "top": [
-      {
-        "eventId": "757d17128db67ba3b3eb351149229ff8",
-        "sportKey": "soccer_spain_la_liga",
-        "league": "La Liga",
-        "home": "Athletic Bilbao",
-        "away": "Real Betis",
-        "kickoff": "2026-12-21T20:00:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 0,
-        "pick": "1",
-        "pickName": "Victoire Athletic Bilbao",
-        "names": [
-          "Victoire Athletic Bilbao",
-          "Match nul",
-          "Victoire Real Betis"
-        ],
-        "odd": 2.01,
-        "p": 0.5094,
-        "fairOdd": 1.963,
-        "ev": 0.0238,
-        "quality": 0.0237,
-        "kelly": 0.0236,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.01,
-          3.88,
-          3.84
-        ],
-        "refOdds": [
-          1.92,
-          3.91,
-          3.94
-        ],
-        "margin1x": 0.0157
-      }
-    ],
+    "valueBets": 0,
+    "top": [],
     "combo": null
   },
   "2026-12-20": {
