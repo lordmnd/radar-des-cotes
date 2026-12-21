@@ -1,4 +1,50 @@
 {
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "updatedAt": "2026-12-21T07:19:26Z",
+    "eventsScanned": 3,
+    "valueBets": 1,
+    "top": [
+      {
+        "eventId": "757d17128db67ba3b3eb351149229ff8",
+        "sportKey": "soccer_spain_la_liga",
+        "league": "La Liga",
+        "home": "Athletic Bilbao",
+        "away": "Real Betis",
+        "kickoff": "2026-12-21T20:00:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 0,
+        "pick": "1",
+        "pickName": "Victoire Athletic Bilbao",
+        "names": [
+          "Victoire Athletic Bilbao",
+          "Match nul",
+          "Victoire Real Betis"
+        ],
+        "odd": 2.01,
+        "p": 0.5094,
+        "fairOdd": 1.963,
+        "ev": 0.0238,
+        "quality": 0.0237,
+        "kelly": 0.0236,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.01,
+          3.88,
+          3.84
+        ],
+        "refOdds": [
+          1.92,
+          3.91,
+          3.94
+        ],
+        "margin1x": 0.0157
+      }
+    ],
+    "combo": null
+  },
   "2026-12-20": {
     "date": "2026-12-20",
     "updatedAt": "2026-12-20T21:58:09Z",
@@ -1349,211 +1395,5 @@
     "valueBets": 0,
     "top": [],
     "combo": null
-  },
-  "2026-11-21": {
-    "date": "2026-11-21",
-    "updatedAt": "2026-11-21T19:49:15Z",
-    "eventsScanned": 24,
-    "valueBets": 5,
-    "top": [
-      {
-        "eventId": "7a62fe738bd20cfff6027c52fec05d51",
-        "sportKey": "soccer_spain_la_liga",
-        "league": "La Liga",
-        "home": "Getafe",
-        "away": "Atlético Madrid",
-        "kickoff": "2026-11-22T20:00:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 2,
-        "pick": "2",
-        "pickName": "Victoire Atlético Madrid",
-        "names": [
-          "Victoire Getafe",
-          "Match nul",
-          "Victoire Atlético Madrid"
-        ],
-        "odd": 1.66,
-        "p": 0.6266,
-        "fairOdd": 1.596,
-        "ev": 0.0401,
-        "quality": 0.0499,
-        "kelly": 0.0608,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          6.19,
-          4.0,
-          1.66
-        ],
-        "refOdds": [
-          6.51,
-          4.15,
-          1.56
-        ],
-        "margin1x": 0.014
-      },
-      {
-        "eventId": "e22f82b10fe71d230248b88fef87e58f",
-        "sportKey": "soccer_italy_serie_a",
-        "league": "Serie A",
-        "home": "Atalanta BC",
-        "away": "Inter Milan",
-        "kickoff": "2026-11-22T19:45:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 2,
-        "pick": "2",
-        "pickName": "Victoire Inter Milan",
-        "names": [
-          "Victoire Atalanta BC",
-          "Match nul",
-          "Victoire Inter Milan"
-        ],
-        "odd": 1.64,
-        "p": 0.6227,
-        "fairOdd": 1.606,
-        "ev": 0.0213,
-        "quality": 0.0268,
-        "kelly": 0.0332,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          5.03,
-          4.83,
-          1.64
-        ],
-        "refOdds": [
-          5.28,
-          4.79,
-          1.57
-        ],
-        "margin1x": 0.0156
-      },
-      {
-        "eventId": "4c2262eccc903b9b1792325d09451c0a",
-        "sportKey": "soccer_germany_bundesliga",
-        "league": "Bundesliga",
-        "home": "Augsburg",
-        "away": "FSV Mainz 05",
-        "kickoff": "2026-11-22T14:30:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 0,
-        "pick": "1",
-        "pickName": "Victoire Augsburg",
-        "names": [
-          "Victoire Augsburg",
-          "Match nul",
-          "Victoire FSV Mainz 05"
-        ],
-        "odd": 2.77,
-        "p": 0.3711,
-        "fairOdd": 2.695,
-        "ev": 0.028,
-        "quality": 0.0209,
-        "kelly": 0.0158,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.77,
-          4.16,
-          2.41
-        ],
-        "refOdds": [
-          2.62,
-          4.04,
-          2.49
-        ],
-        "margin1x": 0.0163
-      }
-    ],
-    "combo": {
-      "legs": [
-        {
-          "eventId": "e22f82b10fe71d230248b88fef87e58f",
-          "sportKey": "soccer_italy_serie_a",
-          "league": "Serie A",
-          "home": "Atalanta BC",
-          "away": "Inter Milan",
-          "kickoff": "2026-11-22T19:45:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 2,
-          "pick": "2",
-          "pickName": "Victoire Inter Milan",
-          "names": [
-            "Victoire Atalanta BC",
-            "Match nul",
-            "Victoire Inter Milan"
-          ],
-          "odd": 1.64,
-          "p": 0.6227,
-          "fairOdd": 1.606,
-          "ev": 0.0213,
-          "quality": 0.0268,
-          "kelly": 0.0332,
-          "refSource": "Pinnacle",
-          "odds1x": [
-            5.03,
-            4.83,
-            1.64
-          ],
-          "refOdds": [
-            5.28,
-            4.79,
-            1.57
-          ],
-          "margin1x": 0.0156
-        },
-        {
-          "eventId": "7a62fe738bd20cfff6027c52fec05d51",
-          "sportKey": "soccer_spain_la_liga",
-          "league": "La Liga",
-          "home": "Getafe",
-          "away": "Atlético Madrid",
-          "kickoff": "2026-11-22T20:00:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 2,
-          "pick": "2",
-          "pickName": "Victoire Atlético Madrid",
-          "names": [
-            "Victoire Getafe",
-            "Match nul",
-            "Victoire Atlético Madrid"
-          ],
-          "odd": 1.66,
-          "p": 0.6266,
-          "fairOdd": 1.596,
-          "ev": 0.0401,
-          "quality": 0.0499,
-          "kelly": 0.0608,
-          "refSource": "Pinnacle",
-          "odds1x": [
-            6.19,
-            4.0,
-            1.66
-          ],
-          "refOdds": [
-            6.51,
-            4.15,
-            1.56
-          ],
-          "margin1x": 0.014
-        }
-      ],
-      "totalOdds": 2.722,
-      "prob": 0.3902,
-      "ev": 0.0622,
-      "stakePct": 0.009,
-      "signature": "7a62fe738bd20cfff6027c52fec05d51|h2h||2~e22f82b10fe71d230248b88fef87e58f|h2h||2",
-      "firstKickoff": "2026-11-22T19:45:00Z",
-      "verified": true,
-      "verifiedAt": "2026-11-21T12:31:31Z",
-      "notifiedAt": "2026-11-21T12:31:31Z"
-    }
   }
 }
