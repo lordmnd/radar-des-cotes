@@ -1,10 +1,6 @@
 {
-  "lastAnalysis": "2026-12-22T19:11:09Z",
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
+  "remaining": 270,
+  "nextBet": 2,
   "bets": [
     {
       "n": 1,
@@ -51,139 +47,191 @@
       "status": "perdu"
     }
   ],
-  "events": {
-    "2d1953b6e59e78fc4fa48b33501f0ed4": {
-      "eventId": "2d1953b6e59e78fc4fa48b33501f0ed4",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Lecce",
-      "away": "Inter Milan",
-      "kickoff": "2026-12-18T19:45:00Z",
-      "markets": [
+  "log": [
+    {
+      "at": "2026-11-28T21:24:32Z",
+      "signature": "69fc06d019491be2aa1bf69b8f8041e3|h2h||2~c979bd4559d2d81a8e2fe8f2d4aec376|totals|3.5|0",
+      "totalOdds": 2.522,
+      "prob": 0.4219,
+      "ev": 0.0639,
+      "stakePct": 0.0105,
+      "target": 2.5,
+      "status": "gagné",
+      "legs": [
         {
+          "eventId": "69fc06d019491be2aa1bf69b8f8041e3",
+          "sportKey": "soccer_spain_la_liga",
+          "league": "La Liga",
+          "home": "Deportivo La Coruña",
+          "away": "Barcelona",
+          "kickoff": "2026-11-29T15:15:00Z",
+          "market": "1N2",
           "marketKey": "h2h",
           "line": "",
-          "odds1x": [
-            9.85,
-            6.14,
-            1.33
-          ],
-          "p": [
-            0.0882,
-            0.1505,
-            0.7612
-          ]
+          "idx": 2,
+          "pick": "2",
+          "pickName": "Victoire Barcelona",
+          "odd": 1.28,
+          "p": 0.8072,
+          "fairOdd": 1.239,
+          "closeFairOdd": 1.273,
+          "closeOdd1x": 1.27,
+          "closeSeenAt": "2026-11-29T11:02:57Z",
+          "score": "1-5",
+          "result": "gagné"
         },
         {
-          "marketKey": "spreads",
-          "line": "1.5",
-          "odds1x": [
-            2.07,
-            1.88
-          ],
-          "p": [
-            0.4574,
-            0.5426
-          ]
+          "eventId": "c979bd4559d2d81a8e2fe8f2d4aec376",
+          "sportKey": "soccer_italy_serie_a",
+          "league": "Serie A",
+          "home": "AS Roma",
+          "away": "Monza",
+          "kickoff": "2026-11-29T17:00:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "3.5",
+          "idx": 0,
+          "pick": "+3,5",
+          "pickName": "Plus de 3,5 buts",
+          "odd": 1.97,
+          "p": 0.5227,
+          "fairOdd": 1.913,
+          "closeFairOdd": 1.904,
+          "closeOdd1x": 1.89,
+          "closeSeenAt": "2026-11-29T11:02:57Z",
+          "score": "4-0",
+          "result": "gagné"
         }
       ]
     },
-    "47207b74621d2e64ed17987fcaf67b01": {
-      "eventId": "47207b74621d2e64ed17987fcaf67b01",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Hellas Verona",
-      "away": "Cremonese",
-      "kickoff": "2026-12-18T19:30:00Z",
-      "markets": [
+    {
+      "at": "2026-12-05T07:54:51Z",
+      "signature": "cd691e8b28d5b604d02299341205b52c|totals|2.5|1~e6ead961d2200d2a81bb31c2e3e4b09b|totals|2.5|1",
+      "totalOdds": 4.141,
+      "prob": 0.2547,
+      "ev": 0.0546,
+      "stakePct": 0.0043,
+      "target": 2.5,
+      "status": "gagné",
+      "legs": [
         {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.89,
-            3.48,
-            3.94
-          ],
-          "p": [
-            0.5141,
-            0.2675,
-            0.2184
-          ]
-        },
-        {
+          "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Newcastle United",
+          "away": "Sunderland",
+          "kickoff": "2026-12-06T14:00:00Z",
+          "market": "Buts",
           "marketKey": "totals",
           "line": "2.5",
-          "odds1x": [
-            1.78,
-            1.97
-          ],
-          "p": [
-            0.5093,
-            0.4907
-          ]
-        }
-      ]
-    },
-    "026080c40e97796947786400a5843ec9": {
-      "eventId": "026080c40e97796947786400a5843ec9",
-      "sportKey": "soccer_germany_bundesliga",
-      "league": "Bundesliga",
-      "home": "Bayern Munich",
-      "away": "Werder Bremen",
-      "kickoff": "2026-12-18T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.37,
-            6.05,
-            8.2
-          ],
-          "p": [
-            0.7265,
-            0.1528,
-            0.1208
-          ]
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "odd": 2.05,
+          "p": 0.5027,
+          "fairOdd": 1.989,
+          "closeFairOdd": 1.851,
+          "closeOdd1x": 1.9,
+          "closeSeenAt": "2026-12-06T13:16:38Z",
+          "score": "0-1",
+          "result": "gagné"
         },
         {
+          "eventId": "cd691e8b28d5b604d02299341205b52c",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Tottenham Hotspur",
+          "away": "Arsenal",
+          "kickoff": "2026-12-06T16:30:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "odd": 2.02,
+          "p": 0.5066,
+          "fairOdd": 1.974,
+          "closeFairOdd": 2.048,
+          "closeOdd1x": 1.97,
+          "closeSeenAt": "2026-12-06T13:16:38Z",
+          "score": "1-1",
+          "result": "gagné"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T07:54:56Z",
+      "signature": "d77966ec6ba0c8de6c15541c939b1485|totals|2.5|1~e659a79df5633ddadf312a6330fbc67b|spreads|-1.5|0",
+      "totalOdds": 3.685,
+      "prob": 0.2835,
+      "ev": 0.0446,
+      "stakePct": 0.0042,
+      "target": 2.5,
+      "status": "perdu",
+      "legs": [
+        {
+          "eventId": "d77966ec6ba0c8de6c15541c939b1485",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "kickoff": "2026-12-20T14:00:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "odd": 1.88,
+          "p": 0.543,
+          "fairOdd": 1.841,
+          "score": "2-2",
+          "result": "perdu"
+        },
+        {
+          "eventId": "e659a79df5633ddadf312a6330fbc67b",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Brighton and Hove Albion",
+          "away": "Ipswich Town",
+          "kickoff": "2026-12-20T14:00:00Z",
+          "market": "Handicap asiatique",
           "marketKey": "spreads",
           "line": "-1.5",
-          "odds1x": [
-            1.91,
-            2.03
-          ],
-          "p": [
-            0.5209,
-            0.4791
-          ]
+          "idx": 0,
+          "pick": "H1 -1,5",
+          "pickName": "Brighton and Hove Albion -1,5",
+          "odd": 1.96,
+          "p": 0.5221,
+          "fairOdd": 1.916,
+          "score": "4-0",
+          "result": "gagné"
         }
       ]
-    },
-    "96cbc54c1ea6c6e96fbd93cfab86b736": {
-      "eventId": "96cbc54c1ea6c6e96fbd93cfab86b736",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "West Bromwich Albion",
-      "away": "Sheffield United",
-      "kickoff": "2026-12-18T20:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.05,
-            3.3,
-            3.58
-          ],
-          "p": [
-            0.4496,
-            0.2877,
-            0.2627
-          ]
-        }
-      ]
-    },
+    }
+  ],
+  "lastAnalysis": "2026-12-22T19:11:09Z",
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
+  },
+  "usedToday": 0,
+  "fetched": {
+    "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
+    "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
+    "soccer_epl": "2026-12-21T17:06:50.9915344Z",
+    "soccer_efl_champ": "2026-12-19T11:47:57.3870374Z",
+    "soccer_spain_la_liga": "2026-12-21T17:06:50.9915344Z",
+    "soccer_spain_segunda_division": "2026-12-21T17:06:50.9915344Z",
+    "soccer_italy_serie_a": "2026-12-20T07:54:56.9368002Z",
+    "soccer_italy_serie_b": "2026-12-20T07:54:56.9368002Z",
+    "soccer_germany_bundesliga": "2026-12-18T11:10:56.9775653Z",
+    "soccer_germany_bundesliga2": "2026-12-20T07:54:56.9368002Z"
+  },
+  "rejected": [],
+  "events": {
     "b857ec611e5bcede079ed808e01ddc22": {
       "eventId": "b857ec611e5bcede079ed808e01ddc22",
       "sportKey": "soccer_italy_serie_a",
@@ -2141,186 +2189,6 @@
       ]
     }
   },
-  "usedToday": 0,
-  "fetched": {
-    "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
-    "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
-    "soccer_epl": "2026-12-21T17:06:50.9915344Z",
-    "soccer_efl_champ": "2026-12-19T11:47:57.3870374Z",
-    "soccer_spain_la_liga": "2026-12-21T17:06:50.9915344Z",
-    "soccer_spain_segunda_division": "2026-12-21T17:06:50.9915344Z",
-    "soccer_italy_serie_a": "2026-12-20T07:54:56.9368002Z",
-    "soccer_italy_serie_b": "2026-12-20T07:54:56.9368002Z",
-    "soccer_germany_bundesliga": "2026-12-18T11:10:56.9775653Z",
-    "soccer_germany_bundesliga2": "2026-12-20T07:54:56.9368002Z"
-  },
-  "day": "2026-12-22",
-  "rejected": [],
-  "bankroll0": 80,
-  "remaining": 270,
-  "log": [
-    {
-      "at": "2026-11-28T21:24:32Z",
-      "signature": "69fc06d019491be2aa1bf69b8f8041e3|h2h||2~c979bd4559d2d81a8e2fe8f2d4aec376|totals|3.5|0",
-      "totalOdds": 2.522,
-      "prob": 0.4219,
-      "ev": 0.0639,
-      "stakePct": 0.0105,
-      "target": 2.5,
-      "status": "gagné",
-      "legs": [
-        {
-          "eventId": "69fc06d019491be2aa1bf69b8f8041e3",
-          "sportKey": "soccer_spain_la_liga",
-          "league": "La Liga",
-          "home": "Deportivo La Coruña",
-          "away": "Barcelona",
-          "kickoff": "2026-11-29T15:15:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 2,
-          "pick": "2",
-          "pickName": "Victoire Barcelona",
-          "odd": 1.28,
-          "p": 0.8072,
-          "fairOdd": 1.239,
-          "closeFairOdd": 1.273,
-          "closeOdd1x": 1.27,
-          "closeSeenAt": "2026-11-29T11:02:57Z",
-          "score": "1-5",
-          "result": "gagné"
-        },
-        {
-          "eventId": "c979bd4559d2d81a8e2fe8f2d4aec376",
-          "sportKey": "soccer_italy_serie_a",
-          "league": "Serie A",
-          "home": "AS Roma",
-          "away": "Monza",
-          "kickoff": "2026-11-29T17:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "3.5",
-          "idx": 0,
-          "pick": "+3,5",
-          "pickName": "Plus de 3,5 buts",
-          "odd": 1.97,
-          "p": 0.5227,
-          "fairOdd": 1.913,
-          "closeFairOdd": 1.904,
-          "closeOdd1x": 1.89,
-          "closeSeenAt": "2026-11-29T11:02:57Z",
-          "score": "4-0",
-          "result": "gagné"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-05T07:54:51Z",
-      "signature": "cd691e8b28d5b604d02299341205b52c|totals|2.5|1~e6ead961d2200d2a81bb31c2e3e4b09b|totals|2.5|1",
-      "totalOdds": 4.141,
-      "prob": 0.2547,
-      "ev": 0.0546,
-      "stakePct": 0.0043,
-      "target": 2.5,
-      "status": "gagné",
-      "legs": [
-        {
-          "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Newcastle United",
-          "away": "Sunderland",
-          "kickoff": "2026-12-06T14:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "odd": 2.05,
-          "p": 0.5027,
-          "fairOdd": 1.989,
-          "closeFairOdd": 1.851,
-          "closeOdd1x": 1.9,
-          "closeSeenAt": "2026-12-06T13:16:38Z",
-          "score": "0-1",
-          "result": "gagné"
-        },
-        {
-          "eventId": "cd691e8b28d5b604d02299341205b52c",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Tottenham Hotspur",
-          "away": "Arsenal",
-          "kickoff": "2026-12-06T16:30:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "odd": 2.02,
-          "p": 0.5066,
-          "fairOdd": 1.974,
-          "closeFairOdd": 2.048,
-          "closeOdd1x": 1.97,
-          "closeSeenAt": "2026-12-06T13:16:38Z",
-          "score": "1-1",
-          "result": "gagné"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-20T07:54:56Z",
-      "signature": "d77966ec6ba0c8de6c15541c939b1485|totals|2.5|1~e659a79df5633ddadf312a6330fbc67b|spreads|-1.5|0",
-      "totalOdds": 3.685,
-      "prob": 0.2835,
-      "ev": 0.0446,
-      "stakePct": 0.0042,
-      "target": 2.5,
-      "status": "perdu",
-      "legs": [
-        {
-          "eventId": "d77966ec6ba0c8de6c15541c939b1485",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Sunderland",
-          "away": "Crystal Palace",
-          "kickoff": "2026-12-20T14:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "odd": 1.88,
-          "p": 0.543,
-          "fairOdd": 1.841,
-          "score": "2-2",
-          "result": "perdu"
-        },
-        {
-          "eventId": "e659a79df5633ddadf312a6330fbc67b",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Brighton and Hove Albion",
-          "away": "Ipswich Town",
-          "kickoff": "2026-12-20T14:00:00Z",
-          "market": "Handicap asiatique",
-          "marketKey": "spreads",
-          "line": "-1.5",
-          "idx": 0,
-          "pick": "H1 -1,5",
-          "pickName": "Brighton and Hove Albion -1,5",
-          "odd": 1.96,
-          "p": 0.5221,
-          "fairOdd": 1.916,
-          "score": "4-0",
-          "result": "gagné"
-        }
-      ]
-    }
-  ],
-  "nextBet": 2
+  "day": "2026-12-23",
+  "bankroll0": 80
 }
