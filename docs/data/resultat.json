@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-21T17:06:50Z",
+  "generatedAt": "2026-12-22T11:59:06Z",
   "creditsRemaining": 270,
-  "creditsUsedToday": 18,
-  "dailyBudget": 25,
+  "creditsUsedToday": 0,
+  "dailyBudget": 27,
   "minEv": 0.02,
   "comboTarget": 2.5,
   "legMinProb": 0.5,
@@ -28,8 +28,26 @@
       "status": "pas de match"
     },
     {
+      "key": "soccer_epl",
+      "name": "Premier League",
+      "events": 0,
+      "status": "pas de match"
+    },
+    {
       "key": "soccer_efl_champ",
       "name": "Championship",
+      "events": 0,
+      "status": "pas de match"
+    },
+    {
+      "key": "soccer_spain_la_liga",
+      "name": "La Liga",
+      "events": 0,
+      "status": "pas de match"
+    },
+    {
+      "key": "soccer_spain_segunda_division",
+      "name": "La Liga 2",
       "events": 0,
       "status": "pas de match"
     },
@@ -56,31 +74,10 @@
       "name": "2. Bundesliga",
       "events": 0,
       "status": "hors saison"
-    },
-    {
-      "key": "soccer_spain_segunda_division",
-      "name": "La Liga 2",
-      "events": 1,
-      "status": "à jour",
-      "ageHours": 0.0
-    },
-    {
-      "key": "soccer_spain_la_liga",
-      "name": "La Liga",
-      "events": 1,
-      "status": "à jour",
-      "ageHours": 0.0
-    },
-    {
-      "key": "soccer_epl",
-      "name": "Premier League",
-      "events": 1,
-      "status": "à jour",
-      "ageHours": 0.0
     }
   ],
-  "eventsScanned": 3,
-  "eventsWith1xbet": 3,
+  "eventsScanned": 0,
+  "eventsWith1xbet": 0,
   "valueBets": 0,
   "top": [],
   "combo": null,
@@ -260,91 +257,6 @@
     "avgClv": 0.0335,
     "clvLegs": 4
   },
-  "matches": [
-    {
-      "eventId": "725bda00c218e33bda085f87ce847b52",
-      "sportKey": "soccer_spain_segunda_division",
-      "league": "La Liga 2",
-      "home": "Celta Fortuna",
-      "away": "CD Eldense",
-      "kickoff": "2026-12-21T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.82,
-            3.44,
-            2.52
-          ],
-          "p": [
-            0.3347,
-            0.2836,
-            0.3817
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.82,
-            2.03
-          ],
-          "p": [
-            0.5093,
-            0.4907
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "757d17128db67ba3b3eb351149229ff8",
-      "sportKey": "soccer_spain_la_liga",
-      "league": "La Liga",
-      "home": "Athletic Bilbao",
-      "away": "Real Betis",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.98,
-            3.98,
-            3.84
-          ],
-          "p": [
-            0.5048,
-            0.2489,
-            0.2463
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "99bda48fd8bed04e7157ac15a1b50a9a",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "kickoff": "2026-12-21T20:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.13,
-            3.81,
-            3.52
-          ],
-          "p": [
-            0.4647,
-            0.2552,
-            0.2801
-          ]
-        }
-      ]
-    }
-  ],
+  "matches": [],
   "botUsername": "MyownfuturBot"
 }
