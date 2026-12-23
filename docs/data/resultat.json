@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-22T19:11:09Z",
+  "generatedAt": "2026-12-23T12:43:53Z",
   "creditsRemaining": 270,
   "creditsUsedToday": 0,
-  "dailyBudget": 27,
+  "dailyBudget": 30,
   "minEv": 0.02,
   "comboTarget": 2.5,
   "legMinProb": 0.5,
@@ -73,7 +73,7 @@
       "key": "soccer_germany_bundesliga2",
       "name": "2. Bundesliga",
       "events": 0,
-      "status": "hors saison"
+      "status": "pas de match"
     }
   ],
   "eventsScanned": 0,
