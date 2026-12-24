@@ -1,233 +1,12 @@
 {
-  "fetched": {
-    "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
-    "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
-    "soccer_epl": "2026-12-21T17:06:50.9915344Z",
-    "soccer_efl_champ": "2026-12-19T11:47:57.3870374Z",
-    "soccer_spain_la_liga": "2026-12-21T17:06:50.9915344Z",
-    "soccer_spain_segunda_division": "2026-12-21T17:06:50.9915344Z",
-    "soccer_italy_serie_a": "2026-12-20T07:54:56.9368002Z",
-    "soccer_italy_serie_b": "2026-12-20T07:54:56.9368002Z",
-    "soccer_germany_bundesliga": "2026-12-18T11:10:56.9775653Z",
-    "soccer_germany_bundesliga2": "2026-12-20T07:54:56.9368002Z"
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
   },
+  "usedToday": 0,
+  "remaining": 270,
   "events": {
-    "e659a79df5633ddadf312a6330fbc67b": {
-      "eventId": "e659a79df5633ddadf312a6330fbc67b",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Brighton and Hove Albion",
-      "away": "Ipswich Town",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.35,
-            5.74,
-            9.8
-          ],
-          "p": [
-            0.7499,
-            0.1594,
-            0.0907
-          ]
-        },
-        {
-          "marketKey": "spreads",
-          "line": "-1.5",
-          "odds1x": [
-            1.96,
-            1.98
-          ],
-          "p": [
-            0.5221,
-            0.4779
-          ]
-        }
-      ]
-    },
-    "d77966ec6ba0c8de6c15541c939b1485": {
-      "eventId": "d77966ec6ba0c8de6c15541c939b1485",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.45,
-            3.47,
-            3.13
-          ],
-          "p": [
-            0.387,
-            0.2962,
-            0.3168
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            2.07,
-            1.88
-          ],
-          "p": [
-            0.457,
-            0.543
-          ]
-        }
-      ]
-    },
-    "4f187b95a94aa710c1110225c05a7313": {
-      "eventId": "4f187b95a94aa710c1110225c05a7313",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.3,
-            3.39,
-            3.5
-          ],
-          "p": [
-            0.4168,
-            0.2969,
-            0.2862
-          ]
-        }
-      ]
-    },
-    "62a071dd8ec7c330800083b0cec9f74c": {
-      "eventId": "62a071dd8ec7c330800083b0cec9f74c",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "kickoff": "2026-12-20T16:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.41,
-            5.58,
-            7.8
-          ],
-          "p": [
-            0.7055,
-            0.1739,
-            0.1206
-          ]
-        },
-        {
-          "marketKey": "spreads",
-          "line": "-1.5",
-          "odds1x": [
-            2.06,
-            1.89
-          ],
-          "p": [
-            0.4779,
-            0.5221
-          ]
-        }
-      ]
-    },
-    "26db0f34cd9185b4ee432fa46b96cbcb": {
-      "eventId": "26db0f34cd9185b4ee432fa46b96cbcb",
-      "sportKey": "soccer_spain_la_liga",
-      "league": "La Liga",
-      "home": "Celta Vigo",
-      "away": "Atlético Madrid",
-      "kickoff": "2026-12-20T15:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.86,
-            3.48,
-            2.13
-          ],
-          "p": [
-            0.2431,
-            0.2881,
-            0.4689
-          ]
-        }
-      ]
-    },
-    "b6df888a4e89e3e431437e7d5bc8c56b": {
-      "eventId": "b6df888a4e89e3e431437e7d5bc8c56b",
-      "sportKey": "soccer_spain_la_liga",
-      "league": "La Liga",
-      "home": "Alavés",
-      "away": "Elche CF",
-      "kickoff": "2026-12-20T17:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.84,
-            3.94,
-            4.58
-          ],
-          "p": [
-            0.5336,
-            0.2619,
-            0.2045
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.93,
-            2.01
-          ],
-          "p": [
-            0.5119,
-            0.4881
-          ]
-        }
-      ]
-    },
-    "e37452b3e3fadd50727efd890672c99b": {
-      "eventId": "e37452b3e3fadd50727efd890672c99b",
-      "sportKey": "soccer_spain_la_liga",
-      "league": "La Liga",
-      "home": "Getafe",
-      "away": "Levante",
-      "kickoff": "2026-12-20T17:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.55,
-            3.31,
-            3.12
-          ],
-          "p": [
-            0.3892,
-            0.3024,
-            0.3083
-          ]
-        }
-      ]
-    },
     "f39ad3b2d7ee539f8c661ce41b931a29": {
       "eventId": "f39ad3b2d7ee539f8c661ce41b931a29",
       "sportKey": "soccer_spain_la_liga",
@@ -264,78 +43,6 @@
         }
       ]
     },
-    "7bcc2e2904ac67074348683ae376805b": {
-      "eventId": "7bcc2e2904ac67074348683ae376805b",
-      "sportKey": "soccer_spain_segunda_division",
-      "league": "La Liga 2",
-      "home": "Tenerife",
-      "away": "Oviedo",
-      "kickoff": "2026-12-20T15:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.45,
-            3.13,
-            3.17
-          ],
-          "p": [
-            0.3803,
-            0.3159,
-            0.3038
-          ]
-        }
-      ]
-    },
-    "a9d88281b1746b83bc9b7faa51689886": {
-      "eventId": "a9d88281b1746b83bc9b7faa51689886",
-      "sportKey": "soccer_spain_segunda_division",
-      "league": "La Liga 2",
-      "home": "Andorra CF",
-      "away": "Cádiz CF",
-      "kickoff": "2026-12-20T17:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.63,
-            4.23,
-            5.21
-          ],
-          "p": [
-            0.5936,
-            0.223,
-            0.1834
-          ]
-        }
-      ]
-    },
-    "5a118f006649487735ad8541c4190c49": {
-      "eventId": "5a118f006649487735ad8541c4190c49",
-      "sportKey": "soccer_spain_segunda_division",
-      "league": "La Liga 2",
-      "home": "Sporting Gijón",
-      "away": "Leganés",
-      "kickoff": "2026-12-20T17:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.0,
-            3.46,
-            3.94
-          ],
-          "p": [
-            0.4905,
-            0.2829,
-            0.2265
-          ]
-        }
-      ]
-    },
     "4ecd47d7e9602493f6177baab8226f98": {
       "eventId": "4ecd47d7e9602493f6177baab8226f98",
       "sportKey": "soccer_spain_segunda_division",
@@ -360,78 +67,6 @@
         }
       ]
     },
-    "e00b62b544ba4129ded230c9b0070d16": {
-      "eventId": "e00b62b544ba4129ded230c9b0070d16",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Torino",
-      "away": "Cagliari",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.11,
-            3.35,
-            4.12
-          ],
-          "p": [
-            0.4648,
-            0.2985,
-            0.2367
-          ]
-        }
-      ]
-    },
-    "3696f180e157affafd42bcf81e2e1f5f": {
-      "eventId": "3696f180e157affafd42bcf81e2e1f5f",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Venezia",
-      "away": "Monza",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.47,
-            3.45,
-            3.11
-          ],
-          "p": [
-            0.3945,
-            0.2916,
-            0.3139
-          ]
-        }
-      ]
-    },
-    "2876473402d898662157c4c2fbf7a033": {
-      "eventId": "2876473402d898662157c4c2fbf7a033",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Genoa",
-      "away": "Udinese",
-      "kickoff": "2026-12-20T17:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.32,
-            3.31,
-            3.54
-          ],
-          "p": [
-            0.4351,
-            0.3061,
-            0.2588
-          ]
-        }
-      ]
-    },
     "552b63b2a82982737926242c050629ef": {
       "eventId": "552b63b2a82982737926242c050629ef",
       "sportKey": "soccer_italy_serie_a",
@@ -452,66 +87,6 @@
             0.3978,
             0.2459,
             0.3563
-          ]
-        }
-      ]
-    },
-    "895db0c9cbd7d637d1f638734de9a2de": {
-      "eventId": "895db0c9cbd7d637d1f638734de9a2de",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "US Catanzaro 1929",
-      "away": "Arezzo",
-      "kickoff": "2026-12-20T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.77,
-            3.58,
-            4.42
-          ],
-          "p": [
-            0.5525,
-            0.2661,
-            0.1814
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.85,
-            1.89
-          ],
-          "p": [
-            0.4801,
-            0.5199
-          ]
-        }
-      ]
-    },
-    "a4ffd16f2876f9a4652014db1ab35f54": {
-      "eventId": "a4ffd16f2876f9a4652014db1ab35f54",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Palermo",
-      "away": "Virtus Entella",
-      "kickoff": "2026-12-20T16:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.4,
-            4.65,
-            7.1
-          ],
-          "p": [
-            0.6841,
-            0.1966,
-            0.1193
           ]
         }
       ]
@@ -601,14 +176,8 @@
       ]
     }
   },
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
-  "rejected": [],
-  "day": "2026-12-24",
-  "lastAnalysis": "2026-12-24T13:38:14Z",
+  "nextBet": 2,
+  "lastAnalysis": "2026-12-24T19:41:04Z",
   "log": [
     {
       "at": "2026-11-28T21:24:32Z",
@@ -773,7 +342,20 @@
       ]
     }
   ],
-  "usedToday": 0,
+  "day": "2026-12-24",
+  "rejected": [],
+  "fetched": {
+    "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
+    "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
+    "soccer_epl": "2026-12-21T17:06:50.9915344Z",
+    "soccer_efl_champ": "2026-12-19T11:47:57.3870374Z",
+    "soccer_spain_la_liga": "2026-12-21T17:06:50.9915344Z",
+    "soccer_spain_segunda_division": "2026-12-21T17:06:50.9915344Z",
+    "soccer_italy_serie_a": "2026-12-20T07:54:56.9368002Z",
+    "soccer_italy_serie_b": "2026-12-20T07:54:56.9368002Z",
+    "soccer_germany_bundesliga": "2026-12-18T11:10:56.9775653Z",
+    "soccer_germany_bundesliga2": "2026-12-20T07:54:56.9368002Z"
+  },
   "bets": [
     {
       "n": 1,
@@ -820,7 +402,5 @@
       "status": "perdu"
     }
   ],
-  "nextBet": 2,
-  "remaining": 270,
   "bankroll0": 80
 }
