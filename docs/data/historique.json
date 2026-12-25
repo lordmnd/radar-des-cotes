@@ -1,4 +1,12 @@
 {
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "updatedAt": "2026-12-25T12:39:45Z",
+    "eventsScanned": 20,
+    "valueBets": 0,
+    "top": [],
+    "combo": null
+  },
   "2026-12-24": {
     "date": "2026-12-24",
     "updatedAt": "2026-12-24T19:41:04Z",
@@ -1348,14 +1356,6 @@
         "margin1x": 0.0143
       }
     ],
-    "combo": null
-  },
-  "2026-11-25": {
-    "date": "2026-11-25",
-    "updatedAt": "2026-11-25T21:31:25Z",
-    "eventsScanned": 0,
-    "valueBets": 0,
-    "top": [],
     "combo": null
   }
 }
