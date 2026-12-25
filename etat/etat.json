@@ -85,27 +85,8 @@
       ]
     }
   },
-  "fetched": {
-    "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
-    "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
-    "soccer_epl": "2026-12-21T17:06:50.9915344Z",
-    "soccer_efl_champ": "2026-12-19T11:47:57.3870374Z",
-    "soccer_spain_la_liga": "2026-12-21T17:06:50.9915344Z",
-    "soccer_spain_segunda_division": "2026-12-21T17:06:50.9915344Z",
-    "soccer_italy_serie_a": "2026-12-20T07:54:56.9368002Z",
-    "soccer_italy_serie_b": "2026-12-20T07:54:56.9368002Z",
-    "soccer_germany_bundesliga": "2026-12-18T11:10:56.9775653Z",
-    "soccer_germany_bundesliga2": "2026-12-20T07:54:56.9368002Z"
-  },
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
+  "bankroll0": 80,
   "day": "2026-12-25",
-  "remaining": 270,
-  "lastAnalysis": "2026-12-24T19:41:04Z",
-  "rejected": [],
   "bets": [
     {
       "n": 1,
@@ -152,9 +133,21 @@
       "status": "perdu"
     }
   ],
-  "bankroll0": 80,
+  "rejected": [],
   "usedToday": 0,
-  "nextBet": 2,
+  "lastAnalysis": "2026-12-24T19:41:04Z",
+  "fetched": {
+    "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
+    "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
+    "soccer_epl": "2026-12-21T17:06:50.9915344Z",
+    "soccer_efl_champ": "2026-12-19T11:47:57.3870374Z",
+    "soccer_spain_la_liga": "2026-12-21T17:06:50.9915344Z",
+    "soccer_spain_segunda_division": "2026-12-21T17:06:50.9915344Z",
+    "soccer_italy_serie_a": "2026-12-20T07:54:56.9368002Z",
+    "soccer_italy_serie_b": "2026-12-20T07:54:56.9368002Z",
+    "soccer_germany_bundesliga": "2026-12-18T11:10:56.9775653Z",
+    "soccer_germany_bundesliga2": "2026-12-20T07:54:56.9368002Z"
+  },
   "log": [
     {
       "at": "2026-11-28T21:24:32Z",
@@ -318,5 +311,12 @@
         }
       ]
     }
-  ]
+  ],
+  "nextBet": 2,
+  "remaining": 270,
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
+  }
 }
