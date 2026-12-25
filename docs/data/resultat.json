@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-25T12:39:45Z",
+  "generatedAt": "2026-12-25T19:03:31Z",
   "creditsRemaining": 261,
   "creditsUsedToday": 9,
-  "dailyBudget": 38,
+  "dailyBudget": 37,
   "minEv": 0.02,
   "comboTarget": 2.5,
   "legMinProb": 0.5,
@@ -61,22 +61,22 @@
       "key": "soccer_epl",
       "name": "Premier League",
       "events": 7,
-      "status": "à jour",
-      "ageHours": 0.0
+      "status": "cache",
+      "ageHours": 6.4
     },
     {
       "key": "soccer_efl_champ",
       "name": "Championship",
       "events": 12,
-      "status": "à jour",
-      "ageHours": 0.0
+      "status": "cache",
+      "ageHours": 6.4
     },
     {
       "key": "soccer_italy_serie_b",
       "name": "Serie B",
       "events": 1,
-      "status": "à jour",
-      "ageHours": 0.0
+      "status": "cache",
+      "ageHours": 6.4
     }
   ],
   "eventsScanned": 20,
