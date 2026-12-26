@@ -1,4 +1,6 @@
 {
+  "usedToday": 0,
+  "day": "2026-12-27",
   "events": {
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
       "eventId": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -829,12 +831,6 @@
       ]
     }
   },
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
-  "usedToday": 15,
   "log": [
     {
       "at": "2026-11-28T21:24:32Z",
@@ -999,10 +995,11 @@
       ]
     }
   ],
+  "rejected": [],
   "remaining": 246,
+  "bankroll0": 80,
   "lastAnalysis": "2026-12-26T20:30:06Z",
   "nextBet": 2,
-  "day": "2026-12-26",
   "bets": [
     {
       "n": 1,
@@ -1049,8 +1046,11 @@
       "status": "perdu"
     }
   ],
-  "bankroll0": 80,
-  "rejected": [],
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
+  },
   "fetched": {
     "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
     "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
