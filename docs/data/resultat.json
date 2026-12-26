@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-26T10:31:17Z",
+  "generatedAt": "2026-12-26T16:40:34Z",
   "creditsRemaining": 252,
   "creditsUsedToday": 9,
   "dailyBudget": 40,
@@ -24,6 +24,12 @@
     {
       "key": "soccer_france_ligue_two",
       "name": "Ligue 2",
+      "events": 0,
+      "status": "pas de match"
+    },
+    {
+      "key": "soccer_efl_champ",
+      "name": "Championship",
       "events": 0,
       "status": "pas de match"
     },
@@ -60,27 +66,20 @@
     {
       "key": "soccer_epl",
       "name": "Premier League",
-      "events": 10,
-      "status": "à jour",
-      "ageHours": 0.0
-    },
-    {
-      "key": "soccer_efl_champ",
-      "name": "Championship",
-      "events": 12,
-      "status": "à jour",
-      "ageHours": 0.0
+      "events": 5,
+      "status": "cache",
+      "ageHours": 6.2
     },
     {
       "key": "soccer_italy_serie_b",
       "name": "Serie B",
-      "events": 10,
-      "status": "à jour",
-      "ageHours": 0.0
+      "events": 9,
+      "status": "cache",
+      "ageHours": 6.2
     }
   ],
-  "eventsScanned": 32,
-  "eventsWith1xbet": 32,
+  "eventsScanned": 14,
+  "eventsWith1xbet": 14,
   "valueBets": 1,
   "top": [
     {
@@ -300,486 +299,6 @@
   },
   "matches": [
     {
-      "eventId": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "kickoff": "2026-12-26T12:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.18,
-            3.65,
-            3.54
-          ],
-          "p": [
-            0.4518,
-            0.2745,
-            0.2737
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.86,
-            2.1
-          ],
-          "p": [
-            0.5366,
-            0.4634
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "a85c893b7b5227423127b9fdfaa08c8c",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Bolton Wanderers",
-      "away": "Burnley",
-      "kickoff": "2026-12-26T12:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.34,
-            3.58,
-            2.75
-          ],
-          "p": [
-            0.4169,
-            0.2539,
-            0.3292
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "4ef09d78018f0bcc1c0d7365760e00a8",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Sheffield United",
-      "away": "Middlesbrough",
-      "kickoff": "2026-12-26T12:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.23,
-            3.46,
-            2.12
-          ],
-          "p": [
-            0.28,
-            0.2703,
-            0.4497
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.87,
-            1.87
-          ],
-          "p": [
-            0.4973,
-            0.5027
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "9f478edaec4fc063be0265735992857e",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Wolverhampton Wanderers",
-      "away": "Swansea City",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.54,
-            4.3,
-            5.3
-          ],
-          "p": [
-            0.619,
-            0.2137,
-            0.1673
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "3b30b37910c1a84cb509453cb81d898d",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Stoke City",
-      "away": "Wrexham AFC",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.18,
-            2.99,
-            3.61
-          ],
-          "p": [
-            0.4335,
-            0.321,
-            0.2456
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "d922f07d0e54f5fa9b184e49187b4d6d",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Portsmouth",
-      "away": "Watford",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.87,
-            3.48,
-            4.04
-          ],
-          "p": [
-            0.498,
-            0.2721,
-            0.2298
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "61bf45ee8c5c3d4adbe8352cdab1a3fc",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "West Ham United",
-      "away": "Norwich City",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.7,
-            3.96,
-            4.37
-          ],
-          "p": [
-            0.5621,
-            0.2339,
-            0.204
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "b5e0cc7b85ce8076bc34ed6def01a063",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Lincoln City",
-      "away": "West Bromwich Albion",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.94,
-            3.3,
-            1.95
-          ],
-          "p": [
-            0.2382,
-            0.2897,
-            0.472
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "79dcbbbd67ed17ef1ca23339107867dc",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Preston North End",
-      "away": "Derby County",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.61,
-            3.18,
-            2.65
-          ],
-          "p": [
-            0.3498,
-            0.2926,
-            0.3576
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "314e3c225a7fd237280c9630b2cec9f2",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Cardiff City",
-      "away": "Millwall",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.03,
-            3.88,
-            3.12
-          ],
-          "p": [
-            0.4835,
-            0.2367,
-            0.2799
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "3.5",
-          "odds1x": [
-            1.99,
-            1.76
-          ],
-          "p": [
-            0.4763,
-            0.5237
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "1ce889191716c2463b6fc13c224fcdab",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Queens Park Rangers",
-      "away": "Bristol City",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.63,
-            4.05,
-            4.79
-          ],
-          "p": [
-            0.5859,
-            0.2332,
-            0.1809
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "328eadc860cab9e8fb910ea92bc52281",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Blackburn Rovers",
-      "away": "Birmingham City",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.37,
-            3.48,
-            2.06
-          ],
-          "p": [
-            0.2793,
-            0.2666,
-            0.4541
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.82,
-            1.92
-          ],
-          "p": [
-            0.5027,
-            0.4973
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "8e5dc78d8cc905482fadfab96edc31c3",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Charlton Athletic",
-      "away": "Southampton",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.69,
-            3.78,
-            1.87
-          ],
-          "p": [
-            0.2527,
-            0.2461,
-            0.5012
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "7064340b123ba9c9621fc6e531258efa",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Everton",
-      "away": "Sunderland",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.98,
-            3.58,
-            4.32
-          ],
-          "p": [
-            0.5024,
-            0.2793,
-            0.2183
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "e2a2fa09d2bd02cdc67c863c701b4d39",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Fulham",
-      "away": "Brighton and Hove Albion",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            4.45,
-            3.82,
-            1.89
-          ],
-          "p": [
-            0.2142,
-            0.2547,
-            0.5311
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "a9308d139486c3c9767c76add61aada4",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            4.83,
-            4.31,
-            1.74
-          ],
-          "p": [
-            0.2097,
-            0.2299,
-            0.5603
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Tottenham Hotspur",
-      "away": "Bournemouth",
-      "kickoff": "2026-12-26T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.29,
-            3.67,
-            3.27
-          ],
-          "p": [
-            0.4257,
-            0.2768,
-            0.2975
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "31bb32c2a600456b95235768d44f8abf",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Avellino",
-      "away": "Juve Stabia",
-      "kickoff": "2026-12-26T16:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.8,
-            3.78,
-            4.03
-          ],
-          "p": [
-            0.5277,
-            0.2547,
-            0.2176
-          ]
-        }
-      ]
-    },
-    {
       "eventId": "680ffa7384c1137e4ff2049506e55af2",
       "sportKey": "soccer_epl",
       "league": "Premier League",
@@ -883,30 +402,6 @@
             0.2006,
             0.2172,
             0.5822
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "ef2a18ca2b80e773c4191b515527af5e",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Mantova",
-      "away": "Padova",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.5,
-            4.33,
-            5.82
-          ],
-          "p": [
-            0.6366,
-            0.2119,
-            0.1514
           ]
         }
       ]
@@ -1027,6 +522,30 @@
             0.5366,
             0.2443,
             0.2191
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "ef2a18ca2b80e773c4191b515527af5e",
+      "sportKey": "soccer_italy_serie_b",
+      "league": "Serie B",
+      "home": "Mantova",
+      "away": "Padova",
+      "kickoff": "2026-12-27T14:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.5,
+            4.33,
+            5.82
+          ],
+          "p": [
+            0.6366,
+            0.2119,
+            0.1514
           ]
         }
       ]
