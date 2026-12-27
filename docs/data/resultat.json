@@ -1,9 +1,9 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-26T20:30:06Z",
-  "creditsRemaining": 246,
-  "creditsUsedToday": 15,
+  "generatedAt": "2026-12-27T12:01:32Z",
+  "creditsRemaining": 240,
+  "creditsUsedToday": 6,
   "dailyBudget": 40,
   "minEv": 0.02,
   "comboTarget": 2.5,
@@ -64,22 +64,22 @@
       "status": "pas de match"
     },
     {
-      "key": "soccer_italy_serie_b",
-      "name": "Serie B",
-      "events": 9,
-      "status": "à jour",
-      "ageHours": 0.0
-    },
-    {
       "key": "soccer_epl",
       "name": "Premier League",
       "events": 3,
       "status": "à jour",
       "ageHours": 0.0
+    },
+    {
+      "key": "soccer_italy_serie_b",
+      "name": "Serie B",
+      "events": 8,
+      "status": "à jour",
+      "ageHours": 0.0
     }
   ],
-  "eventsScanned": 12,
-  "eventsWith1xbet": 12,
+  "eventsScanned": 11,
+  "eventsWith1xbet": 11,
   "valueBets": 0,
   "top": [],
   "combo": null,
@@ -261,37 +261,25 @@
   },
   "matches": [
     {
-      "eventId": "32a32463c9642d094b2b9904ac953a75",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Modena",
-      "away": "Palermo",
-      "kickoff": "2026-12-27T11:30:00Z",
+      "eventId": "35e5fdddd98872b3c4efe4a58ce46563",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "kickoff": "2026-12-27T14:00:00Z",
       "markets": [
         {
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.25,
-            3.12,
-            3.27
+            5.38,
+            4.31,
+            1.67
           ],
           "p": [
-            0.409,
-            0.3169,
-            0.2741
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.77,
-            1.98
-          ],
-          "p": [
-            0.5094,
-            0.4906
+            0.1822,
+            0.2276,
+            0.5903
           ]
         }
       ]
@@ -308,14 +296,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.17,
-            3.22,
-            3.35
+            2.11,
+            3.14,
+            3.6
           ],
           "p": [
-            0.4357,
-            0.3059,
-            0.2584
+            0.4477,
+            0.3085,
+            0.2437
           ]
         }
       ]
@@ -337,9 +325,9 @@
             3.56
           ],
           "p": [
-            0.4863,
-            0.2579,
-            0.2558
+            0.4984,
+            0.2632,
+            0.2384
           ]
         }
       ]
@@ -361,9 +349,9 @@
             2.16
           ],
           "p": [
-            0.2568,
-            0.3037,
-            0.4395
+            0.2694,
+            0.3144,
+            0.4163
           ]
         }
       ]
@@ -385,9 +373,9 @@
             2.65
           ],
           "p": [
-            0.3109,
-            0.3439,
-            0.3452
+            0.3188,
+            0.3406,
+            0.3406
           ]
         }
       ]
@@ -404,14 +392,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.8,
-            3.82,
-            3.96
+            1.76,
+            3.85,
+            4.12
           ],
           "p": [
-            0.5372,
-            0.244,
-            0.2188
+            0.5289,
+            0.2557,
+            0.2154
           ]
         }
       ]
@@ -428,38 +416,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.5,
-            4.33,
-            5.82
+            1.42,
+            4.6,
+            6.75
           ],
           "p": [
-            0.6367,
-            0.2121,
-            0.1512
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "35e5fdddd98872b3c4efe4a58ce46563",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            4.83,
-            4.37,
-            1.73
-          ],
-          "p": [
-            0.1997,
-            0.2188,
-            0.5815
+            0.6789,
+            0.1971,
+            0.124
           ]
         }
       ]
@@ -476,14 +440,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            3.21,
-            3.5,
-            2.12
+            3.15,
+            3.4,
+            2.18
           ],
           "p": [
-            0.2781,
-            0.2806,
-            0.4413
+            0.2836,
+            0.2905,
+            0.4259
           ]
         }
       ]
@@ -500,14 +464,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.09,
-            3.9,
-            3.56
+            2.12,
+            3.77,
+            3.58
           ],
           "p": [
-            0.4581,
-            0.2569,
-            0.285
+            0.4605,
+            0.2625,
+            0.277
           ]
         }
       ]
@@ -529,9 +493,9 @@
             2.48
           ],
           "p": [
-            0.3158,
-            0.3235,
-            0.3607
+            0.3156,
+            0.3231,
+            0.3613
           ]
         }
       ]
@@ -553,9 +517,9 @@
             1.44
           ],
           "p": [
-            0.1112,
-            0.1842,
-            0.7046
+            0.1079,
+            0.1913,
+            0.7008
           ]
         }
       ]
