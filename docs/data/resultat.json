@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-27T12:01:32Z",
+  "generatedAt": "2026-12-27T18:06:06Z",
   "creditsRemaining": 240,
   "creditsUsedToday": 6,
   "dailyBudget": 40,
@@ -64,22 +64,22 @@
       "status": "pas de match"
     },
     {
-      "key": "soccer_epl",
-      "name": "Premier League",
-      "events": 3,
-      "status": "à jour",
-      "ageHours": 0.0
-    },
-    {
       "key": "soccer_italy_serie_b",
       "name": "Serie B",
-      "events": 8,
-      "status": "à jour",
-      "ageHours": 0.0
+      "events": 1,
+      "status": "cache",
+      "ageHours": 6.1
+    },
+    {
+      "key": "soccer_epl",
+      "name": "Premier League",
+      "events": 1,
+      "status": "cache",
+      "ageHours": 6.1
     }
   ],
-  "eventsScanned": 11,
-  "eventsWith1xbet": 11,
+  "eventsScanned": 2,
+  "eventsWith1xbet": 2,
   "valueBets": 0,
   "top": [],
   "combo": null,
@@ -260,222 +260,6 @@
     "clvLegs": 4
   },
   "matches": [
-    {
-      "eventId": "35e5fdddd98872b3c4efe4a58ce46563",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            5.38,
-            4.31,
-            1.67
-          ],
-          "p": [
-            0.1822,
-            0.2276,
-            0.5903
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "5b77e0ab68cd14c04418de52484a4195",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Arezzo",
-      "away": "Vicenza",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.11,
-            3.14,
-            3.6
-          ],
-          "p": [
-            0.4477,
-            0.3085,
-            0.2437
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "da0fa9622f3aa2d6a16348bef7819c92",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Cremonese",
-      "away": "Ascoli",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.95,
-            3.62,
-            3.56
-          ],
-          "p": [
-            0.4984,
-            0.2632,
-            0.2384
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "0d2f647dc5341d3308dfff76d331634f",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Virtus Entella",
-      "away": "Benevento",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.42,
-            3.18,
-            2.16
-          ],
-          "p": [
-            0.2694,
-            0.3144,
-            0.4163
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "ed51126bb981ccdc5f5eb1ce0a811f95",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Südtirol",
-      "away": "Carrarese",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.8,
-            2.93,
-            2.65
-          ],
-          "p": [
-            0.3188,
-            0.3406,
-            0.3406
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "f33d44439415cb0af0e83757a222d3fe",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "US Catanzaro 1929",
-      "away": "Empoli",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.76,
-            3.85,
-            4.12
-          ],
-          "p": [
-            0.5289,
-            0.2557,
-            0.2154
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "ef2a18ca2b80e773c4191b515527af5e",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Mantova",
-      "away": "Padova",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.42,
-            4.6,
-            6.75
-          ],
-          "p": [
-            0.6789,
-            0.1971,
-            0.124
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "72759da6fb4e8aabb71b26a68f4a6dfb",
-      "sportKey": "soccer_italy_serie_b",
-      "league": "Serie B",
-      "home": "Cesena FC",
-      "away": "Pisa",
-      "kickoff": "2026-12-27T16:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.15,
-            3.4,
-            2.18
-          ],
-          "p": [
-            0.2836,
-            0.2905,
-            0.4259
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "5b74cd66d034e40568553b0e702b69f1",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "kickoff": "2026-12-27T16:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.12,
-            3.77,
-            3.58
-          ],
-          "p": [
-            0.4605,
-            0.2625,
-            0.277
-          ]
-        }
-      ]
-    },
     {
       "eventId": "d82b64ce7620886067e5225b534eaf21",
       "sportKey": "soccer_italy_serie_b",
