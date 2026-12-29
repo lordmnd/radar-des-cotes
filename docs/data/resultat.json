@@ -1,9 +1,9 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-28T20:54:38Z",
-  "creditsRemaining": 228,
-  "creditsUsedToday": 12,
+  "generatedAt": "2026-12-29T11:43:51Z",
+  "creditsRemaining": 222,
+  "creditsUsedToday": 6,
   "dailyBudget": 40,
   "minEv": 0.02,
   "comboTarget": 2.5,
@@ -73,15 +73,164 @@
     {
       "key": "soccer_epl",
       "name": "Premier League",
-      "events": 3,
+      "events": 10,
       "status": "à jour",
       "ageHours": 0.0
     }
   ],
-  "eventsScanned": 15,
-  "eventsWith1xbet": 15,
-  "valueBets": 0,
-  "top": [],
+  "eventsScanned": 22,
+  "eventsWith1xbet": 22,
+  "valueBets": 4,
+  "top": [
+    {
+      "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "market": "1N2",
+      "marketKey": "h2h",
+      "line": "",
+      "idx": 2,
+      "pick": "2",
+      "pickName": "Victoire Bournemouth",
+      "names": [
+        "Victoire Crystal Palace",
+        "Match nul",
+        "Victoire Bournemouth"
+      ],
+      "odd": 2.1,
+      "p": 0.4878,
+      "fairOdd": 2.05,
+      "ev": 0.0244,
+      "quality": 0.0233,
+      "kelly": 0.0222,
+      "refSource": "Pinnacle",
+      "odds1x": [
+        3.58,
+        3.87,
+        2.1
+      ],
+      "refOdds": [
+        3.69,
+        3.82,
+        2.0
+      ],
+      "margin1x": 0.0139
+    },
+    {
+      "eventId": "59173e89b34c91bdb63264dfe7bc8d44",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "market": "1N2",
+      "marketKey": "h2h",
+      "line": "",
+      "idx": 0,
+      "pick": "1",
+      "pickName": "Victoire Coventry City",
+      "names": [
+        "Victoire Coventry City",
+        "Match nul",
+        "Victoire Brentford"
+      ],
+      "odd": 4.62,
+      "p": 0.2256,
+      "fairOdd": 4.432,
+      "ev": 0.0425,
+      "quality": 0.022,
+      "kelly": 0.0117,
+      "refSource": "Pinnacle",
+      "odds1x": [
+        4.62,
+        4.26,
+        1.77
+      ],
+      "refOdds": [
+        4.25,
+        4.21,
+        1.79
+      ],
+      "margin1x": 0.0162
+    },
+    {
+      "eventId": "9c2249676e25040a6e28e430b8067ed3",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "market": "1N2",
+      "marketKey": "h2h",
+      "line": "",
+      "idx": 0,
+      "pick": "1",
+      "pickName": "Victoire Ipswich Town",
+      "names": [
+        "Victoire Ipswich Town",
+        "Match nul",
+        "Victoire Chelsea"
+      ],
+      "odd": 5.39,
+      "p": 0.1939,
+      "fairOdd": 5.158,
+      "ev": 0.0449,
+      "quality": 0.0211,
+      "kelly": 0.0102,
+      "refSource": "Pinnacle",
+      "odds1x": [
+        5.39,
+        4.51,
+        1.64
+      ],
+      "refOdds": [
+        4.91,
+        4.41,
+        1.66
+      ],
+      "margin1x": 0.017
+    },
+    {
+      "eventId": "f75d58e41afc77de7f5e1fbf892a579d",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "market": "1N2",
+      "marketKey": "h2h",
+      "line": "",
+      "idx": 2,
+      "pick": "2",
+      "pickName": "Victoire Sunderland",
+      "names": [
+        "Victoire Manchester United",
+        "Match nul",
+        "Victoire Sunderland"
+      ],
+      "odd": 5.89,
+      "p": 0.1754,
+      "fairOdd": 5.701,
+      "ev": 0.0332,
+      "quality": 0.0148,
+      "kelly": 0.0068,
+      "refSource": "Pinnacle",
+      "odds1x": [
+        1.59,
+        4.57,
+        5.89
+      ],
+      "refOdds": [
+        1.6,
+        4.5,
+        5.41
+      ],
+      "margin1x": 0.0175
+    }
+  ],
   "combo": null,
   "comboNote": "",
   "notify": false,
@@ -191,73 +340,17 @@
           "result": "gagné"
         }
       ]
-    },
-    {
-      "at": "2026-11-28T21:24:32Z",
-      "signature": "69fc06d019491be2aa1bf69b8f8041e3|h2h||2~c979bd4559d2d81a8e2fe8f2d4aec376|totals|3.5|0",
-      "totalOdds": 2.522,
-      "prob": 0.4219,
-      "ev": 0.0639,
-      "stakePct": 0.0105,
-      "target": 2.5,
-      "status": "gagné",
-      "legs": [
-        {
-          "eventId": "69fc06d019491be2aa1bf69b8f8041e3",
-          "sportKey": "soccer_spain_la_liga",
-          "league": "La Liga",
-          "home": "Deportivo La Coruña",
-          "away": "Barcelona",
-          "kickoff": "2026-11-29T15:15:00Z",
-          "market": "1N2",
-          "marketKey": "h2h",
-          "line": "",
-          "idx": 2,
-          "pick": "2",
-          "pickName": "Victoire Barcelona",
-          "odd": 1.28,
-          "p": 0.8072,
-          "fairOdd": 1.239,
-          "closeFairOdd": 1.273,
-          "closeOdd1x": 1.27,
-          "closeSeenAt": "2026-11-29T11:02:57Z",
-          "score": "1-5",
-          "result": "gagné"
-        },
-        {
-          "eventId": "c979bd4559d2d81a8e2fe8f2d4aec376",
-          "sportKey": "soccer_italy_serie_a",
-          "league": "Serie A",
-          "home": "AS Roma",
-          "away": "Monza",
-          "kickoff": "2026-11-29T17:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "3.5",
-          "idx": 0,
-          "pick": "+3,5",
-          "pickName": "Plus de 3,5 buts",
-          "odd": 1.97,
-          "p": 0.5227,
-          "fairOdd": 1.913,
-          "closeFairOdd": 1.904,
-          "closeOdd1x": 1.89,
-          "closeSeenAt": "2026-11-29T11:02:57Z",
-          "score": "4-0",
-          "result": "gagné"
-        }
-      ]
     }
   ],
   "stats": {
-    "notified": 3,
-    "settled": 3,
-    "won": 2,
+    "notified": 2,
+    "settled": 2,
+    "won": 1,
     "lost": 1,
-    "profitUnits": 3.663,
-    "roi": 1.221,
-    "avgClv": 0.0335,
-    "clvLegs": 4
+    "profitUnits": 2.141,
+    "roi": 1.0705,
+    "avgClv": 0.0469,
+    "clvLegs": 2
   },
   "matches": [
     {
@@ -272,50 +365,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.8,
+            1.78,
             3.52,
-            4.33
+            4.47
           ],
           "p": [
-            0.5407,
-            0.2617,
-            0.1976
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "7b8e9fbe2e01f6d226912da50200056b",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Tottenham Hotspur",
-      "away": "Brighton and Hove Albion",
-      "kickoff": "2026-12-29T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.97,
-            3.42,
-            2.59
-          ],
-          "p": [
-            0.3278,
-            0.2827,
-            0.3895
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.93,
-            2.01
-          ],
-          "p": [
-            0.5199,
-            0.4801
+            0.5279,
+            0.2665,
+            0.2056
           ]
         }
       ]
@@ -332,14 +389,50 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            4.52,
-            3.65,
-            1.92
+            4.88,
+            3.71,
+            1.85
           ],
           "p": [
-            0.2087,
-            0.2664,
-            0.5249
+            0.198,
+            0.2691,
+            0.533
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "7b8e9fbe2e01f6d226912da50200056b",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton and Hove Albion",
+      "kickoff": "2026-12-29T19:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            3.27,
+            3.48,
+            2.37
+          ],
+          "p": [
+            0.3003,
+            0.2759,
+            0.4238
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "2.5",
+          "odds1x": [
+            1.87,
+            2.08
+          ],
+          "p": [
+            0.543,
+            0.457
           ]
         }
       ]
@@ -356,26 +449,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.34,
-            5.3,
-            7.38
+            1.36,
+            5.15,
+            7.09
           ],
           "p": [
-            0.7019,
-            0.1675,
-            0.1306
-          ]
-        },
-        {
-          "marketKey": "spreads",
-          "line": "-1.5",
-          "odds1x": [
-            1.91,
-            1.82
-          ],
-          "p": [
-            0.471,
-            0.529
+            0.6897,
+            0.1757,
+            0.1346
           ]
         }
       ]
@@ -397,9 +478,9 @@
             2.3
           ],
           "p": [
-            0.3015,
-            0.2748,
-            0.4236
+            0.3045,
+            0.2809,
+            0.4147
           ]
         }
       ]
@@ -421,9 +502,9 @@
             3.11
           ],
           "p": [
-            0.4281,
-            0.2882,
-            0.2838
+            0.4278,
+            0.2852,
+            0.287
           ]
         },
         {
@@ -434,8 +515,8 @@
             1.88
           ],
           "p": [
-            0.4853,
-            0.5147
+            0.5,
+            0.5
           ]
         }
       ]
@@ -452,14 +533,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.48,
-            4.45,
-            5.92
+            1.53,
+            4.3,
+            5.44
           ],
           "p": [
-            0.6448,
-            0.2,
-            0.1552
+            0.6266,
+            0.2095,
+            0.1639
           ]
         }
       ]
@@ -476,26 +557,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            3.33,
-            3.32,
-            2.14
+            3.21,
+            3.2,
+            2.24
           ],
           "p": [
-            0.2755,
-            0.2813,
-            0.4432
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.94,
-            1.8
-          ],
-          "p": [
-            0.4773,
-            0.5227
+            0.288,
+            0.2898,
+            0.4223
           ]
         }
       ]
@@ -512,14 +581,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.06,
-            3.28,
-            3.58
+            1.91,
+            3.4,
+            3.96
           ],
           "p": [
-            0.4811,
-            0.2787,
-            0.2402
+            0.5225,
+            0.266,
+            0.2115
           ]
         }
       ]
@@ -536,14 +605,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.4,
+            1.42,
             4.5,
-            7.5
+            6.96
           ],
           "p": [
-            0.6731,
-            0.2021,
-            0.1248
+            0.6795,
+            0.1946,
+            0.1259
           ]
         }
       ]
@@ -560,14 +629,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.07,
-            3.52,
-            3.31
+            1.97,
+            3.64,
+            3.48
           ],
           "p": [
-            0.4667,
-            0.2582,
-            0.2751
+            0.4781,
+            0.2529,
+            0.269
           ]
         }
       ]
@@ -584,14 +653,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            5.54,
-            4.25,
-            1.53
+            4.79,
+            4.05,
+            1.63
           ],
           "p": [
-            0.1714,
-            0.2163,
-            0.6123
+            0.1869,
+            0.2271,
+            0.586
           ]
         }
       ]
@@ -608,50 +677,26 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.82,
+            1.88,
             4.1,
-            3.62
+            3.41
           ],
           "p": [
-            0.5227,
-            0.2201,
-            0.2572
+            0.5028,
+            0.2223,
+            0.275
           ]
         },
         {
           "marketKey": "totals",
           "line": "3.5",
           "odds1x": [
-            1.93,
-            1.81
+            1.86,
+            1.88
           ],
           "p": [
-            0.4866,
-            0.5134
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "3cbc4bf7f4501bec1088b15aa1fd19e7",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Southampton",
-      "away": "West Ham United",
-      "kickoff": "2026-12-29T20:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.58,
-            3.66,
-            2.41
-          ],
-          "p": [
-            0.3769,
-            0.2447,
-            0.3784
+            0.504,
+            0.496
           ]
         }
       ]
@@ -673,9 +718,213 @@
             1.66
           ],
           "p": [
-            0.184,
-            0.2157,
-            0.6003
+            0.1771,
+            0.2176,
+            0.6053
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "3cbc4bf7f4501bec1088b15aa1fd19e7",
+      "sportKey": "soccer_efl_champ",
+      "league": "Championship",
+      "home": "Southampton",
+      "away": "West Ham United",
+      "kickoff": "2026-12-29T20:15:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            2.49,
+            3.64,
+            2.51
+          ],
+          "p": [
+            0.3784,
+            0.2534,
+            0.3682
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "dd26c58d8d16d61459d2f466db206ed5",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            6.96,
+            4.62,
+            1.52
+          ],
+          "p": [
+            0.1386,
+            0.2133,
+            0.6481
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            3.58,
+            3.87,
+            2.1
+          ],
+          "p": [
+            0.2607,
+            0.2515,
+            0.4878
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "59173e89b34c91bdb63264dfe7bc8d44",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            4.62,
+            4.26,
+            1.77
+          ],
+          "p": [
+            0.2256,
+            0.2279,
+            0.5465
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "f75d58e41afc77de7f5e1fbf892a579d",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.59,
+            4.57,
+            5.89
+          ],
+          "p": [
+            0.6121,
+            0.2125,
+            0.1754
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "7173e037440dfe4d2677523af25d7a9c",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "kickoff": "2026-12-30T19:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            2.17,
+            3.64,
+            3.58
+          ],
+          "p": [
+            0.4535,
+            0.2677,
+            0.2788
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "2.5",
+          "odds1x": [
+            1.89,
+            2.05
+          ],
+          "p": [
+            0.5225,
+            0.4775
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "3a22512dccf13c475e6592e80fc898e3",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            2.64,
+            4.06,
+            2.56
+          ],
+          "p": [
+            0.373,
+            0.2466,
+            0.3804
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "9c2249676e25040a6e28e430b8067ed3",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "kickoff": "2026-12-30T20:15:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            5.39,
+            4.51,
+            1.64
+          ],
+          "p": [
+            0.1939,
+            0.2168,
+            0.5894
           ]
         }
       ]
