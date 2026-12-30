@@ -1,10 +1,48 @@
 {
   "2026-12-30": {
     "date": "2026-12-30",
-    "updatedAt": "2026-12-30T07:47:34Z",
+    "updatedAt": "2026-12-30T15:56:49Z",
     "eventsScanned": 7,
-    "valueBets": 0,
-    "top": [],
+    "valueBets": 1,
+    "top": [
+      {
+        "eventId": "3a22512dccf13c475e6592e80fc898e3",
+        "sportKey": "soccer_epl",
+        "league": "Premier League",
+        "home": "Aston Villa",
+        "away": "Liverpool",
+        "kickoff": "2026-12-30T20:15:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 1,
+        "pick": "N",
+        "pickName": "Match nul",
+        "names": [
+          "Victoire Aston Villa",
+          "Match nul",
+          "Victoire Liverpool"
+        ],
+        "odd": 4.06,
+        "p": 0.2543,
+        "fairOdd": 3.932,
+        "ev": 0.0325,
+        "quality": 0.0184,
+        "kelly": 0.0106,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.56,
+          4.06,
+          2.64
+        ],
+        "refOdds": [
+          2.59,
+          3.82,
+          2.66
+        ],
+        "margin1x": 0.0157
+      }
+    ],
     "combo": null
   },
   "2026-12-29": {
