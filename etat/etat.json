@@ -1,4 +1,123 @@
 {
+  "log": [
+    {
+      "at": "2026-12-05T07:54:51Z",
+      "signature": "cd691e8b28d5b604d02299341205b52c|totals|2.5|1~e6ead961d2200d2a81bb31c2e3e4b09b|totals|2.5|1",
+      "totalOdds": 4.141,
+      "prob": 0.2547,
+      "ev": 0.0546,
+      "stakePct": 0.0043,
+      "target": 2.5,
+      "status": "gagné",
+      "legs": [
+        {
+          "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Newcastle United",
+          "away": "Sunderland",
+          "kickoff": "2026-12-06T14:00:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "odd": 2.05,
+          "p": 0.5027,
+          "fairOdd": 1.989,
+          "closeFairOdd": 1.851,
+          "closeOdd1x": 1.9,
+          "closeSeenAt": "2026-12-06T13:16:38Z",
+          "score": "0-1",
+          "result": "gagné"
+        },
+        {
+          "eventId": "cd691e8b28d5b604d02299341205b52c",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Tottenham Hotspur",
+          "away": "Arsenal",
+          "kickoff": "2026-12-06T16:30:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "odd": 2.02,
+          "p": 0.5066,
+          "fairOdd": 1.974,
+          "closeFairOdd": 2.048,
+          "closeOdd1x": 1.97,
+          "closeSeenAt": "2026-12-06T13:16:38Z",
+          "score": "1-1",
+          "result": "gagné"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T07:54:56Z",
+      "signature": "d77966ec6ba0c8de6c15541c939b1485|totals|2.5|1~e659a79df5633ddadf312a6330fbc67b|spreads|-1.5|0",
+      "totalOdds": 3.685,
+      "prob": 0.2835,
+      "ev": 0.0446,
+      "stakePct": 0.0042,
+      "target": 2.5,
+      "status": "perdu",
+      "legs": [
+        {
+          "eventId": "d77966ec6ba0c8de6c15541c939b1485",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "kickoff": "2026-12-20T14:00:00Z",
+          "market": "Buts",
+          "marketKey": "totals",
+          "line": "2.5",
+          "idx": 1,
+          "pick": "-2,5",
+          "pickName": "Moins de 2,5 buts",
+          "odd": 1.88,
+          "p": 0.543,
+          "fairOdd": 1.841,
+          "score": "2-2",
+          "result": "perdu"
+        },
+        {
+          "eventId": "e659a79df5633ddadf312a6330fbc67b",
+          "sportKey": "soccer_epl",
+          "league": "Premier League",
+          "home": "Brighton and Hove Albion",
+          "away": "Ipswich Town",
+          "kickoff": "2026-12-20T14:00:00Z",
+          "market": "Handicap asiatique",
+          "marketKey": "spreads",
+          "line": "-1.5",
+          "idx": 0,
+          "pick": "H1 -1,5",
+          "pickName": "Brighton and Hove Albion -1,5",
+          "odd": 1.96,
+          "p": 0.5221,
+          "fairOdd": 1.916,
+          "score": "4-0",
+          "result": "gagné"
+        }
+      ]
+    }
+  ],
+  "nextBet": 2,
+  "day": "2026-12-30",
+  "rejected": [],
+  "tg": {
+    "offset": 177479724,
+    "chatId": 6371892388,
+    "botUsername": "MyownfuturBot"
+  },
+  "lastAnalysis": "2026-12-30T07:47:34Z",
+  "remaining": 219,
+  "bankroll0": 80,
   "events": {
     "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
       "eventId": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -1236,14 +1355,26 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            6.96,
-            4.62,
-            1.52
+            6.81,
+            4.41,
+            1.56
           ],
           "p": [
-            0.1386,
-            0.2133,
-            0.6481
+            0.1449,
+            0.2235,
+            0.6317
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "2.5",
+          "odds1x": [
+            1.95,
+            1.99
+          ],
+          "p": [
+            0.4973,
+            0.5027
           ]
         }
       ]
@@ -1260,14 +1391,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            3.58,
-            3.87,
-            2.1
+            3.84,
+            3.8,
+            2.03
           ],
           "p": [
-            0.2607,
-            0.2515,
-            0.4878
+            0.2535,
+            0.2563,
+            0.4902
           ]
         }
       ]
@@ -1289,9 +1420,9 @@
             1.77
           ],
           "p": [
-            0.2256,
-            0.2279,
-            0.5465
+            0.2117,
+            0.2297,
+            0.5586
           ]
         }
       ]
@@ -1308,14 +1439,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.59,
-            4.57,
-            5.89
+            1.63,
+            4.42,
+            5.74
           ],
           "p": [
-            0.6121,
-            0.2125,
-            0.1754
+            0.6075,
+            0.219,
+            0.1735
           ]
         }
       ]
@@ -1332,26 +1463,26 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.17,
-            3.64,
-            3.58
+            2.1,
+            3.69,
+            3.73
           ],
           "p": [
-            0.4535,
-            0.2677,
-            0.2788
+            0.4643,
+            0.269,
+            0.2667
           ]
         },
         {
           "marketKey": "totals",
           "line": "2.5",
           "odds1x": [
-            1.89,
-            2.05
+            1.91,
+            2.03
           ],
           "p": [
-            0.5225,
-            0.4775
+            0.5093,
+            0.4907
           ]
         }
       ]
@@ -1368,14 +1499,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.64,
+            2.56,
             4.06,
-            2.56
+            2.64
           ],
           "p": [
-            0.373,
-            0.2466,
-            0.3804
+            0.3832,
+            0.2483,
+            0.3684
           ]
         }
       ]
@@ -1392,143 +1523,24 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            5.39,
-            4.51,
-            1.64
+            5.13,
+            4.26,
+            1.71
           ],
           "p": [
-            0.1939,
-            0.2168,
-            0.5894
+            0.1859,
+            0.2329,
+            0.5812
           ]
         }
       ]
     }
   },
-  "usedToday": 0,
-  "bankroll0": 80,
-  "lastAnalysis": "2026-12-29T19:14:54Z",
-  "tg": {
-    "offset": 177479724,
-    "chatId": 6371892388,
-    "botUsername": "MyownfuturBot"
-  },
-  "day": "2026-12-30",
-  "nextBet": 2,
-  "rejected": [],
-  "remaining": 222,
-  "log": [
-    {
-      "at": "2026-12-05T07:54:51Z",
-      "signature": "cd691e8b28d5b604d02299341205b52c|totals|2.5|1~e6ead961d2200d2a81bb31c2e3e4b09b|totals|2.5|1",
-      "totalOdds": 4.141,
-      "prob": 0.2547,
-      "ev": 0.0546,
-      "stakePct": 0.0043,
-      "target": 2.5,
-      "status": "gagné",
-      "legs": [
-        {
-          "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Newcastle United",
-          "away": "Sunderland",
-          "kickoff": "2026-12-06T14:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "odd": 2.05,
-          "p": 0.5027,
-          "fairOdd": 1.989,
-          "closeFairOdd": 1.851,
-          "closeOdd1x": 1.9,
-          "closeSeenAt": "2026-12-06T13:16:38Z",
-          "score": "0-1",
-          "result": "gagné"
-        },
-        {
-          "eventId": "cd691e8b28d5b604d02299341205b52c",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Tottenham Hotspur",
-          "away": "Arsenal",
-          "kickoff": "2026-12-06T16:30:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "odd": 2.02,
-          "p": 0.5066,
-          "fairOdd": 1.974,
-          "closeFairOdd": 2.048,
-          "closeOdd1x": 1.97,
-          "closeSeenAt": "2026-12-06T13:16:38Z",
-          "score": "1-1",
-          "result": "gagné"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-20T07:54:56Z",
-      "signature": "d77966ec6ba0c8de6c15541c939b1485|totals|2.5|1~e659a79df5633ddadf312a6330fbc67b|spreads|-1.5|0",
-      "totalOdds": 3.685,
-      "prob": 0.2835,
-      "ev": 0.0446,
-      "stakePct": 0.0042,
-      "target": 2.5,
-      "status": "perdu",
-      "legs": [
-        {
-          "eventId": "d77966ec6ba0c8de6c15541c939b1485",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Sunderland",
-          "away": "Crystal Palace",
-          "kickoff": "2026-12-20T14:00:00Z",
-          "market": "Buts",
-          "marketKey": "totals",
-          "line": "2.5",
-          "idx": 1,
-          "pick": "-2,5",
-          "pickName": "Moins de 2,5 buts",
-          "odd": 1.88,
-          "p": 0.543,
-          "fairOdd": 1.841,
-          "score": "2-2",
-          "result": "perdu"
-        },
-        {
-          "eventId": "e659a79df5633ddadf312a6330fbc67b",
-          "sportKey": "soccer_epl",
-          "league": "Premier League",
-          "home": "Brighton and Hove Albion",
-          "away": "Ipswich Town",
-          "kickoff": "2026-12-20T14:00:00Z",
-          "market": "Handicap asiatique",
-          "marketKey": "spreads",
-          "line": "-1.5",
-          "idx": 0,
-          "pick": "H1 -1,5",
-          "pickName": "Brighton and Hove Albion -1,5",
-          "odd": 1.96,
-          "p": 0.5221,
-          "fairOdd": 1.916,
-          "score": "4-0",
-          "result": "gagné"
-        }
-      ]
-    }
-  ],
+  "usedToday": 3,
   "fetched": {
     "soccer_france_ligue_one": "2026-12-12T17:56:39.8504909Z",
     "soccer_france_ligue_two": "2026-12-14T10:48:30.3578157Z",
-    "soccer_epl": "2026-12-29T11:43:51.1106470Z",
+    "soccer_epl": "2026-12-30T07:47:34.5693541Z",
     "soccer_efl_champ": "2026-12-29T11:43:51.1106470Z",
     "soccer_spain_la_liga": "2026-12-21T17:06:50.9915344Z",
     "soccer_spain_segunda_division": "2026-12-21T17:06:50.9915344Z",
