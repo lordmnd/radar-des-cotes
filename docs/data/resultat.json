@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-30T15:56:49Z",
+  "generatedAt": "2026-12-30T21:57:59Z",
   "creditsRemaining": 216,
   "creditsUsedToday": 6,
   "dailyBudget": 40,
@@ -24,6 +24,12 @@
     {
       "key": "soccer_france_ligue_two",
       "name": "Ligue 2",
+      "events": 0,
+      "status": "pas de match"
+    },
+    {
+      "key": "soccer_epl",
+      "name": "Premier League",
       "events": 0,
       "status": "pas de match"
     },
@@ -68,57 +74,12 @@
       "name": "2. Bundesliga",
       "events": 0,
       "status": "pas de match"
-    },
-    {
-      "key": "soccer_epl",
-      "name": "Premier League",
-      "events": 7,
-      "status": "à jour",
-      "ageHours": 0.0
     }
   ],
-  "eventsScanned": 7,
-  "eventsWith1xbet": 7,
-  "valueBets": 1,
-  "top": [
-    {
-      "eventId": "3a22512dccf13c475e6592e80fc898e3",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "kickoff": "2026-12-30T20:15:00Z",
-      "market": "1N2",
-      "marketKey": "h2h",
-      "line": "",
-      "idx": 1,
-      "pick": "N",
-      "pickName": "Match nul",
-      "names": [
-        "Victoire Aston Villa",
-        "Match nul",
-        "Victoire Liverpool"
-      ],
-      "odd": 4.06,
-      "p": 0.2543,
-      "fairOdd": 3.932,
-      "ev": 0.0325,
-      "quality": 0.0184,
-      "kelly": 0.0106,
-      "refSource": "Pinnacle",
-      "odds1x": [
-        2.56,
-        4.06,
-        2.64
-      ],
-      "refOdds": [
-        2.59,
-        3.82,
-        2.66
-      ],
-      "margin1x": 0.0157
-    }
-  ],
+  "eventsScanned": 0,
+  "eventsWith1xbet": 0,
+  "valueBets": 0,
+  "top": [],
   "combo": null,
   "comboNote": "",
   "notify": false,
@@ -240,211 +201,6 @@
     "avgClv": 0.0469,
     "clvLegs": 2
   },
-  "matches": [
-    {
-      "eventId": "dd26c58d8d16d61459d2f466db206ed5",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            6.81,
-            4.41,
-            1.56
-          ],
-          "p": [
-            0.1331,
-            0.2268,
-            0.6401
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.95,
-            1.99
-          ],
-          "p": [
-            0.4974,
-            0.5026
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.67,
-            3.69,
-            2.12
-          ],
-          "p": [
-            0.2568,
-            0.2669,
-            0.4763
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "59173e89b34c91bdb63264dfe7bc8d44",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            4.62,
-            4.26,
-            1.77
-          ],
-          "p": [
-            0.1967,
-            0.2305,
-            0.5729
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "f75d58e41afc77de7f5e1fbf892a579d",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.59,
-            4.53,
-            6.1
-          ],
-          "p": [
-            0.6323,
-            0.2141,
-            0.1535
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "7173e037440dfe4d2677523af25d7a9c",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "kickoff": "2026-12-30T19:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.04,
-            3.78,
-            3.82
-          ],
-          "p": [
-            0.4784,
-            0.263,
-            0.2586
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.84,
-            2.12
-          ],
-          "p": [
-            0.543,
-            0.457
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "3a22512dccf13c475e6592e80fc898e3",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "kickoff": "2026-12-30T20:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.56,
-            4.06,
-            2.64
-          ],
-          "p": [
-            0.3779,
-            0.2543,
-            0.3678
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "9c2249676e25040a6e28e430b8067ed3",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "kickoff": "2026-12-30T20:15:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            5.23,
-            4.21,
-            1.7
-          ],
-          "p": [
-            0.1865,
-            0.2381,
-            0.5755
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.88,
-            2.07
-          ],
-          "p": [
-            0.5197,
-            0.4803
-          ]
-        }
-      ]
-    }
-  ],
+  "matches": [],
   "botUsername": "MyownfuturBot"
 }
