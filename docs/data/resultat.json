@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2026-12-31T09:47:36Z",
+  "generatedAt": "2026-12-31T17:47:01Z",
   "creditsRemaining": 210,
   "creditsUsedToday": 6,
   "dailyBudget": 40,
@@ -67,15 +67,15 @@
       "key": "soccer_efl_champ",
       "name": "Championship",
       "events": 12,
-      "status": "à jour",
-      "ageHours": 0.0
+      "status": "cache",
+      "ageHours": 8.0
     },
     {
       "key": "soccer_epl",
       "name": "Premier League",
       "events": 1,
-      "status": "à jour",
-      "ageHours": 0.0
+      "status": "cache",
+      "ageHours": 8.0
     }
   ],
   "eventsScanned": 13,
