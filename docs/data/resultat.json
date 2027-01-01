@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2027-01-01T12:33:47Z",
+  "generatedAt": "2027-01-01T20:32:28Z",
   "creditsRemaining": 491,
   "creditsUsedToday": 9,
-  "dailyBudget": 16,
+  "dailyBudget": 15,
   "minEv": 0.02,
   "comboTarget": 2.5,
   "legMinProb": 0.5,
@@ -15,6 +15,12 @@
     "Handicap asiatique"
   ],
   "leagues": [
+    {
+      "key": "soccer_efl_champ",
+      "name": "Championship",
+      "events": 0,
+      "status": "hors saison"
+    },
     {
       "key": "soccer_italy_serie_b",
       "name": "Serie B",
@@ -34,57 +40,50 @@
       "status": "pas de match"
     },
     {
-      "key": "soccer_efl_champ",
-      "name": "Championship",
-      "events": 11,
-      "status": "à jour",
-      "ageHours": 0.0
+      "key": "soccer_italy_serie_a",
+      "name": "Serie A",
+      "events": 5,
+      "status": "cache",
+      "ageHours": 8.0
     },
     {
       "key": "soccer_epl",
       "name": "Premier League",
-      "events": 8,
-      "status": "à jour",
-      "ageHours": 0.0
-    },
-    {
-      "key": "soccer_italy_serie_a",
-      "name": "Serie A",
-      "events": 5,
-      "status": "à jour",
-      "ageHours": 0.0
+      "events": 7,
+      "status": "cache",
+      "ageHours": 8.0
     },
     {
       "key": "soccer_spain_la_liga",
       "name": "La Liga",
       "events": 4,
       "status": "cache",
-      "ageHours": 259.4
+      "ageHours": 267.4
     },
     {
       "key": "soccer_spain_segunda_division",
       "name": "La Liga 2",
       "events": 4,
       "status": "cache",
-      "ageHours": 259.4
+      "ageHours": 267.4
     },
     {
       "key": "soccer_france_ligue_one",
       "name": "Ligue 1",
       "events": 5,
       "status": "cache",
-      "ageHours": 474.6
+      "ageHours": 482.6
     },
     {
       "key": "soccer_france_ligue_two",
       "name": "Ligue 2",
       "events": 6,
       "status": "cache",
-      "ageHours": 433.8
+      "ageHours": 441.7
     }
   ],
-  "eventsScanned": 24,
-  "eventsWith1xbet": 24,
+  "eventsScanned": 12,
+  "eventsWith1xbet": 12,
   "valueBets": 3,
   "top": [
     {
@@ -321,354 +320,6 @@
     "clvLegs": 2
   },
   "matches": [
-    {
-      "eventId": "0fa2c3a662fc40fbde07bccb020dac70",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Birmingham City",
-      "away": "Portsmouth",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.7,
-            3.66,
-            4.8
-          ],
-          "p": [
-            0.5745,
-            0.2461,
-            0.1794
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.95,
-            1.79
-          ],
-          "p": [
-            0.4867,
-            0.5133
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "9db614aa2f2d00917bc7e7b8f09b820c",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Derby County",
-      "away": "Blackburn Rovers",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.34,
-            3.32,
-            2.93
-          ],
-          "p": [
-            0.3974,
-            0.286,
-            0.3167
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.93,
-            1.81
-          ],
-          "p": [
-            0.4736,
-            0.5264
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "f965485de2969e890fa437e73a1855f3",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Wrexham AFC",
-      "away": "Bolton Wanderers",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.05,
-            3.25,
-            3.65
-          ],
-          "p": [
-            0.4605,
-            0.2913,
-            0.2482
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "8cc0bbc69d1a1b718352a3202ab8fee9",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Bristol City",
-      "away": "West Ham United",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            4.94,
-            3.88,
-            1.64
-          ],
-          "p": [
-            0.1811,
-            0.2306,
-            0.5883
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.78,
-            1.97
-          ],
-          "p": [
-            0.5066,
-            0.4934
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "5b81cd2df3e19c274d7ffdd0519c5c16",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Southampton",
-      "away": "Cardiff City",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.93,
-            4.05,
-            3.27
-          ],
-          "p": [
-            0.5006,
-            0.22,
-            0.2794
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "5fb2429c81f14e98a729e6f7f5019f53",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Swansea City",
-      "away": "Charlton Athletic",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.56,
-            4.1,
-            5.4
-          ],
-          "p": [
-            0.6034,
-            0.2269,
-            0.1697
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "464abd87432358deb60b0523b305bb33",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Norwich City",
-      "away": "Lincoln City",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.66,
-            3.94,
-            4.7
-          ],
-          "p": [
-            0.571,
-            0.2313,
-            0.1978
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "f94ca803c14a81b25a10017e849d67d4",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Middlesbrough",
-      "away": "Preston North End",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.33,
-            5.1,
-            8.15
-          ],
-          "p": [
-            0.7198,
-            0.1667,
-            0.1136
-          ]
-        },
-        {
-          "marketKey": "spreads",
-          "line": "-1.5",
-          "odds1x": [
-            1.91,
-            1.82
-          ],
-          "p": [
-            0.4868,
-            0.5132
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "876fa4d62384387aca6823494816dd84",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Watford",
-      "away": "Queens Park Rangers",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.87,
-            3.48,
-            2.3
-          ],
-          "p": [
-            0.3222,
-            0.2682,
-            0.4095
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "1bc2adecf74f1d68e8e32c5d96fdba5b",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "West Bromwich Albion",
-      "away": "Stoke City",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            2.18,
-            3.22,
-            3.33
-          ],
-          "p": [
-            0.4351,
-            0.2884,
-            0.2765
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "034a89f890744ec2a0a8d455e3990c1f",
-      "sportKey": "soccer_efl_champ",
-      "league": "Championship",
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "kickoff": "2027-01-01T17:30:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            3.19,
-            3.3,
-            2.21
-          ],
-          "p": [
-            0.2814,
-            0.2874,
-            0.4312
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "2.5",
-          "odds1x": [
-            1.83,
-            1.91
-          ],
-          "p": [
-            0.516,
-            0.484
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "13207f9928ae7f8b9c7649a7cd22d9db",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Leeds United",
-      "away": "Everton",
-      "kickoff": "2027-01-01T20:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.9,
-            3.6,
-            4.72
-          ],
-          "p": [
-            0.5248,
-            0.2734,
-            0.2018
-          ]
-        }
-      ]
-    },
     {
       "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
       "sportKey": "soccer_italy_serie_a",
