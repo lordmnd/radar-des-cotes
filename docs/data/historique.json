@@ -1,4 +1,124 @@
 {
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "updatedAt": "2027-01-01T12:33:47Z",
+    "eventsScanned": 24,
+    "valueBets": 3,
+    "top": [
+      {
+        "eventId": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+        "sportKey": "soccer_italy_serie_a",
+        "league": "Serie A",
+        "home": "Fiorentina",
+        "away": "Lazio",
+        "kickoff": "2027-01-02T14:00:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 2,
+        "pick": "2",
+        "pickName": "Victoire Lazio",
+        "names": [
+          "Victoire Fiorentina",
+          "Match nul",
+          "Victoire Lazio"
+        ],
+        "odd": 2.07,
+        "p": 0.4957,
+        "fairOdd": 2.017,
+        "ev": 0.0261,
+        "quality": 0.0252,
+        "kelly": 0.0244,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          3.58,
+          3.95,
+          2.07
+        ],
+        "refOdds": [
+          3.63,
+          4.02,
+          1.97
+        ],
+        "margin1x": 0.0156
+      },
+      {
+        "eventId": "ffc65ae8ead9100f9beb4b2f1733b70f",
+        "sportKey": "soccer_epl",
+        "league": "Premier League",
+        "home": "Sunderland",
+        "away": "Hull City",
+        "kickoff": "2027-01-02T15:00:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 1,
+        "pick": "N",
+        "pickName": "Match nul",
+        "names": [
+          "Victoire Sunderland",
+          "Match nul",
+          "Victoire Hull City"
+        ],
+        "odd": 3.52,
+        "p": 0.2952,
+        "fairOdd": 3.388,
+        "ev": 0.039,
+        "quality": 0.0243,
+        "kelly": 0.0155,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          2.06,
+          3.52,
+          4.09
+        ],
+        "refOdds": [
+          2.06,
+          3.27,
+          4.14
+        ],
+        "margin1x": 0.014
+      },
+      {
+        "eventId": "548e3a827dcbe0ca258fc8b87c6cf651",
+        "sportKey": "soccer_italy_serie_a",
+        "league": "Serie A",
+        "home": "AS Roma",
+        "away": "Frosinone",
+        "kickoff": "2027-01-02T17:00:00Z",
+        "market": "1N2",
+        "marketKey": "h2h",
+        "line": "",
+        "idx": 2,
+        "pick": "2",
+        "pickName": "Victoire Frosinone",
+        "names": [
+          "Victoire AS Roma",
+          "Match nul",
+          "Victoire Frosinone"
+        ],
+        "odd": 6.18,
+        "p": 0.1663,
+        "fairOdd": 6.012,
+        "ev": 0.028,
+        "quality": 0.0122,
+        "kelly": 0.0054,
+        "refSource": "Pinnacle",
+        "odds1x": [
+          1.49,
+          5.51,
+          6.18
+        ],
+        "refOdds": [
+          1.47,
+          5.58,
+          5.65
+        ],
+        "margin1x": 0.0144
+      }
+    ],
+    "combo": null
+  },
   "2026-12-31": {
     "date": "2026-12-31",
     "updatedAt": "2026-12-31T17:47:01Z",
@@ -895,14 +1015,6 @@
     "date": "2026-12-03",
     "updatedAt": "2026-12-03T13:34:25Z",
     "eventsScanned": 9,
-    "valueBets": 0,
-    "top": [],
-    "combo": null
-  },
-  "2026-12-02": {
-    "date": "2026-12-02",
-    "updatedAt": "2026-12-02T11:12:55Z",
-    "eventsScanned": 11,
     "valueBets": 0,
     "top": [],
     "combo": null
