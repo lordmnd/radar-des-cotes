@@ -1,117 +1,46 @@
 {
   "2027-01-02": {
     "date": "2027-01-02",
-    "updatedAt": "2027-01-02T08:34:17Z",
-    "eventsScanned": 28,
-    "valueBets": 5,
+    "updatedAt": "2027-01-02T15:52:50Z",
+    "eventsScanned": 17,
+    "valueBets": 1,
     "top": [
       {
-        "eventId": "cada5c8a52a62c6c13d3afe23ca1b4c5",
-        "sportKey": "soccer_epl",
-        "league": "Premier League",
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "market": "Buts",
-        "marketKey": "totals",
-        "line": "2.5",
-        "idx": 1,
-        "pick": "-2,5",
-        "pickName": "Moins de 2,5 buts",
-        "names": [
-          "Plus de 2,5 buts",
-          "Moins de 2,5 buts"
-        ],
-        "odd": 1.88,
-        "p": 0.5457,
-        "fairOdd": 1.833,
-        "ev": 0.0259,
-        "quality": 0.0277,
-        "kelly": 0.0294,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.07,
-          1.88
-        ],
-        "refOdds": [
-          2.14,
-          1.79
-        ],
-        "margin1x": 0.015
-      },
-      {
-        "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
+        "eventId": "4a44ba4af189b53114dec27d2732e98e",
         "sportKey": "soccer_italy_serie_a",
         "league": "Serie A",
-        "home": "Cagliari",
-        "away": "Genoa",
-        "kickoff": "2027-01-02T11:30:00Z",
-        "market": "1N2",
-        "marketKey": "h2h",
-        "line": "",
-        "idx": 1,
-        "pick": "N",
-        "pickName": "Match nul",
-        "names": [
-          "Victoire Cagliari",
-          "Match nul",
-          "Victoire Genoa"
-        ],
-        "odd": 3.13,
-        "p": 0.3292,
-        "fairOdd": 3.038,
-        "ev": 0.0304,
-        "quality": 0.0207,
-        "kelly": 0.0143,
-        "refSource": "Pinnacle",
-        "odds1x": [
-          2.85,
-          3.13,
-          2.9
-        ],
-        "refOdds": [
-          2.8,
-          2.95,
-          3.0
-        ],
-        "margin1x": 0.0152
-      },
-      {
-        "eventId": "463e4b62d1ce56e5db8c960ad4543782",
-        "sportKey": "soccer_epl",
-        "league": "Premier League",
-        "home": "Brighton and Hove Albion",
-        "away": "Manchester United",
-        "kickoff": "2027-01-02T12:30:00Z",
+        "home": "Inter Milan",
+        "away": "Sassuolo",
+        "kickoff": "2027-01-03T11:30:00Z",
         "market": "1N2",
         "marketKey": "h2h",
         "line": "",
         "idx": 2,
         "pick": "2",
-        "pickName": "Victoire Manchester United",
+        "pickName": "Victoire Sassuolo",
         "names": [
-          "Victoire Brighton and Hove Albion",
+          "Victoire Inter Milan",
           "Match nul",
-          "Victoire Manchester United"
+          "Victoire Sassuolo"
         ],
-        "odd": 4.36,
-        "p": 0.2342,
-        "fairOdd": 4.269,
-        "ev": 0.0213,
-        "quality": 0.0115,
-        "kelly": 0.0063,
+        "odd": 11.6,
+        "p": 0.088,
+        "fairOdd": 11.365,
+        "ev": 0.0206,
+        "quality": 0.0063,
+        "kelly": 0.0019,
         "refSource": "Pinnacle",
         "odds1x": [
-          1.8,
-          4.36,
-          4.36
+          1.26,
+          7.32,
+          11.6
         ],
         "refOdds": [
-          1.83,
-          4.15,
-          4.1
+          1.24,
+          7.44,
+          10.13
         ],
-        "margin1x": 0.0143
+        "margin1x": 0.0165
       }
     ],
     "combo": null
