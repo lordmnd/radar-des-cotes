@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "message": "",
-  "generatedAt": "2027-01-01T20:32:28Z",
-  "creditsRemaining": 491,
+  "generatedAt": "2027-01-02T08:34:17Z",
+  "creditsRemaining": 482,
   "creditsUsedToday": 9,
-  "dailyBudget": 15,
+  "dailyBudget": 16,
   "minEv": 0.02,
   "comboTarget": 2.5,
   "legMinProb": 0.5,
@@ -42,94 +42,91 @@
     {
       "key": "soccer_italy_serie_a",
       "name": "Serie A",
-      "events": 5,
-      "status": "cache",
-      "ageHours": 8.0
+      "events": 10,
+      "status": "à jour",
+      "ageHours": 0.0
     },
     {
       "key": "soccer_epl",
       "name": "Premier League",
-      "events": 7,
-      "status": "cache",
-      "ageHours": 8.0
+      "events": 9,
+      "status": "à jour",
+      "ageHours": 0.0
     },
     {
       "key": "soccer_spain_la_liga",
       "name": "La Liga",
-      "events": 4,
-      "status": "cache",
-      "ageHours": 267.4
+      "events": 9,
+      "status": "à jour",
+      "ageHours": 0.0
     },
     {
       "key": "soccer_spain_segunda_division",
       "name": "La Liga 2",
-      "events": 4,
+      "events": 9,
       "status": "cache",
-      "ageHours": 267.4
+      "ageHours": 279.5
     },
     {
       "key": "soccer_france_ligue_one",
       "name": "Ligue 1",
-      "events": 5,
+      "events": 9,
       "status": "cache",
-      "ageHours": 482.6
+      "ageHours": 494.6
     },
     {
       "key": "soccer_france_ligue_two",
       "name": "Ligue 2",
       "events": 6,
       "status": "cache",
-      "ageHours": 441.7
+      "ageHours": 453.8
     }
   ],
-  "eventsScanned": 12,
-  "eventsWith1xbet": 12,
-  "valueBets": 3,
+  "eventsScanned": 28,
+  "eventsWith1xbet": 28,
+  "valueBets": 5,
   "top": [
     {
-      "eventId": "19cd4e77eb4b0ccc0a46af26273d2cc6",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "kickoff": "2027-01-02T14:00:00Z",
-      "market": "1N2",
-      "marketKey": "h2h",
-      "line": "",
-      "idx": 2,
-      "pick": "2",
-      "pickName": "Victoire Lazio",
-      "names": [
-        "Victoire Fiorentina",
-        "Match nul",
-        "Victoire Lazio"
-      ],
-      "odd": 2.07,
-      "p": 0.4957,
-      "fairOdd": 2.017,
-      "ev": 0.0261,
-      "quality": 0.0252,
-      "kelly": 0.0244,
-      "refSource": "Pinnacle",
-      "odds1x": [
-        3.58,
-        3.95,
-        2.07
-      ],
-      "refOdds": [
-        3.63,
-        4.02,
-        1.97
-      ],
-      "margin1x": 0.0156
-    },
-    {
-      "eventId": "ffc65ae8ead9100f9beb4b2f1733b70f",
+      "eventId": "cada5c8a52a62c6c13d3afe23ca1b4c5",
       "sportKey": "soccer_epl",
       "league": "Premier League",
-      "home": "Sunderland",
-      "away": "Hull City",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
       "kickoff": "2027-01-02T15:00:00Z",
+      "market": "Buts",
+      "marketKey": "totals",
+      "line": "2.5",
+      "idx": 1,
+      "pick": "-2,5",
+      "pickName": "Moins de 2,5 buts",
+      "names": [
+        "Plus de 2,5 buts",
+        "Moins de 2,5 buts"
+      ],
+      "odd": 1.88,
+      "p": 0.5457,
+      "fairOdd": 1.833,
+      "ev": 0.0259,
+      "quality": 0.0277,
+      "kelly": 0.0294,
+      "refSource": "Pinnacle",
+      "odds1x": [
+        2.07,
+        1.88
+      ],
+      "refOdds": [
+        2.14,
+        1.79
+      ],
+      "margin1x": 0.015
+    },
+    {
+      "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "kickoff": "2027-01-02T11:30:00Z",
       "market": "1N2",
       "marketKey": "h2h",
       "line": "",
@@ -137,65 +134,102 @@
       "pick": "N",
       "pickName": "Match nul",
       "names": [
-        "Victoire Sunderland",
+        "Victoire Cagliari",
         "Match nul",
-        "Victoire Hull City"
+        "Victoire Genoa"
       ],
-      "odd": 3.52,
-      "p": 0.2952,
-      "fairOdd": 3.388,
-      "ev": 0.039,
-      "quality": 0.0243,
-      "kelly": 0.0155,
+      "odd": 3.13,
+      "p": 0.3292,
+      "fairOdd": 3.038,
+      "ev": 0.0304,
+      "quality": 0.0207,
+      "kelly": 0.0143,
       "refSource": "Pinnacle",
       "odds1x": [
-        2.06,
-        3.52,
-        4.09
+        2.85,
+        3.13,
+        2.9
       ],
       "refOdds": [
-        2.06,
-        3.27,
-        4.14
+        2.8,
+        2.95,
+        3.0
       ],
-      "margin1x": 0.014
+      "margin1x": 0.0152
     },
     {
-      "eventId": "548e3a827dcbe0ca258fc8b87c6cf651",
-      "sportKey": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "AS Roma",
-      "away": "Frosinone",
-      "kickoff": "2027-01-02T17:00:00Z",
+      "eventId": "463e4b62d1ce56e5db8c960ad4543782",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Brighton and Hove Albion",
+      "away": "Manchester United",
+      "kickoff": "2027-01-02T12:30:00Z",
       "market": "1N2",
       "marketKey": "h2h",
       "line": "",
       "idx": 2,
       "pick": "2",
-      "pickName": "Victoire Frosinone",
+      "pickName": "Victoire Manchester United",
       "names": [
-        "Victoire AS Roma",
+        "Victoire Brighton and Hove Albion",
         "Match nul",
-        "Victoire Frosinone"
+        "Victoire Manchester United"
       ],
-      "odd": 6.18,
-      "p": 0.1663,
-      "fairOdd": 6.012,
-      "ev": 0.028,
-      "quality": 0.0122,
-      "kelly": 0.0054,
+      "odd": 4.36,
+      "p": 0.2342,
+      "fairOdd": 4.269,
+      "ev": 0.0213,
+      "quality": 0.0115,
+      "kelly": 0.0063,
       "refSource": "Pinnacle",
       "odds1x": [
-        1.49,
-        5.51,
-        6.18
+        1.8,
+        4.36,
+        4.36
       ],
       "refOdds": [
-        1.47,
-        5.58,
-        5.65
+        1.83,
+        4.15,
+        4.1
       ],
-      "margin1x": 0.0144
+      "margin1x": 0.0143
+    },
+    {
+      "eventId": "4a44ba4af189b53114dec27d2732e98e",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Inter Milan",
+      "away": "Sassuolo",
+      "kickoff": "2027-01-03T11:30:00Z",
+      "market": "1N2",
+      "marketKey": "h2h",
+      "line": "",
+      "idx": 2,
+      "pick": "2",
+      "pickName": "Victoire Sassuolo",
+      "names": [
+        "Victoire Inter Milan",
+        "Match nul",
+        "Victoire Sassuolo"
+      ],
+      "odd": 11.6,
+      "p": 0.088,
+      "fairOdd": 11.365,
+      "ev": 0.0206,
+      "quality": 0.0063,
+      "kelly": 0.0019,
+      "refSource": "Pinnacle",
+      "odds1x": [
+        1.26,
+        7.32,
+        11.6
+      ],
+      "refOdds": [
+        1.24,
+        7.44,
+        10.13
+      ],
+      "margin1x": 0.0165
     }
   ],
   "combo": null,
@@ -337,9 +371,9 @@
             2.9
           ],
           "p": [
-            0.3537,
-            0.3182,
-            0.3281
+            0.3472,
+            0.3292,
+            0.3236
           ]
         }
       ]
@@ -356,14 +390,38 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.86,
-            4.16,
-            4.21
+            1.8,
+            4.36,
+            4.36
           ],
           "p": [
-            0.5335,
-            0.23,
-            0.2365
+            0.5344,
+            0.2313,
+            0.2342
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "ff08e916069f446df13d7d0f27d89022",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "kickoff": "2027-01-02T13:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            5.18,
+            4.22,
+            1.71
+          ],
+          "p": [
+            0.1794,
+            0.2317,
+            0.5889
           ]
         }
       ]
@@ -380,14 +438,14 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            3.58,
-            3.95,
-            2.07
+            3.54,
+            4.04,
+            2.06
           ],
           "p": [
-            0.2654,
-            0.2389,
-            0.4957
+            0.2788,
+            0.2498,
+            0.4714
           ]
         }
       ]
@@ -409,9 +467,9 @@
             3.36
           ],
           "p": [
-            0.4236,
-            0.2957,
-            0.2807
+            0.418,
+            0.291,
+            0.291
           ]
         },
         {
@@ -422,92 +480,32 @@
             1.87
           ],
           "p": [
-            0.471,
-            0.529
+            0.4736,
+            0.5264
           ]
         }
       ]
     },
     {
-      "eventId": "b8a1f873d3951ef7d81eac51e422e5e3",
+      "eventId": "ffc65ae8ead9100f9beb4b2f1733b70f",
       "sportKey": "soccer_epl",
       "league": "Premier League",
-      "home": "Arsenal",
-      "away": "Ipswich Town",
+      "home": "Sunderland",
+      "away": "Hull City",
       "kickoff": "2027-01-02T15:00:00Z",
       "markets": [
         {
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.19,
-            8.6,
-            18.0
+            2.08,
+            3.29,
+            4.37
           ],
           "p": [
-            0.8288,
-            0.1155,
-            0.0557
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "65fb374c9824e5fc73c075002d5bf2d9",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Brentford",
-      "away": "Crystal Palace",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.64,
-            4.45,
-            5.49
-          ],
-          "p": [
-            0.6037,
-            0.22,
-            0.1762
-          ]
-        }
-      ]
-    },
-    {
-      "eventId": "0adfaae378e6b3c226a470a9b771409e",
-      "sportKey": "soccer_epl",
-      "league": "Premier League",
-      "home": "Liverpool",
-      "away": "Coventry City",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "markets": [
-        {
-          "marketKey": "h2h",
-          "line": "",
-          "odds1x": [
-            1.27,
-            7.01,
-            11.3
-          ],
-          "p": [
-            0.7813,
-            0.1361,
-            0.0826
-          ]
-        },
-        {
-          "marketKey": "totals",
-          "line": "3.5",
-          "odds1x": [
-            1.95,
-            1.99
-          ],
-          "p": [
-            0.5,
-            0.5
+            0.4844,
+            0.2977,
+            0.218
           ]
         }
       ]
@@ -529,9 +527,9 @@
             4.31
           ],
           "p": [
-            0.5191,
-            0.2655,
-            0.2154
+            0.5125,
+            0.2754,
+            0.2121
           ]
         },
         {
@@ -542,32 +540,116 @@
             1.88
           ],
           "p": [
-            0.4854,
-            0.5146
+            0.4543,
+            0.5457
           ]
         }
       ]
     },
     {
-      "eventId": "ffc65ae8ead9100f9beb4b2f1733b70f",
+      "eventId": "65fb374c9824e5fc73c075002d5bf2d9",
       "sportKey": "soccer_epl",
       "league": "Premier League",
-      "home": "Sunderland",
-      "away": "Hull City",
+      "home": "Brentford",
+      "away": "Crystal Palace",
       "kickoff": "2027-01-02T15:00:00Z",
       "markets": [
         {
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.06,
-            3.52,
-            4.09
+            1.61,
+            4.45,
+            5.85
           ],
           "p": [
-            0.4734,
-            0.2952,
-            0.2315
+            0.6129,
+            0.2217,
+            0.1654
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "b8a1f873d3951ef7d81eac51e422e5e3",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.19,
+            8.3,
+            19.5
+          ],
+          "p": [
+            0.8454,
+            0.1128,
+            0.0418
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "0adfaae378e6b3c226a470a9b771409e",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.25,
+            7.41,
+            12.4
+          ],
+          "p": [
+            0.7908,
+            0.1338,
+            0.0754
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "3.5",
+          "odds1x": [
+            1.92,
+            2.02
+          ],
+          "p": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "c2478bdbc2c0590f4acf60d1cc4c0f04",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Levante",
+      "away": "Valencia",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            2.75,
+            3.38,
+            2.8
+          ],
+          "p": [
+            0.3418,
+            0.2996,
+            0.3586
           ]
         }
       ]
@@ -584,26 +666,26 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            1.49,
-            5.51,
-            6.18
+            1.44,
+            5.84,
+            6.6
           ],
           "p": [
-            0.6651,
-            0.1685,
-            0.1663
+            0.6941,
+            0.1608,
+            0.145
           ]
         },
         {
           "marketKey": "spreads",
           "line": "-1.5",
           "odds1x": [
-            2.1,
-            1.85
+            1.98,
+            1.96
           ],
           "p": [
-            0.4686,
-            0.5314
+            0.5,
+            0.5
           ]
         }
       ]
@@ -620,14 +702,38 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            2.35,
-            3.84,
-            3.03
+            2.22,
+            3.78,
+            3.33
           ],
           "p": [
-            0.4339,
-            0.2603,
-            0.3058
+            0.4582,
+            0.2574,
+            0.2844
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "34def6f4750119856258d02831d6c9ea",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Real Sociedad",
+      "away": "CA Osasuna",
+      "kickoff": "2027-01-02T17:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.69,
+            4.31,
+            5.18
+          ],
+          "p": [
+            0.5859,
+            0.2258,
+            0.1883
           ]
         }
       ]
@@ -644,14 +750,386 @@
           "marketKey": "h2h",
           "line": "",
           "odds1x": [
-            4.62,
-            3.95,
-            1.83
+            4.37,
+            3.8,
+            1.91
           ],
           "p": [
-            0.2205,
-            0.2508,
-            0.5288
+            0.2233,
+            0.2604,
+            0.5163
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "2.5",
+          "odds1x": [
+            1.93,
+            2.01
+          ],
+          "p": [
+            0.5066,
+            0.4934
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "4702c08839779282168d2aa43c5574e3",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "kickoff": "2027-01-02T20:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            14.2,
+            8.2,
+            1.21
+          ],
+          "p": [
+            0.0655,
+            0.1114,
+            0.8231
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "4a44ba4af189b53114dec27d2732e98e",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Inter Milan",
+      "away": "Sassuolo",
+      "kickoff": "2027-01-03T11:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.26,
+            7.32,
+            11.6
+          ],
+          "p": [
+            0.7888,
+            0.1232,
+            0.088
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "3.5",
+          "odds1x": [
+            1.91,
+            2.03
+          ],
+          "p": [
+            0.524,
+            0.476
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "53155e04237a95a51fdf43b877839d10",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Villarreal",
+      "away": "Sevilla",
+      "kickoff": "2027-01-03T13:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.99,
+            3.96,
+            3.82
+          ],
+          "p": [
+            0.5114,
+            0.2382,
+            0.2504
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "e38c9cf0c412a729c225fa2b844f4ee4",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Como",
+      "away": "Lecce",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.29,
+            6.5,
+            11.9
+          ],
+          "p": [
+            0.7761,
+            0.1403,
+            0.0836
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "59cacc326bd8d731bcd2319bd9a58cd2",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Udinese",
+      "away": "Atalanta BC",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            3.42,
+            3.83,
+            2.16
+          ],
+          "p": [
+            0.2751,
+            0.2599,
+            0.465
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "6776264263d5e568f589adf3611aea7b",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.85,
+            4.21,
+            4.21
+          ],
+          "p": [
+            0.54,
+            0.2374,
+            0.2226
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "fc024ad509a94c943ee4a8f95afbd47a",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "kickoff": "2027-01-03T15:15:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.11,
+            12.3,
+            31.0
+          ],
+          "p": [
+            0.9088,
+            0.063,
+            0.0282
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "3.5",
+          "odds1x": [
+            1.91,
+            2.03
+          ],
+          "p": [
+            0.5174,
+            0.4826
+          ]
+        },
+        {
+          "marketKey": "spreads",
+          "line": "-2.5",
+          "odds1x": [
+            1.91,
+            2.04
+          ],
+          "p": [
+            0.5199,
+            0.4801
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "71ae98755d91051c7f0644ef3f811520",
+      "sportKey": "soccer_epl",
+      "league": "Premier League",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2027-01-03T16:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.74,
+            4.31,
+            4.82
+          ],
+          "p": [
+            0.5675,
+            0.23,
+            0.2025
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "a4b6f876d00cf267fe28f4bca33b3f4e",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Parma",
+      "away": "Napoli",
+      "kickoff": "2027-01-03T17:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            8.1,
+            5.04,
+            1.44
+          ],
+          "p": [
+            0.124,
+            0.1915,
+            0.6845
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "b8be5d6fc3274b3e4ab7f0d8b405a186",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Málaga",
+      "away": "Elche CF",
+      "kickoff": "2027-01-03T17:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            2.61,
+            3.67,
+            2.77
+          ],
+          "p": [
+            0.3863,
+            0.2643,
+            0.3494
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "b5903f892ee330960d3215c42390d6af",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Real Racing Club de Santander",
+      "away": "Athletic Bilbao",
+      "kickoff": "2027-01-03T17:30:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            4.44,
+            4.44,
+            1.77
+          ],
+          "p": [
+            0.2256,
+            0.2068,
+            0.5676
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "b55726d50de69aed81b7f557d280e5fe",
+      "sportKey": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "Bologna",
+      "away": "Juventus",
+      "kickoff": "2027-01-03T19:45:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            4.0,
+            3.5,
+            2.08
+          ],
+          "p": [
+            0.2342,
+            0.2823,
+            0.4834
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "6c6e37e9f543534624f7d133c221021f",
+      "sportKey": "soccer_spain_la_liga",
+      "league": "La Liga",
+      "home": "Celta Vigo",
+      "away": "Deportivo La Coruña",
+      "kickoff": "2027-01-03T20:00:00Z",
+      "markets": [
+        {
+          "marketKey": "h2h",
+          "line": "",
+          "odds1x": [
+            1.94,
+            3.68,
+            4.37
+          ],
+          "p": [
+            0.5092,
+            0.2665,
+            0.2242
+          ]
+        },
+        {
+          "marketKey": "totals",
+          "line": "2.5",
+          "odds1x": [
+            2.08,
+            1.87
+          ],
+          "p": [
+            0.4619,
+            0.5381
           ]
         }
       ]
